@@ -438,8 +438,13 @@ function enterVisit(){
 function navigate(){
   // Browsers can dispatch both events for the same history traversal.
   if(history.state?.visit===visit)return;
+  // Switching contribution types changes the prompt in place.
+  const tabs=main.querySelector('.feedback-kinds');
+  const switching=tabs && route().type==='contribute';
+  const keepFocus=switching && tabs.contains(document.activeElement);
   saveReading();
-  render(true);
+  render(!switching);
+  if(keepFocus)main.querySelector('.feedback-kinds [aria-current]').focus({preventScroll:true});
   enterVisit();
 }
 window.addEventListener('popstate',navigate);
