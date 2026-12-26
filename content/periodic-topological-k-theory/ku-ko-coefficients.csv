@@ -1,0 +1,9 @@
+$n\bmod 8$,$\pi_n KU$,$\pi_n KO$,$c:\pi_n KO\to\pi_n KU$,$r:\pi_n KU\to\pi_n KO$
+$0$,$\mathbb Z$,$\mathbb Z$,$\mathrm{id}$,$\times 2$
+$1$,$0$,$\mathbb Z/2$,$0$,$0$
+$2$,$\mathbb Z$,$\mathbb Z/2$,$0$,$\text{reduction mod }2$
+$3$,$0$,$0$,$0$,$0$
+$4$,$\mathbb Z$,$\mathbb Z$,$\times 2$,$\mathrm{id}$
+$5$,$0$,$0$,$0$,$0$
+$6$,$\mathbb Z$,$0$,$0$,$0$
+$7$,$0$,$0$,$0$,$0$

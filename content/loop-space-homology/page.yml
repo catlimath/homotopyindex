@@ -1,0 +1,23 @@
+title: 'Homology of $\Omega S^{n+1}$, $\Omega\Sigma X$, $\Omega SU(n)$ and $\Omega Sp(n)$'
+collection: true
+description: 'Pontryagin products, coproducts, and the maps induced by complexification and quaternionification.'
+introduction: 'Loop concatenation and the diagonal give the product and coproduct on the homology of a based loop space. For connected $X$ with free $R$-homology, the homology of $X$ and its diagonal determine both for $\Omega\Sigma X$. We give the resulting Hopf algebras, including those of loop spaces of spheres, and compare them with the homology of $\Omega SU(n)$ and $\Omega Sp(n)$.'
+area: homology
+browseOrder: 420
+aliases:
+  - The Pontryagin rings of $\Omega S^{n+1}$, $\Omega\Sigma X$, $\Omega SU(n)$ and $\Omega Sp(n)$
+  - The Pontryagin rings of $\Omega S^{n+1}$, $\Omega\Sigma X$, $\Omega SU(n)$ and $\Omega Sp$
+  - 'Homology of loop spaces: $\Omega S^n$, $\Omega\Sigma X$, $\Omega SU(n)$, $\Omega Sp$'
+  - homology of loop spaces
+  - Pontryagin ring of a loop space
+  - H_*(Omega X)
+  - loop space homology
+sectionOrder: [loop-suspension-tensor-algebra, loop-sphere-homology, loop-su-homology, loop-sp-homology, loop-sp-unitary-maps, loop-sp-oriented-maps]
+sectionGroups:
+  Loop spaces of compact Lie groups: [loop-su-homology, loop-sp-homology]
+  Induced maps: [loop-sp-unitary-maps, loop-sp-oriented-maps]
+sectionIntroductions:
+  Induced maps: 'Quaternionification regards a complex matrix as a quaternionic matrix, and complexification regards a quaternionic matrix as a complex matrix of twice the size. We give the two induced maps in integral homology, and their stable analogues for a complex oriented theory $E$.'
+names:
+  - Homology of based loop spaces
+  - Pontryagin rings of loop spaces

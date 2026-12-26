@@ -1,0 +1,13 @@
+title: 'The dual Steenrod algebra $\mathcal A_*$'
+description: 'These are the ordinary mod-$p$ homology cooperations of $\mathbb F_p$; the prime and the choice of Milnor generators determine the signs and order of the coproduct factors.'
+area: operations
+browseOrder: 20
+aliases:
+  - 'The dual Steenrod algebra'
+  - 'The dual Steenrod algebra at $2$ and odd primes: Milnor generators and coproduct'
+sectionOrder:
+  - 'hf-dual-steenrod-algebra'
+names:
+  - A_*
+  - HF_p homology cooperations
+  - dual Steenrod algebra

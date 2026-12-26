@@ -1,0 +1,351 @@
+{
+  "ku-p-complete-strict-units": ["group-ring-mapping-space"],
+  "ku-strict-units": ["group-ring-mapping-space"],
+  "lubin-tate-strict-units": ["group-ring-mapping-space"],
+  "geometric-fixed-points-type": ["chromatic-tate-fixed-points"],
+  "finite-abelian-mod-p-homology": ["finite-abelian-mod-p"],
+  "e2-p2-power": ["height-two-power-at-2"],
+  "e2-p2-coordinate": ["height-two-power-at-2"],
+  "e2-p2-adem": ["height-two-power-at-2"],
+  "e2-p2-trace-norm": ["height-two-power-at-2"],
+  "e2-p3-power": ["height-two-power-at-3"],
+  "e2-p3-adem": ["height-two-power-at-3"],
+  "e2-p3-k1-local-power": ["height-two-power-at-3"],
+  "finite-abelian-mod-p-cohomology": ["cohomology-finite-groups"],
+  "elementary-abelian-gl-action": ["cohomology-finite-groups"],
+  "en-abelian-level": ["morava-e-finite-subgroups"],
+  "en-abelian-transfer": ["morava-e-finite-subgroups"],
+  "connective-k-steenrod-comodules": ["connective-topological-k-theory"],
+  "johnson-wilson-cooperations": ["johnson-wilson-theory"],
+  "real-johnson-wilson": ["johnson-wilson-theory","real-johnson-wilson-theory"],
+  "en-completed-hopf-algebroid": ["morava-e-theory"],
+  "en-stable-operations": ["morava-e-theory"],
+  "kn-kn-odd": ["morava-k-theory"],
+  "kn-kn-two": ["morava-k-theory", "morava-k-cooperations"],
+  "kn-stable-operations": ["morava-k-theory"],
+  "bp-hazewinkel": ["brown-peterson-cooperations"],
+  "bp-quillen-projective-spaces": ["brown-peterson-cooperations","brown-peterson-coefficients"],
+  "mu-oriented-cohomology": ["mu-cohomology"],
+  "mu-oriented-homology": ["mu-homology"],
+  "finite-field-cyclotomic-trace": [
+    "algebraic-k-finite-fields"
+  ],
+  "kz-cyclic-odd-cohomology-maps": [
+    "odd-primary-eilenberg-maclane-cohomology"
+  ],
+  "mu-dyer-lashof": [
+    "mu-power-operations"
+  ],
+  "ku-completed-cooperations": [
+    "morava-e-theory"
+  ],
+  "ku-p-adams-bott": [
+    "periodic-topological-k-theory"
+  ],
+  "ko-psi-three": [
+    "periodic-topological-k-theory"
+  ],
+  "k1-rezk-log": [
+    "periodic-topological-k-theory",
+    "k-theory-adams-operations"
+  ],
+  "hopf-cofiber-ku-adams": [
+    "periodic-topological-k-theory"
+  ],
+  "bcp-integral-pontryagin": [
+    "homology-bcp"
+  ],
+  "bcp-mod-p-pontryagin": [
+    "homology-bcp"
+  ],
+  "bcp-mu-cohomology": [
+    "cohomology-bcp"
+  ],
+  "kn-cyclic-rank": [
+    "cohomology-bcp"
+  ],
+  "bu-ku-homology": [
+    "homology-bu",
+    "ku-bu-power-operations"
+  ],
+  "bcp-mapping-cp": [
+    "classifying-mapping-spaces"
+  ],
+  "mapping-bsu-bu": [
+    "classifying-mapping-spaces"
+  ],
+  "e-bsu-mapping": [
+    "group-ring-mapping-space"
+  ],
+  "eo4-gross-hopkins": [
+    "morava-e-homotopy-fixed-points"
+  ],
+  "thh-ell-v1": ["algebraic-k-traces-connective-k","thh-adams-summand"],
+  "thh-bokstedt-integers": [
+    "topological-hochschild-homology-discrete-rings"
+  ],
+  "thh-fp-relative-z": [
+    "topological-hochschild-homology-discrete-rings"
+  ],
+  "thh-z-to-fp": [
+    "topological-hochschild-homology-discrete-rings"
+  ],
+  "thh-fp-relative-z-coefficients": [
+    "topological-hochschild-homology-discrete-rings"
+  ],
+  "thh-spherical-polynomial": [
+    "thh-foundations"
+  ],
+  "thh-spherical-laurent": [
+    "thh-foundations",
+    "thh-spherical-laurent-ring"
+  ],
+  "thh-fp-polynomial": [
+    "thh-foundations"
+  ],
+  "thh-fp-polynomial-to-hochschild": ["thh-foundations","thh-polynomial-rings-characteristic-p"],
+  "thh-zp-relative-uniformizer": [
+    "thh-p-adic-integers",
+    "thh-p-adic-integers-relative-sz"
+  ],
+  "thh-zp-to-relative-uniformizer": ["thh-p-adic-integers","thh-p-adic-integers-relative-sz"],
+  "thh-p-local-integers": ["thh-p-adic-integers","thh-integers"],
+  "ku-zero-space-hopf-ring": [
+    "homology-bu"
+  ],
+  "thh-spherical-polynomial-several": [
+    "thh-foundations",
+    "thh-spherical-polynomial-rings"
+  ],
+  "free-and-discrete-group-ring-maps": [
+    "group-ring-mapping-space"
+  ],
+  "bp2-steenrod-comodule": [
+    "steenrod-comodule-homology"
+  ],
+  "mp-multiplications": [
+    "periodic-complex-bordism"
+  ],
+  "mp-thom-c2-power": [
+    "periodic-complex-bordism"
+  ],
+  "en-completed-cooperations": [
+    "morava-e-theory"
+  ],
+  "chromatic-fracture-height-two": [
+    "chromatic-splitting"
+  ],
+  "abs-orientation": [
+    "spin-string-orientations"
+  ],
+  "tmf1-3-coefficients": [
+    "topological-modular-forms-level"
+  ],
+  "ku-bu-n-representation": [
+    "k-theory-unitary-classifying"
+  ],
+  "ku-bsu-bsp-exterior-powers": [
+    "k-theory-unitary-classifying"
+  ],
+  "ku-special-symplectic-finite-duals": [
+    "ku-homology-unitary-classifying"
+  ],
+  "ku-unitary-finite-duals": [
+    "ku-homology-unitary-classifying"
+  ],
+  "ku-stable-classifying": [
+    "k-theory-unitary-classifying"
+  ],
+  "ku-torus-unitary-pushforward": [
+    "ku-homology-unitary-classifying"
+  ],
+  "ku-special-unitary-pushforward": [
+    "ku-homology-unitary-classifying"
+  ],
+  "ku-symplectic-unitary-pushforward": ["ku-homology-unitary-classifying","homology-bsp"],
+  "ko-cyclic-odd-cohomology": [
+    "k-theory-finite-abelian-groups"
+  ],
+  "lens-rp-ku-homology": ["finite-lens-ko-homology","homology-lens-projective"],
+  "lens-prime-ko-homology": ["finite-lens-ko-homology","homology-lens-projective"],
+  "real-projective-ko-homology": ["finite-lens-ko-homology","homology-lens-projective"],
+  "lens-ku-ring": ["lens-real-projective-k-theory","lens-projective-cohomology"],
+  "lens-prime-ko-groups": ["lens-real-projective-k-theory","lens-projective-cohomology"],
+  "real-projective-ku": ["lens-real-projective-k-theory","lens-projective-cohomology"],
+  "real-projective-ko-groups": [
+    "lens-real-projective-k-theory"
+  ],
+  "lens-ku-examples": [
+    "lens-real-projective-k-theory"
+  ],
+  "real-projective-ko": [
+    "lens-real-projective-k-theory"
+  ],
+  "kz2-n-mod2-cohomology": ["ordinary-eilenberg-maclane-cohomology","ordinary-abelian-eilenberg-maclane-maps"],
+  "kz-higher-two-cohomology": ["ordinary-eilenberg-maclane-cohomology","ordinary-abelian-eilenberg-maclane-maps"],
+  "kz-n-mod2-cohomology": ["ordinary-eilenberg-maclane-cohomology","ordinary-abelian-eilenberg-maclane-maps"],
+  "bp-thom-eilenberg-maclane-two": ["ordinary-eilenberg-maclane-cohomology","ordinary-abelian-eilenberg-maclane-maps"],
+  "kz-cyclic-odd-cohomology": ["odd-primary-eilenberg-maclane-cohomology","ordinary-abelian-eilenberg-maclane-maps"],
+  "bp-thom-eilenberg-maclane": ["odd-primary-eilenberg-maclane-cohomology","ordinary-abelian-eilenberg-maclane-maps"],
+  "kn-two-middle-pontryagin": [
+    "morava-k-two-eilenberg-maclane-homology"
+  ],
+  "kn-two-top-pontryagin": [
+    "morava-k-two-eilenberg-maclane-homology"
+  ],
+  "morava-k-dihedral-quaternion-eight": [
+    "morava-k-dihedral-quaternion"
+  ],
+  "en-symmetric-groups-additive": [
+    "morava-e-finite-subgroups"
+  ],
+  "en-sym-prime-full-ring": [
+    "morava-e-finite-subgroups"
+  ],
+  "tc-perfect-fields-groups": [
+    "topological-cyclic-homology-perfect-fields"
+  ],
+  "tc-minus-tp-perfect-fields": [
+    "topological-cyclic-homology-perfect-fields"
+  ],
+  "tmf0-2-coefficients": [
+    "topological-modular-forms-level"
+  ],
+  "tmf0-2-isogenies": [
+    "topological-modular-forms-level"
+  ],
+  "tmf0-2-dual-isogeny": ["topological-modular-forms-level","tmf-full-level-two"],
+  "g24-cohomology-three": ["morava-stabilizer-groups","morava-stabilizer-actions"],
+  "torus-cup-ring-and-power-maps": [
+    "torus-homology-cohomology"
+  ],
+  "loop-sphere-cohomology": [
+    "loop-space-homology"
+  ],
+  "loop-sp-oriented-cohomology": [
+    "loop-space-homology"
+  ],
+  "mstring-low-coefficients": ["string-bordism-coefficients","spin-bordism-coefficients"],
+  "kn-integral-eilenberg-maclane-middle-homology": [
+    "morava-k-integral-eilenberg-maclane-homology"
+  ],
+  "kn-integral-eilenberg-maclane-top-homology": [
+    "morava-k-integral-eilenberg-maclane-homology"
+  ],
+  "kn-integral-two-top-homology": [
+    "morava-k-integral-eilenberg-maclane-homology"
+  ],
+  "kn-integral-em-p-pushforward": [
+    "morava-k-integral-eilenberg-maclane-homology"
+  ],
+  "kn-integral-eilenberg-maclane-bockstein-homology": [
+    "morava-k-integral-eilenberg-maclane-homology"
+  ],
+  "kn-integral-eilenberg-maclane-cohomology": [
+    "morava-k-integral-eilenberg-maclane-cohomology"
+  ],
+  "kn-integral-eilenberg-maclane-multiplication": [
+    "morava-k-integral-eilenberg-maclane-cohomology"
+  ],
+  "kn-integral-eilenberg-maclane-bockstein-cohomology": [
+    "morava-k-integral-eilenberg-maclane-cohomology"
+  ],
+  "kn-eilenberg-maclane": [
+    "morava-k-eilenberg-maclane"
+  ],
+  "hp-ko-cohomology": ["cohomology-hp"],
+  "hp-ko-homology": ["homology-hp"],
+  "bso-mod-two-cohomology": ["orthogonal-classifying-spaces"],
+  "bso-away-two-cohomology": ["orthogonal-classifying-spaces"],
+  "bso-away-two-homology": ["homology-bo"],
+  "boq-bp-cohomology": ["orthogonal-complex-oriented-cohomology"],
+  "bo-stable-oriented-cohomology": ["orthogonal-complex-oriented-cohomology"],
+  "moq-bp-cohomology": ["orthogonal-complex-oriented-cohomology"],
+  "bo-kn-pontryagin": ["morava-k-orthogonal-homology"],
+  "moq-kn-homology": ["morava-k-orthogonal-homology"],
+  "bspin-circle-cohomology": ["cohomology-bspin"],
+  "bspin-bso-finite-homology": ["homology-bspin"],
+  "ku-stable-bsp": ["cohomology-bsp"],
+  "ku-bsp-exterior-powers": ["cohomology-bsp"],
+  "bu-bsp-cohomology": ["cohomology-bsp"],
+  "ku-symplectic-unitary-pullback": ["cohomology-bsp"],
+  "ku-bsp-finite-duals": ["homology-bsp"],
+  "bsp-bsu-homology": ["homology-bsp"],
+  "bu-bsp-quaternionification": ["homology-bsp"],
+  "a1-v2-two": ["finite-periodic-self-maps"],
+  "moore-adams-cofibers": ["finite-periodic-self-maps"],
+  "moore-v1-odd": ["finite-periodic-self-maps"],
+  "v1-v2-three": ["finite-periodic-self-maps"],
+  "v2-bp-five": ["finite-periodic-self-maps"],
+  "witten-genus-weight-twelve": ["spin-string-orientations"],
+  "g3-cohomology-large": ["morava-stabilizer-groups"],
+  "stabilizer-unit-cohomology": ["morava-stabilizer-groups"],
+  "en-central-units-action": ["morava-stabilizer-actions"],
+  "en-galois-action": ["morava-stabilizer-actions"],
+  "e2-g24-action-three": ["morava-stabilizer-actions"],
+  "en-cp-cohomology-height-p-minus-one": ["morava-stabilizer-cyclic"],
+  "en-cp-first-order": ["morava-stabilizer-cyclic"],
+  "e2-c4-differentials": ["morava-e-homotopy-fixed-points"],
+  "g24-descent-three": ["morava-e-homotopy-fixed-points"],
+  "real-morava-e-hurewicz-two": ["morava-e-homotopy-fixed-points"],
+  "sd16-q8-restriction-three": ["morava-e-homotopy-fixed-points"],
+  "e2-c4-picard-mackey": ["morava-e-homotopy-fixed-points"],
+  "g24-spanier-whitehead": ["morava-e-homotopy-fixed-points"],
+  "higher-real-picard-duality-odd": ["morava-e-homotopy-fixed-points"],
+  "real-morava-e-picard-duality-two": ["morava-e-homotopy-fixed-points"],
+  "thh-fp-frobenius-tate": ["topological-hochschild-homology-discrete-rings"],
+  "tc-sphere-trace-linearization": ["topological-cyclic-homology-sphere"],
+  "thh-zp-mod-p": ["thh-p-adic-integers"],
+  "thh-zp-to-hochschild-integers": ["thh-p-adic-integers"],
+  "thh-truncated-polynomial-weights": ["k-theory-truncated-polynomials"],
+  "tc-truncated-polynomial-weights": ["k-theory-truncated-polynomials"],
+  "thh-mu-augmentation": ["thh-complex-bordism"],
+  "thh-ell-mod-p-homotopy": ["thh-adams-summand"],
+  "k-k1-mod-p": ["algebraic-k-traces-connective-k"],
+  "bu-cover-integral": ["cohomology-bu-covers"],
+  "bu-cover-chern": ["cohomology-bu-covers"],
+  "bu-cover-bottom": ["homology-bu-covers"],
+  "wilson-ranks": ["homology-wilson-spaces"],
+  "kn-finite-eilenberg-maclane-cohomology": ["morava-k-finite-eilenberg-maclane-cohomology"],
+  "kn-finite-eilenberg-maclane-two-cohomology": ["morava-k-finite-eilenberg-maclane-cohomology"],
+  "em-cyclic-bockstein-pullbacks": ["ordinary-abelian-eilenberg-maclane-maps"],
+  "em-abelian-homology-matrix": ["homology-abelian-eilenberg-maclane"],
+  "so-group-away-two-cohomology": ["ordinary-classical-groups"],
+  "symplectic-group-cohomology": ["ordinary-classical-groups"],
+  "flag-grassmannian-pullback": ["complex-grassmannians-flags"],
+  "gr-integral-presentation": ["complex-grassmannians-flags"],
+  "gr-littlewood-richardson": ["complex-grassmannians-flags"],
+  "gr-schubert-pieri": ["complex-grassmannians-flags"],
+  "rp-ordinary-cohomology": ["lens-projective-cohomology"],
+  "lens-ko-complexification": ["lens-projective-cohomology"],
+  "rp-integral-homology": ["homology-lens-projective"],
+  "lens-skeletal-homology-maps": ["homology-lens-projective"],
+  "lens-ko-ku-torsion-homology": ["homology-lens-projective"],
+  "lens-ko-skeletal-maps": ["homology-lens-projective"],
+  "rp-ko-skeletal-map": ["homology-lens-projective"],
+  "ku-connective-coefficients": ["connective-topological-k-theory"],
+  "lubin-tate-p-series": ["morava-e-theory"],
+  "johnson-wilson-completion": ["johnson-wilson-theory"],
+  "er-one-coefficients": ["real-johnson-wilson-theory"],
+  "er-two-coefficients": ["real-johnson-wilson-theory"],
+  "k1-sphere-two": ["local-sphere-homotopy"],
+  "k1-sphere-two-products": ["local-sphere-homotopy"],
+  "k1-sphere-adams-fibers": ["local-sphere-homotopy"],
+  "beta-one-cobar": ["periodic-stable-families"],
+  "k2-finite-duality-large": ["height-two-finite-spectra"],
+  "e2-moore-large": ["height-two-finite-spectra"],
+  "k2-v1-brown-comenetz-three": ["height-two-finite-spectra"],
+  "tmf-tate-curve": ["topological-modular-forms"],
+  "tmf-compactified-invert-six": ["topological-modular-forms"],
+  "integral-modular-forms": ["topological-modular-forms"],
+  "tmf-invert-six": ["topological-modular-forms"],
+  "tmf-k2-thirty-seven": ["topological-modular-forms"],
+  "tmf-full-two-action": ["tmf-full-level-two"],
+  "tmf1-3-restriction": ["topological-modular-forms-level"],
+  "tmf1-3-k1-localization": ["topological-modular-forms-level"],
+  "tmf1-3-cusp-ku": ["topological-modular-forms-level"],
+  "tmf0-3-involution": ["topological-modular-forms-level"],
+  "tmf1-5-k2-diamond": ["tmf-level-five"],
+  "mso-mo-forgetful": ["unoriented-oriented-bordism"],
+  "bott-loop-identifications": ["classical-group-homotopy"]
+}

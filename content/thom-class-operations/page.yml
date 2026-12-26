@@ -1,0 +1,15 @@
+title: 'Cohomology operations on Thom classes'
+collection: true
+description: 'Steenrod operations and Adams operations under the Thom isomorphism.'
+introduction: 'Let $V$ be a vector bundle over $X$ with Thom class $U$. Under the Thom isomorphism, every reduced cohomology class of $\operatorname{Th}(V)$ has the form $aU$ for a class $a$ on $X$. Cohomology operations on $aU$ can distinguish bundles of the same rank. On this page we discuss how the characteristic classes of $V$ enter the formulas for Steenrod and Adams operations on $aU$.'
+area: operations
+browseOrder: 140
+aliases:
+  - 'cohomology operations on Thom spaces'
+  - 'operations on Thom classes'
+  - 'Cohomology operations on $\operatorname{Th}(V)$'
+sectionOrder: [steenrod-thom, ku-adams-thom]
+names:
+  - cohomology operations on a Thom complex
+  - characteristic classes from operations on Thom spaces
+  - cohomology operations on Thom classes

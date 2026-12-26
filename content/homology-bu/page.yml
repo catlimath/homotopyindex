@@ -1,0 +1,25 @@
+title: Homology of $BU$
+description: 'The product on $E_*(BU)$ is induced by Whitney sum.'
+area: homology
+browseOrder: 40
+aliases:
+  - Homology of $BU$ and $BU(n)$
+  - E[BU]
+  - E_*(BU)
+  - homology of BU(n)
+  - $\mathrm{KU}$-homology of $BT^n$, $BU(n)$, $BSU(n)$ and $BSp(n)$
+  - KU homology of compact classical classifying spaces
+  - KU_0(BU(n)) in exterior powers
+  - KU_0 of BT^n BSU(n) BSp(n)
+  - complex K homology of finite rank unitary groups classifying spaces
+sectionOrder: [bu-general-homology, bu-coproduct, bu-pairing, bu-finite-rank-homology, bu-det, bsu-bu-homology-image, ku-unitary-finite-duals, ku-torus-unitary-pushforward]
+sectionGroups:
+  'The determinant and the inclusion of $BSU$': [bu-det, bsu-bu-homology-image]
+  '$\mathrm{KU}$-homology': [ku-unitary-finite-duals, ku-torus-unitary-pushforward]
+
+names:
+  - BU
+  - H_*(BU)
+  - BU homology
+  - Homology of BU
+  - Homology of the unitary classifying space

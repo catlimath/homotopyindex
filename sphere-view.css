@@ -1,0 +1,155 @@
+.sphere-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  border-bottom: 1px solid var(--rule);
+}
+.sphere-switch a {
+  padding: 6px 0;
+  color: var(--accent);
+  font-size: 15px;
+}
+.sphere-switch a[aria-current] {
+  border-bottom: 2px solid currentColor;
+  font-weight: 640;
+  text-decoration: none;
+}
+.sphere-range,
+.sphere-published {
+  margin: 10px 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.sphere-range a,
+.sphere-published a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.sphere-notation {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.sphere-notation-fallback {
+  font-family: KaTeX_Main, serif;
+}
+.sphere-selection {
+  margin: 12px 0;
+  padding: 8px 12px;
+  background: var(--soft);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
+.sphere-derivation {
+  margin: 4px 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.sphere-derivation a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.sphere-derived-label {
+  margin-inline-start: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.sphere-jump {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px 12px;
+  margin: 14px 0 10px;
+}
+.sphere-jump label {
+  display: grid;
+  gap: 3px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.sphere-jump input,
+.sphere-jump button {
+  padding: 5px 8px;
+  min-height: 34px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  font: inherit;
+  color: var(--ink);
+  background: white;
+}
+.sphere-jump input {
+  width: 8ch;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+.sphere-jump button {
+  color: var(--accent);
+  background: var(--soft);
+  cursor: pointer;
+  font-size: 14px;
+}
+.sphere-jump a {
+  align-self: end;
+  padding: 6px 0;
+  font-size: 14px;
+}
+.sphere-table-scroll {
+  /* Keep the absolutely positioned accessible math layer inside the scrolling table. */
+  position: relative;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.sphere-table-scroll:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.sphere-table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+}
+.sphere-table caption {
+  padding-bottom: 4px;
+  text-align: left;
+  font-size: 13px;
+  color: var(--muted);
+}
+.sphere-table th,
+.sphere-table td {
+  padding: 7px 9px;
+  text-align: left;
+  vertical-align: baseline;
+  border-bottom: 1px solid var(--rule);
+}
+.sphere-table thead th {
+  background: var(--soft);
+  font-size: 13px;
+  font-weight: 640;
+}
+.sphere-table tbody th {
+  width: 15%;
+  font-weight: 500;
+}
+.sphere-table .sphere-notes {
+  width: 43%;
+  color: var(--muted);
+  font-size: 13px;
+}
+.sphere-table .sphere-citation {
+  width: 24%;
+  font-size: 13px;
+}
+.sphere-table [data-selected] {
+  background: var(--soft);
+}
+.sphere-table [data-selected] th {
+  font-weight: 640;
+}
+.sphere-table a {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 480px) {
+  .sphere-table td,
+  .sphere-table th {
+    padding-inline: 6px;
+  }
+}

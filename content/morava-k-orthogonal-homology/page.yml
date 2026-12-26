@@ -1,0 +1,19 @@
+title: $K(n)$-homology of $BO$, $BO(q)$, and $MO(q)$
+description: The Whitney sum algebra, bases by rank, pairings with Chern classes, and coproducts.
+area: homology
+browseOrder: 320
+aliases:
+  - Morava $K$-homology of $BO$, $BO(q)$ and $MO(q)$
+  - Morava K theory of orthogonal classifying spaces
+  - Morava K homology of the universal real Thom space
+  - Morava $K$-homology of $BO$, $BO(q)$ and the Thom spaces $MO(q)$ at $2$
+  - $K(n)$-homology of $BO$, $BO(q)$ and $MO(q)$
+sectionOrder:
+  - boq-kn-homology
+  - boq-kn-pairing
+  - bo-kn-coproducts
+names:
+  - K(n)-homology of real Thom spaces
+  - Morava K-homology of orthogonal classifying spaces
+introduction: 'To compute the $K(n)$-homology of $BO(q)$ it is convenient to work with bundles of all ranks at once. We first describe the ring $K(n)_*(BO)$ under Whitney sum and then keep track of the ranks needed to represent its elements. This also gives us the reduced homology of the Thom spaces $MO(q)$.'
+collection: true

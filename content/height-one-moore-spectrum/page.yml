@@ -1,0 +1,14 @@
+title: $K(1)$-localization of $\mathbb{S}/p$
+description: The periodic groups of $V(0)$ at every prime, with the bottom cell, the pinch map, and the order-four classes at $p=2$.
+area: groups
+browseOrder: 85
+aliases:
+  - K(1)-local homotopy of the mod-p Moore spectrum
+  - The height-one local Moore spectrum
+names:
+  - E(1) localization of the mod p Moore spectrum
+  - K(1) local Moore spectrum
+collection: true
+sectionOrder:
+  - k1-local-moore
+  - k1-local-moore-two

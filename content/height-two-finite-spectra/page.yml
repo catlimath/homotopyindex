@@ -1,0 +1,24 @@
+title: $E(2)$- and $K(2)$-localizations of $\mathbb{S}/p$ and $\mathbb{S}/(p,v_1^N)$
+description: The two localizations of $V(0)$, the periodic groups of $V(1)$ at odd primes, and the groups of $\mathbb S/(p,v_1^N)$ for $p\ge5$.
+area: groups
+browseOrder: 86
+aliases:
+  - Height-two local homotopy of $S/p$ and $S/(p,v_1^N)$
+  - $K(2)$- and $E(2)$-local homotopy of $S/p$ and $V(1)$
+  - $K(2)$-local homotopy of $S/p$ and $V(1)$
+  - $\pi_*L_{K(2)}(S/p)$ at $p\ge5$; stems and dual of $L_{K(2)}V(1)$ at $3$
+  - $K(2)$-local homotopy of Moore and Smith–Toda spectra
+  - Stems and dual of $L_{K(2)}V(1)$ at $3$; a family in $\pi_*L_{K(2)}(S/p)$ at $p\ge5$
+sectionOrder:
+  - k2-v1-large
+  - k2-moore-large
+  - k2-generalized-moore-large
+  - k2-v1-three
+  - k2-moore-three
+  - height-two-moore-powers
+  - k2-moore-two
+names:
+  - height two local Moore spectra
+  - height two localization of V(1) and generalized Moore spectra
+introduction: 'We describe the homotopy groups of the $E(2)$-local and $K(2)$-local Moore spectra. We also consider what happens when we take the cofiber of a $v_1$-self-map of the Moore spectrum. Since the cofiber has type two, its two localizations agree.'
+collection: true

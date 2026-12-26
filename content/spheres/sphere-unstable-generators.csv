@@ -1,0 +1,23 @@
+$k$,$n$,$\pi_{n+k}(S^n)$,Generators,Images under $E$
+$1$,$2$,$\mathbb Z$,$\eta_2$,$\eta_3$
+$1$,$\ge3$,$\mathbb Z/2$,$\eta_n$,$\eta_{n+1}$
+$2$,$\ge2$,$\mathbb Z/2$,$\eta_n^2$,$\eta_{n+1}^2$
+$3$,$2$,$\mathbb Z/2$,$\eta_2^3$,$6\xi$
+$3$,$3$,$\mathbb Z/12$,$\xi$,$E\xi$
+$3$,$4$,$\mathbb Z\oplus\mathbb Z/12$,"$\nu_4,E\xi$","$\nu_5,2\nu_5$"
+$3$,$\ge5$,$\mathbb Z/24$,$\nu_n$,$\nu_{n+1}$
+$4$,$2$,$\mathbb Z/12$,$\eta_2\xi$,$0$
+$4$,$3$,$\mathbb Z/2$,$\xi\eta_6$,$(E\xi)\eta_7$
+$4$,$4$,$(\mathbb Z/2)^2$,"$\nu_4\eta_7,(E\xi)\eta_7$","$\nu_5\eta_8,0$"
+$4$,$5$,$\mathbb Z/2$,$\nu_5\eta_8$,$0$
+$4$,$\ge6$,$0$,—,—
+$5$,$2$,$\mathbb Z/2$,$\eta_2\xi\eta_6$,$0$
+$5$,$3$,$\mathbb Z/2$,$\xi\eta_6^2$,$(E\xi)\eta_7^2$
+$5$,$4$,$(\mathbb Z/2)^2$,"$\nu_4\eta_7^2,(E\xi)\eta_7^2$","$\nu_5\eta_8^2,0$"
+$5$,$5$,$\mathbb Z/2$,$\nu_5\eta_8^2$,$0$
+$5$,$6$,$\mathbb Z$,$w_6$,$0$
+$5$,$\ge7$,$0$,—,—
+$6$,$2$,$\mathbb Z/2$,$\eta_2\xi\eta_6^2$,$0$
+$6$,$3$,$\mathbb Z/3$,$\alpha_1(3)\alpha_1(6)$,$\alpha_1(4)\alpha_1(7)$
+$6$,$4$,$\mathbb Z/24\oplus\mathbb Z/3$,"$\nu_4^2,\alpha_1(4)\alpha_1(7)$","$\nu_5^2,0$"
+$6$,$\ge5$,$\mathbb Z/2$,$\nu_n^2$,$\nu_{n+1}^2$

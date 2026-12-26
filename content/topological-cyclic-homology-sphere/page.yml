@@ -1,0 +1,16 @@
+title: Topological cyclic homology of $\mathbb S$
+description: The $p$-complete splitting of $\mathrm{TC}(\mathbb S)$, the circle transfer, and $K(n)$-homology.
+area: trace
+browseOrder: 50
+aliases:
+  - Topological cyclic homology of $\mathbb S$
+  - Topological cyclic homology of the sphere
+  - The splitting of $\mathrm{TC}(\mathbb S)_p^\wedge$ and the relative trace for $\mathbb S\to H\mathbb Z$
+  - 'Topological cyclic homology of $\mathbb S$: $\mathrm{TC}(\mathbb S)_p^\wedge$'
+sectionOrder:
+  - tc-sphere-splitting
+  - tc-sphere-morava-k
+names:
+  - TC of the sphere
+  - TC(S)
+  - topological cyclic homology of the sphere spectrum

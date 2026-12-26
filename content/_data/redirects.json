@@ -1,0 +1,83 @@
+{
+  "mu-cohomology": [
+    "bu-general-cohomology"
+  ],
+  "mu-homology": [
+    "bu-general-homology"
+  ],
+  "inclusion-bsu-bu": [
+    "bsu-bu-homology",
+    "bsu-bu-cohomology",
+    "bsu-bu-homology-image"
+  ],
+  "line-bundle-maps": [
+    "bu-det",
+    "cp-bu-line",
+    "bcp-line-map",
+    "cp-hp-quaternionification"
+  ],
+  "maps-bsp": [
+    "bsp-bu-homology",
+    "bsp-bu-cohomology"
+  ],
+  "periodic-complex-bordism": [
+    "mp-periodic-power-example"
+  ],
+  "k-theory-unitary-classifying": [
+    "ku-bu-n-representation",
+    "ku-bsu-bsp-exterior-powers",
+    "ku-stable-classifying"
+  ],
+  "ku-homology-unitary-classifying": [
+    "ku-unitary-finite-duals",
+    "ku-special-symplectic-finite-duals",
+    "ku-torus-unitary-pushforward",
+    "ku-special-unitary-pushforward",
+    "bsp-bu-homology"
+  ],
+  "finite-lens-ko-homology": [
+    "lens-oriented-homology"
+  ],
+  "lens-real-projective-k-theory": [
+    "lens-oriented-cohomology",
+    "real-projective-ko-groups"
+  ],
+  "ordinary-eilenberg-maclane-cohomology": [
+    "em-abelian-mod-p-cup"
+  ],
+  "odd-primary-eilenberg-maclane-cohomology": [
+    "em-abelian-mod-p-cup"
+  ],
+  "morava-k-two-eilenberg-maclane-homology": [
+    "kn-two-middle-pontryagin",
+    "kn-two-top-pontryagin"
+  ],
+  "morava-k-dihedral-quaternion": [
+    "morava-k-dihedral-quaternion-eight"
+  ],
+  "topological-cyclic-homology-perfect-fields": [
+    "tc-perfect-fields-groups",
+    "tc-minus-tp-perfect-fields"
+  ],
+  "thh-p-adic-integers-relative-sz": [
+    "thh-zp-relative-uniformizer"
+  ],
+  "thh-spherical-laurent-ring": [
+    "thh-spherical-laurent"
+  ],
+  "string-bordism-coefficients": [
+    "mspin-low-coefficients"
+  ],
+  "morava-k-integral-eilenberg-maclane-homology": [
+    "kn-integral-eilenberg-maclane-middle-homology",
+    "kn-integral-eilenberg-maclane-top-homology",
+    "kn-integral-two-top-homology",
+    "kn-integral-em-p-pushforward",
+    "kn-integral-eilenberg-maclane-bockstein-homology"
+  ],
+  "morava-k-integral-eilenberg-maclane-cohomology": [
+    "kn-integral-eilenberg-maclane-cohomology",
+    "kn-integral-eilenberg-maclane-multiplication",
+    "kn-integral-eilenberg-maclane-bockstein-cohomology"
+  ]
+}

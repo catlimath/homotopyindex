@@ -1,0 +1,32 @@
+title: Cohomology of $BC_{p^r}$
+description: 'Let $C_{p^r}=\mathbb Z/p^r$ with $p$ prime and $r\ge1$. Cohomology is unreduced unless indicated.'
+area: homology
+browseOrder: 70
+aliases:
+  - Cohomology of $BC_p$ and the $p$-series
+  - Cohomology of cyclic $p$-groups
+  - E^BC_p
+  - E^*(BC_p)
+  - cohomology of BCp
+sectionOrder:
+  - bcp-general-cohomology
+  - bcp-ku-cohomology
+  - bcp-en-cohomology
+  - bcp-kn-cohomology
+  - ko-cyclic-odd-cohomology
+  - bcp-hf-cohomology
+  - bcp-hz-cohomology
+  - bcp-line-map
+  - en-cyclic-powers
+sectionGroups:
+  Examples: [bcp-ku-cohomology, bcp-en-cohomology, bcp-kn-cohomology, ko-cyclic-odd-cohomology, bcp-hf-cohomology, bcp-hz-cohomology]
+  'Induced maps': [bcp-line-map, en-cyclic-powers]
+names:
+  - cohomology of BC_2
+  - cohomology of BC_4
+  - E^*(BC_p)
+  - cohomology of BC_p
+  - cohomology of a cyclic group of prime order
+  - cohomology of a cyclic group of prime power order
+  - cohomology of a cyclic p group
+  - E^*(BC_{p^r})

@@ -1,0 +1,16 @@
+title: Mod-$p$ homology of $K(A,q)$
+description: Pontryagin products, diagonals, and homology suspension for finitely generated abelian groups.
+area: homology
+browseOrder: 220
+aliases:
+  - Homology of $K(A,q)$ for finitely generated $A$
+  - mod-p homology of K(A,q) for finitely generated abelian groups
+  - ordinary homology of Eilenberg Mac Lane spaces with prime field coefficients
+  - Pontryagin algebra of K(A,q) over F_p
+  - Mod-$p$ homology of $K(A,q)$ for finitely generated $A$
+sectionOrder:
+  - em-abelian-mod-p-dual
+  - em-homology-suspension
+names:
+  - homology of K(A,q) for finitely generated A
+  - ordinary homology of Eilenberg Mac Lane spaces

@@ -1,0 +1,15 @@
+title: Homology of $\mathbb{HP}^m$ and $\mathbb{HP}^\infty$
+description: The dual basis, diagonal, map from complex projective space, and Steenrod action and coaction.
+area: homology
+browseOrder: 360
+aliases:
+  - 'Homology of $\mathbb{HP}^m$ and $\mathbb{HP}^\infty$: the dual basis $\gamma_j$ and the map from $\mathbb{CP}^\infty$'
+  - Homology of quaternionic projective spaces
+sectionOrder:
+  - hp-general-homology
+  - cp-hp-quaternionification
+  - hp-steenrod-homology
+names:
+  - Homology of HP infinity
+  - Homology of HP^m
+  - Homology of quaternionic projective space

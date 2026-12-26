@@ -1,0 +1,12 @@
+/* Layout adjustments on top of katex.min.css. No colours: math inherits currentColor. */
+.katex{font-size:1.15em;text-rendering:optimizeLegibility;font-variant-numeric:normal}
+/* Opt-in Computer Modern text face (embedded KaTeX_Main); math then matches the text size, as in LaTeX. */
+.tex{font-family:KaTeX_Main,'Latin Modern Roman','CMU Serif',Georgia,serif;font-variant-numeric:normal}
+.tex .katex{font-size:1em}
+/* The outer box scrolls. The inner line is at least the column width, but
+   grows to fit a long equation: neither end is clipped when centering it.
+   KaTeX retains the author's alignment of the rows *within* the display. */
+/* Contain the absolutely positioned, accessible MathML in the scroll box too. */
+.formula{position:relative;max-width:100%;overflow-x:auto;scrollbar-width:thin;text-align:center;margin:12px 0;padding:3px 1px 5px}
+.formula>.katex-display{display:block;width:max-content;min-width:100%;margin:0;padding:.17em 0;overflow:visible}
+.formula>.katex-display>.katex{display:block;text-align:center}

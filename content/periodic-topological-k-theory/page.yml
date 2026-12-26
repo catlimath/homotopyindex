@@ -1,0 +1,30 @@
+title: Periodic real and complex $K$-theory · $\mathrm{KO}$ and $\mathrm{KU}$
+description: The coefficient rings of $\mathrm{KO}$ and $\mathrm{KU}$, complexification, realification, and Adams operations.
+area: groups
+browseOrder: 40
+aliases:
+  - '$\pi_*\mathrm{KU}$ and $\pi_*\mathrm{KO}$: complexification, realification, the Adams summand and the Anderson dual of $\mathrm{KO}$'
+  - Snaith theorem
+  - '$\mathrm{KU}$ and $\mathrm{KO}$: coefficients, realification and complexification, Adams operations and duality'
+  - Periodic real and complex $K$-theory
+  - KO coefficients
+  - KU coefficients
+  - complexification
+  - realification
+  - Bott periodicity
+  - 'Periodic real and complex $K$-theory: $\mathrm{KO}$ and $\mathrm{KU}$'
+sectionOrder:
+  - ku-ko-coefficients
+  - ku-ko-comparison
+  - adams-summand-bott
+  - ku-snaith-bott-inversion
+  - ko-anderson
+names:
+  - KO-theory
+  - complex K-theory spectrum
+  - KO
+  - KU
+  - complex K-theory
+  - periodic complex K-theory
+  - periodic real K-theory
+  - real K-theory

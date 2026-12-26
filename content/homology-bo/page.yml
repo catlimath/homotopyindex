@@ -1,0 +1,26 @@
+title: Ordinary homology of $BO$, $BSO$, $BO(n)$, and $BSO(n)$
+description: Bases from projective spaces, the diagonal, Whitney products, dual Steenrod operations, and integral torsion.
+area: homology
+browseOrder: 300
+aliases:
+  - homology of BO
+  - homology of BSO
+  - homology of BO(n)
+  - homology of BSO(n)
+  - homology of orthogonal classifying spaces
+  - H_*(BO)
+  - H_*(BSO)
+  - Homology of $BO$, $BSO$, $BO(n)$ and $BSO(n)$
+sectionOrder:
+  - bo-mod-two-homology
+  - bso-mod-two-homology
+  - bo-dual-operations
+  - bo-away-two-homology
+  - bo-bso-integral-homology
+names:
+  - homology of BO
+  - homology of BO(n)
+  - homology of BSO
+  - homology of BSO(n)
+  - homology of the orthogonal classifying spaces
+collection: true

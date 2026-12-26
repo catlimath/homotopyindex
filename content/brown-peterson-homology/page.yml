@@ -1,0 +1,18 @@
+title: Homology of $\mathrm{BP}$
+description: Cooperations, the two units, the integral Hurewicz map, and the image in the dual Steenrod algebra.
+area: homology
+browseOrder: 130
+aliases:
+  - Integral homology of $\mathrm{BP}$
+  - H_*(BP; Z)
+  - Ordinary integral homology of the Brown–Peterson spectrum
+sectionOrder:
+  - bp-oriented-homology
+  - bp-homology-units
+  - bp-homology-coproduct
+  - bp-integral-homology
+  - bp-mod-p-homology
+names:
+  - H_*(BP; Z)
+  - homology of Brown Peterson theory
+  - BP homology

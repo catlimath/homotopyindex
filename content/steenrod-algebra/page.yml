@@ -1,0 +1,24 @@
+title: 'The Steenrod algebra $\mathcal A^*$'
+description: 'At a prime $p$, write $\mathcal A^*=\mathcal A_p=[\mathbb F_p,\Sigma^*\mathbb F_p]$ for the algebra of stable mod-$p$ cohomology operations. The product is composition, with the rightmost operation applied first.'
+area: operations
+browseOrder: 10
+aliases:
+  - 'The Steenrod algebra of stable cohomology operations: $\mathcal A$'
+  - 'The Steenrod algebra of stable cohomology operations'
+  - 'The Steenrod algebra [HF_p, Sigma^* HF_p]: algebra generators, admissible and Milnor bases, coproduct and Milnor primitives'
+  - 'Steenrod algebra as an algebra'
+  - 'Steenrod algebra Hopf algebra'
+  - 'generators of the Steenrod algebra'
+  - 'Milnor basis of the Steenrod algebra'
+  - 'Milnor primitives Q_i'
+  - 'stable operations on HF_p'
+sectionOrder:
+  - 'steenrod-algebra-two'
+  - 'steenrod-algebra-odd'
+  - 'steenrod-algebra-milnor'
+  - 'steenrod-finite-subalgebras'
+names:
+  - Adem relations
+  - Steenrod algebra
+  - algebra of stable mod p cohomology operations
+collection: true

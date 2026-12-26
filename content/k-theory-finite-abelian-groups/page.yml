@@ -1,0 +1,21 @@
+title: $\mathrm{KU}$- and $\mathrm{KO}$-cohomology of $BG$ for finite $G$
+description: Atiyah–Segal completion for finite groups, the rings for finite abelian groups and elementary abelian $2$-groups, and the quotient of $\mathrm{KU}^0(BG)$ by transfers from proper subgroups.
+area: homology
+browseOrder: 230
+aliases:
+  - $K$-theory of $BG$ for finite $G$
+  - '$K$-cohomology of finite groups: $\mathrm{KU}^*(BG)$ and $\mathrm{KO}^*(B(C_2)^r)$'
+  - $K^0(BG)$ by completion, the rings for finite abelian $G$, and transfers for $C_p\times C_p$
+  - K-theory of BG
+  - KU^*(BG)
+  - Atiyah-Segal completion
+  - K-theory of classifying spaces of finite abelian groups
+sectionOrder:
+  - ku-bg-finite-completion
+  - ko-bg-finite-completion
+  - ku-b-finite-abelian
+  - ko-b-elementary-two
+  - ku-finite-transfer-quotient
+names:
+  - K-theory of finite group classifying spaces
+  - KU-cohomology of finite groups

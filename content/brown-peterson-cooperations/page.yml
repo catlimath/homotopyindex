@@ -1,0 +1,22 @@
+title: Brown–Peterson cooperations $\mathrm{BP}_*\mathrm{BP}$
+description: The polynomial generators, right unit, coproduct, and invariant ideals of the Brown–Peterson Hopf algebroid.
+area: operations
+browseOrder: 50
+aliases:
+  - The Hopf algebroid $(\mathrm{BP}_*,\mathrm{BP}_*\mathrm{BP})$
+  - Brown–Peterson coefficients and cooperations
+  - BP cooperations
+  - BP_*BP
+  - '$\mathrm{BP}_*$ and $\mathrm{BP}_*\mathrm{BP}$: Hazewinkel generators, units and coproduct'
+  - The cooperations $\mathrm{BP}_*\mathrm{BP}$
+sectionOrder:
+  - bp-hopf-algebroid
+  - bp-right-unit
+  - bp-coproduct
+  - landweber-ideals
+names:
+  - BP Hopf algebroid
+  - BP cooperations
+  - BP_*BP
+introduction: 'On this page we describe the Hopf algebroid of Brown–Peterson cooperations. It is useful to think of an element of $\mathrm{BP}_*\mathrm{BP}$ as a function of a strict isomorphism between two $p$-typical formal group laws. The two unit maps then correspond to choosing the source or the target, and the coproduct corresponds to composing isomorphisms.'
+collection: true

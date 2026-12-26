@@ -1,0 +1,27 @@
+title: Cohomology of lens spaces and real projective spaces
+description: First Chern classes, real and complex $K$-theory of $\mathbb{RP}^n$, Morava $K$-theory, and Steenrod operations.
+area: homology
+browseOrder: 470
+aliases:
+  - Cup products on lens spaces and $\mathbb{RP}^n$; integral cohomology of $(\mathbb{RP}^\infty)^r$
+  - cohomology of lens spaces
+  - ordinary cohomology of real projective space
+  - $\mathrm{KU}$- and $\mathrm{KO}$-cohomology of $L^{2d-1}(m)$ and $\mathbb{RP}^n$
+  - $K$-theory of $L^{2d-1}(m)$ and $\mathbb{RP}^n$
+  - Complex and real $K$-theory of lens spaces and $\mathbb{RP}^n$
+  - $KU^*$ of scalar lens spaces and $\mathbb{RP}^n$, and $KO^j(\mathbb{RP}^n)$
+  - $KU^*$ of scalar lens spaces and $\mathbb{RP}^n$, and $KO^0(\mathbb{RP}^n)$
+  - K theory of lens spaces
+  - K theory of real projective spaces
+  - KU and KO of RP^n
+  - Cohomology of lens spaces $L^{2d-1}(m)$, $\mathbb{RP}^n$ and $(\mathbb{RP}^\infty)^r$
+sectionOrder:
+  - lens-oriented-cohomology
+  - lens-morava-cohomology
+  - real-projective-ko-groups
+  - elementary-two-morava-cohomology
+  - lens-ordinary-cohomology
+  - elementary-abelian-two-integral
+names:
+  - Cohomology of lens spaces
+  - Cohomology of real projective space

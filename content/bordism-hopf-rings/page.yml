@@ -1,0 +1,23 @@
+title: The Hopf rings of $\mathrm{MU}$ and $\mathrm{BP}$
+description: The Ravenel–Wilson presentation in complex-oriented homology, additive unstable cooperations, and the allowable monomials for $\mathrm{BP}$.
+area: operations
+browseOrder: 150
+aliases:
+  - Homology Hopf rings of the even spaces of $\mathrm{MU}$ and $\mathrm{BP}$
+  - Hopf rings for the spaces of $\mathrm{MU}$ and $\mathrm{BP}$
+  - Ravenel–Wilson Hopf ring
+  - Hopf ring for complex cobordism
+  - homology of the spaces of MU
+  - homology of the spaces of BP
+  - unstable MU cooperations
+  - $H_*(\underline{\mathrm{MU}}_{2*})$ as the Ravenel–Wilson Hopf ring, and the $\mathrm{BP}$ analogue with its polynomial generators
+sectionOrder:
+  - mu-hopf-ring
+  - bp-hopf-ring
+  - bp-hopf-ring-basis
+names:
+  - Hopf rings of complex bordism and Brown Peterson theory
+  - Ravenel Wilson Hopf rings for MU and BP
+  - bordism Hopf rings
+introduction: 'On this page we describe the Hopf rings of complex bordism and Brown–Peterson theory following Ravenel and Wilson. These calculations give us the homology of the spaces representing each theory, together with the two products induced by addition and multiplication in cohomology.'
+collection: true

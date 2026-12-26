@@ -1,0 +1,50 @@
+{
+  "ravenel-stable": {
+    "label": "Douglas C. Ravenel, Complex Cobordism and Stable Homotopy Groups of Spheres",
+    "locator": "§1.1, p. 3",
+    "detail": "Digital third edition, integral table on p. 3. Example 1.1.7 and Theorems 1.1.13–1.1.14 describe the named classes. For rows of the unstable table citing this source, use Freudenthal to read the stable stem.",
+    "url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/mybooks/ravenel3rd.pdf#page=23"
+  },
+  "isaksen-wang-xu": {
+    "label": "Daniel C. Isaksen, Guozhen Wang, and Zhouli Xu, Stable homotopy groups of spheres: from dimension 0 to 90",
+    "locator": "Table 1, pp. 113–114",
+    "detail": "Publ. Math. IHÉS 137 (2023), Corollary 1.3 and Table 1. For stems 16–60, take the direct sum of the three homotopy-group columns, not the smooth-structures column. The entries in stems 31–60 list cyclic summands of prime-power order. Stems 0–15 use Ravenel. Some higher stems have multiple possibilities in Table 1; see Burklund–Isaksen–Xu for later corrections and updates.",
+    "url": "https://www.numdam.org/item/10.1007/s10240-023-00139-1.pdf#page=7"
+  },
+  "burklund-isaksen-xu": {
+    "label": "Robert Burklund, Daniel C. Isaksen, and Zhouli Xu, Classical Stable Homotopy Groups of Spheres via F₂-Synthetic Methods",
+    "locator": "Theorem 1.1 and §1.2",
+    "detail": "Peking Math. J. 9 (2026), 433–455. Theorem 1.1 computes the 2-primary parts of stems 82 and 83; §1.2 corrects the 2-primary groups previously listed for stems 70 and 71.",
+    "url": "https://link.springer.com/article/10.1007/s42543-025-00098-y"
+  },
+  "toda": {
+    "label": "Hirosi Toda, Composition Methods in Homotopy Groups of Spheres (1962)",
+    "locator": "Table A3.4 in Ravenel, p. 390",
+    "detail": "Toda’s integral computations as reproduced in Ravenel’s digital third edition. To look up $\\pi_m(S^n)$, take row $n$ and column $k=m-n$. The table lists nonnegative stems through 19; the stable value is at $n=k+2$, not $n=k+1$ as the last clause of the caption says. Dots separate cyclic summands, and superscripts indicate repeated summands.",
+    "url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/mybooks/ravenel3rd.pdf#page=410"
+  },
+  "connectivity-and-degree": {
+    "label": "Douglas C. Ravenel, Complex Cobordism and Stable Homotopy Groups of Spheres",
+    "locator": "Theorem 1.1.2, p. 2",
+    "detail": "Connectivity gives $\\pi_m(S^n)=0$ for $1\\le m<n$; on the diagonal the degree isomorphism gives $\\pi_n(S^n)\\cong\\mathbb{Z}$, with the identity as generator.",
+    "url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/mybooks/ravenel3rd.pdf#page=22"
+  },
+  "freudenthal": {
+    "label": "Andrew Putman, Homotopy groups of spheres and low-dimensional topology",
+    "locator": "Theorem 4.1, p. 7",
+    "detail": "Suspension $\\pi_m(S^n)\\to\\pi_{m+1}(S^{n+1})$ is an isomorphism for $m\\le 2n-2$ and is surjective at $m=2n-1$. For $n\\ge2$ and $n\\le m\\le2n-2$, repeated suspension identifies the group with $\\pi^S_{m-n}$.",
+    "url": "https://academicweb.nd.edu/~andyp/notes/HomotopySpheresLowDimTop.pdf#page=7"
+  },
+  "fenu": {
+    "label": "Alessandro Fenu, Homotopy Groups of Spheres",
+    "locator": "The table; Stable stems",
+    "detail": "Browsable stable and unstable tables and an individual-group lookup by sphere dimension $n$ and stem $k=m-n$. The site distinguishes exact groups from partial results and cites the underlying literature.",
+    "url": "https://alefenu.com/homotopyofspheres/"
+  },
+  "toda-online": {
+    "label": "Online table of homotopy groups of spheres (Peking University)",
+    "locator": "Rows indexed by stem; columns by sphere dimension",
+    "detail": "This transcription puts $k=m-n$ in rows and $n$ in columns, the reverse of Ravenel’s Table A3.4. It lists positive stems through 19 and includes a stable column.",
+    "url": "https://math.pku.edu.cn/teachers/zhaoxa/_web_resource/_math_table/sphere_homotopy.htm"
+  }
+}

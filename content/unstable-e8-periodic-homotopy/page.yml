@@ -1,0 +1,18 @@
+title: Unstable $v_1$-periodic homotopy groups of $E_8$
+description: The groups of the compact exceptional Lie group at every prime, with two extension problems at $p=2$.
+area: groups
+browseOrder: 230
+aliases:
+  - The $v_1$-periodic homotopy groups of $E_8$ at $3$ and $5$
+  - v1-periodic homotopy of the exceptional Lie group E8
+  - $v_1$-periodic homotopy of $E_8$
+sectionOrder:
+  - v1-e8-two
+  - v1-e8-three
+  - v1-e8-five
+  - v1-e8-seven
+  - v1-e8-large
+names:
+  - unstable periodic homotopy of E8
+  - v1-periodic homotopy of the exceptional Lie group E8
+collection: true

@@ -1,0 +1,859 @@
+[
+  {"id":"torus","symbol":"Tʳ","display":"$T^r$","name":"A product of circles","aliases":["T^r","torus","compact torus"]},
+  {"id":"grassmannian","symbol":"Gr(k,n)","display":"$\\mathrm{Gr}(k,n)$","name":"Complex Grassmannian of k-planes in n-space","aliases":["complex Grassmannian","Gr_k(C^n)"]},
+  {"id":"flag-manifold","symbol":"Fl(n)","display":"$\\mathrm{Fl}(n)$","name":"Complex flag manifolds","aliases":["full flag variety","partial flag manifold","complex flag manifold"]},
+  {"id":"e8-group","symbol":"E₈","display":"$E_8$","name":"Compact exceptional Lie group of type E₈","aliases":["E8","E_8","exceptional Lie group E8"]},
+  {"id":"u-group","symbol":"U(n)","display":"$U(n)$","name":"Unitary groups and the stable unitary group","aliases":["unitary group","U group"]},
+  {"id":"su-group","symbol":"SU(n)","display":"$SU(n)$","name":"Special unitary groups","aliases":["special unitary group","stable SU"]},
+  {"id":"sp-group","symbol":"Sp(n)","display":"$Sp(n)$","name":"Compact symplectic groups","aliases":["symplectic group","compact symplectic group","stable Sp"]},
+  {"id":"so-group","symbol":"SO(n)","display":"$SO(n)$","name":"Special orthogonal groups","aliases":["special orthogonal group","stable SO"]},
+  {"id":"o-group","symbol":"O(n)","display":"$O(n)$","name":"Orthogonal groups","aliases":["real orthogonal group","stable O"]},
+  {"id":"bo","symbol":"BO","display":"$BO$","name":"Classifying spaces of real vector bundles","aliases":["BO(n)","orthogonal classifying space"]},
+  {"id":"bso","symbol":"BSO","display":"$BSO$","name":"Classifying spaces of oriented real vector bundles","aliases":["BSO(n)","special orthogonal classifying space"]},
+  {"id":"moq","symbol":"MO(q)","display":"$\\mathrm{MO}(q)$","name":"Thom space of the universal real vector bundle of rank q","aliases":["MO(n)","universal real Thom space","Thom space of the universal real vector bundle"]},
+  {"id":"mo","symbol":"MO","display":"$\\mathrm{MO}$","name":"Unoriented bordism spectrum","aliases":["unoriented bordism","unoriented cobordism"]},
+  {"id":"mso","symbol":"MSO","display":"$\\mathrm{MSO}$","name":"Oriented bordism spectrum","aliases":["oriented bordism","oriented cobordism"]},
+  {"id":"em-spaces","symbol":"K(A,n)","display":"$K(A,n)$","name":"Eilenberg–MacLane spaces","aliases":["Eilenberg Mac Lane spaces","Eilenberg-Mac Lane spaces"]},
+  {"id":"steenrod-algebra","symbol":"𝒜ₚ","display":"$\\mathcal A_p$","name":"Steenrod algebra of cohomology operations","aliases":["Steenrod algebra","Steenrod squares","Steenrod reduced powers"]},
+  {"id":"lens-spaces","symbol":"L²ᵈ⁻¹(m)","display":"$L^{2d-1}(m)$","name":"Finite lens spaces","aliases":["lens space","L(m;1,...,1)"]},
+  {"id":"real-projective","symbol":"ℝPⁿ","display":"$\\mathbb{RP}^n$","name":"Real projective spaces","aliases":["RP^n","real projective space"]},
+  {"id":"finite-field","symbol":"𝔽q","display":"$\\mathbb F_q$","name":"Finite field of prime-power order","aliases":["F_q","finite field"]},
+  {"id":"truncated-polynomial","symbol":"k[x]/xᵉ","display":"$k[x]/(x^e)$","name":"Truncated polynomial algebra","aliases":["truncated polynomials","truncated polynomial ring","dual numbers"]},
+  {"id":"infinite-loop-sphere","symbol":"QSⁿ","display":"$QS^n$","name":"Infinite loop spaces of suspensions of the sphere spectrum","aliases":["Q_0S^0","Q S^n","infinite loop space of the sphere"]},
+  {"id":"loop-spheres","symbol":"ΩSⁿ","display":"$\\Omega S^n$","name":"Based loop spaces of spheres","aliases":["loop space of a sphere","Omega S^n"]},
+  {"id":"finite-abelian","symbol":"BA (abelian)","display":"$BA$","name":"Classifying spaces of finite abelian groups","aliases":["B(C_p)^r","finite abelian classifying spaces"]},
+  {"id":"dihedral-group","symbol":"BD₂ⁿ","display":"$BD_{2^n}$","name":"Classifying space of a dihedral 2-group","aliases":["BD8","dihedral group cohomology"]},
+  {"id":"quaternion-group","symbol":"BQ₈","display":"$BQ_8$","name":"Classifying space of the quaternion group","aliases":["BQ8","BQ_8","quaternion group cohomology"]},
+  {
+    "id": "morava-stabilizer",
+    "symbol": "𝔾ₙ",
+    "display": "$\\mathbb G_n$",
+    "name": "Extended Morava stabilizer group and its subgroups",
+    "aliases": ["G_n", "Morava stabilizer groups", "Morava stabiliser groups", "extended Morava stabilizer group"]
+  },
+  {
+    "id": "mu-spaces",
+    "symbol": "MU₂ᵣ",
+    "display": "$\\underline{\\mathrm{MU}}_{2r}$",
+    "name": "Even spaces of the complex bordism spectrum",
+    "aliases": ["MU spaces", "complex bordism spaces", "even MU spaces"]
+  },
+  {
+    "id": "bp-spaces",
+    "symbol": "BP₂ᵣ",
+    "display": "$\\underline{\\mathrm{BP}}_{2r}$",
+    "name": "Even spaces of the Brown–Peterson spectrum",
+    "aliases": ["BP spaces", "Brown-Peterson spaces", "even BP spaces"]
+  },
+  {
+    "id": "c2-bredon",
+    "symbol": "H_C₂",
+    "display": "$H_{C_2}$",
+    "name": "Ordinary genuine C₂-equivariant (Bredon) cohomology with constant coefficients",
+    "aliases": ["C2-equivariant ordinary coefficients", "RO(C2)-graded Bredon cohomology", "constant Mackey functor coefficients"]
+  },
+  {
+    "id": "ku-zero-space",
+    "symbol": "BU × ℤ",
+    "display": "$BU\\times\\mathbb Z$",
+    "name": "Zeroth space of periodic complex K-theory (all virtual ranks)",
+    "aliases": ["BU x Z", "BU×Z", "Z x BU", "Z×BU", "ℤ × BU", "KU zeroth space"]
+  },
+  {
+    "id": "spherical-polynomial",
+    "symbol": "𝕊[ℕ]",
+    "display": "$\\mathbb S[\\mathbb N]$",
+    "name": "Spherical monoid ring of the nonnegative integers",
+    "aliases": ["S[N]", "S[ℕ]", "S[t]", "spherical polynomial ring"]
+  },
+  {
+    "id": "spherical-laurent",
+    "symbol": "𝕊[ℤ]",
+    "display": "$\\mathbb S[\\mathbb Z]$",
+    "name": "Spherical group ring of the integers",
+    "aliases": ["S[Z]", "S[ℤ]", "S[t,t^-1]", "spherical Laurent ring", "spectral Laurent polynomial ring", "spherical group ring of Z"]
+  },
+  {
+    "id": "bsigma",
+    "symbol": "BΣₘ",
+    "display": "$B\\Sigma_m$",
+    "name": "Classifying spaces of symmetric groups",
+    "aliases": [
+      "B Sigma",
+      "BSigma",
+      "BΣ",
+      "B Sigma_n",
+      "BΣ_n",
+      "BΣ_m",
+      "B S_n",
+      "classifying space of a symmetric group",
+      "classifying space of the symmetric group",
+      "classifying spaces of symmetric groups"
+    ]
+  },
+  {
+    "id": "v-one",
+    "symbol": "V(1)",
+    "name": "Smith–Toda complex at an odd prime",
+    "aliases": [
+      "first Smith Toda complex"
+    ],
+    "display": "$V(1)$"
+  },
+  {
+    "id": "v-two",
+    "symbol": "V(2)",
+    "name": "Smith–Toda complex of type three at the indicated primes",
+    "aliases": [
+      "second Smith Toda complex"
+    ],
+    "display": "$V(2)$"
+  },
+  {
+    "id": "a-one",
+    "symbol": "A₁",
+    "name": "Type-two finite spectra at the prime two",
+    "aliases": [
+      "A1",
+      "A_1"
+    ],
+    "display": "$A_1$"
+  },
+  {
+    "id": "ell",
+    "symbol": "ℓ",
+    "name": "Connective Adams summand",
+    "aliases": [
+      "ell",
+      "connective Adams summand"
+    ],
+    "display": "$\\ell$"
+  },
+  {
+    "id": "ell-mod-p",
+    "symbol": "ℓ/p",
+    "name": "Mod-p connective Adams summand",
+    "aliases": [
+      "ell/p"
+    ],
+    "display": "$\\ell/p$"
+  },
+  {
+    "id": "su-three",
+    "symbol": "SU(3)",
+    "name": "Special unitary group of degree three",
+    "aliases": [],
+    "display": "$SU(3)$"
+  },
+  {
+    "id": "finite-gl",
+    "symbol": "BGL_d(F_q)",
+    "display": "$B\\mathrm{GL}_d(\\mathbb F_q)$",
+    "name": "Classifying spaces of finite general linear groups",
+    "aliases": ["finite general linear groups", "BGL over finite fields"]
+  },
+  {
+    "id": "er-two",
+    "symbol": "ER(2)",
+    "name": "Real Johnson–Wilson theory at height two",
+    "aliases": [],
+    "display": "$ER(2)$"
+  },
+  {
+    "id": "bcp",
+    "symbol": "BCp",
+    "name": "Classifying space of the cyclic group of prime order",
+    "aliases": [
+      "BC_p",
+      "B(C_p)",
+      "B Z/p",
+      "BZ/p"
+    ],
+    "display": "$BC_p$"
+  },
+  {
+    "id": "en",
+    "symbol": "E_n",
+    "name": "Morava E-theory at positive height",
+    "aliases": [
+      "Morava E theory",
+      "Morava E-theory",
+      "Lubin-Tate theory"
+    ],
+    "display": "$E_n$"
+  },
+  {
+    "id": "kn",
+    "symbol": "K(n)",
+    "name": "Morava K-theory at positive height",
+    "aliases": [
+      "Morava K-theory",
+      "Morava K theory"
+    ],
+    "display": "$K(n)$"
+  },
+  {
+    "id": "hf",
+    "symbol": "𝔽ₚ",
+    "name": "Ordinary mod-p (co)homology",
+    "aliases": [
+      "HF_p",
+      "H F_p",
+      "mod p",
+      "mod-p",
+      "HFp"
+    ],
+    "display": "$\\mathbb F_p$"
+  },
+  {
+    "id": "e-bu",
+    "symbol": "E[BU]",
+    "name": "Group ring spectrum of BU over E",
+    "aliases": ["E ⊗ Σ∞₊BU", "E ∧ Σ∞₊BU"],
+    "display": "$E[BU]$"
+  },
+  {
+    "id": "e-bcp",
+    "symbol": "E[BCp]",
+    "name": "Group ring spectrum of the cyclic classifying space over E",
+    "aliases": [
+      "E[BC_p]"
+    ],
+    "display": "$E[BC_p]$"
+  },
+  {
+    "id": "cochains-bcp",
+    "symbol": "E^BCp",
+    "name": "E-valued cochains on the cyclic classifying space",
+    "aliases": [
+      "E^BC_p"
+    ],
+    "display": "$E^{BC_p}$"
+  },
+  {
+    "id": "cochains-bsu",
+    "symbol": "E^BSU",
+    "name": "E-valued cochains on BSU",
+    "aliases": [],
+    "display": "$E^{BSU}$"
+  },
+  {
+    "id": "cochains-bu",
+    "symbol": "E^BU",
+    "name": "E-valued cochains on BU",
+    "aliases": [],
+    "display": "$E^{BU}$"
+  },
+  {
+    "id": "e-cp",
+    "symbol": "E[CP∞]",
+    "name": "Group ring spectrum of the line-bundle classifying space over E",
+    "aliases": [],
+    "display": "$E[\\mathbb{CP}^\\infty]$"
+  },
+  {
+    "id": "cochains-cp",
+    "symbol": "E^CP∞",
+    "name": "E-valued cochains on complex projective space",
+    "aliases": [],
+    "display": "$E^{\\mathbb{CP}^\\infty}$"
+  },
+  {
+    "id": "mu",
+    "symbol": "MU",
+    "name": "Complex bordism spectrum",
+    "aliases": [
+      "complex cobordism",
+      "unitary bordism"
+    ],
+    "display": "$\\mathrm{MU}$"
+  },
+  {
+    "id": "mp",
+    "symbol": "MP",
+    "name": "Periodic complex bordism",
+    "aliases": [
+      "MUP",
+      "periodic complex cobordism"
+    ],
+    "display": "$\\mathrm{MP}$"
+  },
+  {
+    "id": "bp",
+    "symbol": "BP",
+    "name": "Brown–Peterson spectrum",
+    "aliases": [
+      "Brown Peterson"
+    ],
+    "display": "$\\mathrm{BP}$"
+  },
+  {
+    "id": "ku-periodic",
+    "symbol": "KU",
+    "name": "Periodic complex K-theory",
+    "aliases": [
+      "periodic complex K theory"
+    ],
+    "display": "$\\mathrm{KU}$"
+  },
+  {
+    "id": "ku-bu",
+    "symbol": "KU[BU]",
+    "name": "Periodic complex K-theory tensored with the suspension spectrum of BU",
+    "aliases": [
+      "KU smash BU+",
+      "KU ∧ Σ∞₊BU",
+      "KU ⊗ Σ∞₊BU",
+      "KU homology of BU"
+    ],
+    "display": "$\\mathrm{KU}[BU]$"
+  },
+  {
+    "id": "bu",
+    "symbol": "BU",
+    "name": "Classifying space for stable unitary bundles",
+    "aliases": [
+      "classifying space of U"
+    ],
+    "display": "$\\mathrm{BU}$"
+  },
+  {
+    "id": "e-bsu",
+    "symbol": "E[BSU]",
+    "name": "Group ring spectrum of BSU over E",
+    "aliases": [],
+    "display": "$E[BSU]$"
+  },
+  {"id": "bu-covers", "symbol": "BU⟨2k⟩", "name": "Higher connective covers of BU", "aliases": ["BU<2k>", "BU⟨2k⟩", "BU<8>", "BU<10>"], "display": "$BU\\langle2k\\rangle$"},
+  {"id": "wilson-spaces", "symbol": "Wilson spaces", "name": "Wilson spaces", "aliases": ["Wilson spaces"], "display": "Wilson spaces"},
+  {
+    "id": "bu-six",
+    "symbol": "BU⟨6⟩",
+    "name": "Five-connected cover of BU",
+    "aliases": ["BU<6>", "BU⟨6⟩"],
+    "display": "$BU\\langle6\\rangle$"
+  },
+  {
+    "id": "bsu",
+    "symbol": "BSU",
+    "name": "Classifying space for stable special unitary bundles",
+    "aliases": [
+      "classifying space of SU"
+    ],
+    "display": "$\\mathrm{BSU}$"
+  },
+  {
+    "id": "cp",
+    "symbol": "CP∞",
+    "name": "Infinite complex projective space",
+    "aliases": [
+      "CP^infty",
+      "CP^∞",
+      "CP infinity"
+    ],
+    "display": "$\\mathbb{CP}^\\infty$"
+  },
+  {
+    "id": "hz",
+    "symbol": "ℤ",
+    "name": "Integral Eilenberg–MacLane spectrum",
+    "aliases": [
+      "HZ",
+      "ordinary integral cohomology",
+      "Hℤ"
+    ],
+    "display": "$\\mathbb Z$"
+  },
+  {
+    "id": "ko-periodic",
+    "symbol": "KO",
+    "name": "Periodic real K-theory",
+    "aliases": [],
+    "display": "$\\mathrm{KO}$"
+  },
+  {
+    "id": "ku-connective",
+    "symbol": "ku",
+    "name": "Connective complex K-theory",
+    "aliases": [
+      "bu"
+    ],
+    "display": "$\\mathrm{ku}$"
+  },
+  {
+    "id": "ko-connective",
+    "symbol": "ko",
+    "name": "Connective real K-theory",
+    "aliases": [
+      "bo"
+    ],
+    "display": "$\\mathrm{ko}$"
+  },
+  {
+    "id": "tmf-connective",
+    "symbol": "tmf",
+    "name": "Connective topological modular forms",
+    "aliases": [],
+    "display": "$\\mathrm{tmf}$"
+  },
+  {
+    "id": "tmf-periodic",
+    "symbol": "TMF",
+    "name": "Periodic topological modular forms",
+    "aliases": [],
+    "display": "$\\mathrm{TMF}$"
+  },
+  {
+    "id": "msu",
+    "symbol": "MSU",
+    "name": "Special unitary bordism spectrum",
+    "aliases": [],
+    "display": "$\\mathrm{MSU}$"
+  },
+  {
+    "id": "mspin",
+    "symbol": "MSpin",
+    "name": "Spin bordism spectrum",
+    "aliases": [],
+    "display": "$\\mathrm{MSpin}$"
+  },
+  {
+    "id": "mstring",
+    "symbol": "MString",
+    "name": "String bordism spectrum",
+    "aliases": [],
+    "display": "$\\mathrm{MString}$"
+  },
+  {
+    "id": "sphere",
+    "symbol": "𝕊",
+    "name": "Sphere spectrum",
+    "aliases": [
+      "S",
+      "S^0",
+      "sphere spectrum"
+    ],
+    "display": "$\\mathbb S$"
+  },
+  {
+    "id": "johnson-wilson",
+    "symbol": "E(n)",
+    "name": "Johnson–Wilson theory",
+    "aliases": [
+      "Johnson Wilson",
+      "Johnson–Wilson spectrum",
+      "periodic BP truncation"
+    ],
+    "display": "$E(n)$"
+  },
+  {
+    "id": "bp-truncated",
+    "symbol": "BP⟨n⟩",
+    "name": "Truncated Brown–Peterson spectrum",
+    "aliases": [
+      "BP<n>",
+      "BP⟨2⟩",
+      "BP<2>",
+      "truncated BP",
+      "truncated Brown Peterson"
+    ],
+    "display": "$\\mathrm{BP}\\langle n\\rangle$"
+  },
+  {
+    "id": "moore",
+    "symbol": "𝕊/p",
+    "name": "Mod-p Moore spectrum",
+    "aliases": [
+      "Moore spectrum",
+      "S/p",
+      "mod p Moore",
+      "S/2",
+      "S/3",
+      "mod 2 Moore spectrum"
+    ],
+    "display": "$\\mathbb{S}/p$"
+  },
+  {
+    "id": "bsp",
+    "symbol": "BSp",
+    "name": "Classifying space of the stable compact symplectic group",
+    "aliases": [
+      "classifying space of Sp",
+      "stable quaternionic bundles",
+      "stable symplectic bundles"
+    ],
+    "display": "$BSp$"
+  },
+  {
+    "id": "hp",
+    "symbol": "HP∞",
+    "name": "Infinite quaternionic projective space",
+    "aliases": [
+      "HP^infty",
+      "HP^∞",
+      "HP infinity",
+      "BSp(1)",
+      "BSU(2)",
+      "quaternionic projective space"
+    ],
+    "display": "$\\mathbb{HP}^\\infty$"
+  },
+  {
+    "id": "e-bsp",
+    "symbol": "E[BSp]",
+    "name": "Group ring spectrum of BSp over E",
+    "aliases": [
+      "E smash BSp+"
+    ],
+    "display": "$E[BSp]$"
+  },
+  {
+    "id": "cochains-bsp",
+    "symbol": "E^BSp",
+    "name": "E-valued cochains on BSp",
+    "aliases": [
+      "E cochains on BSp"
+    ],
+    "display": "$E^{BSp}$"
+  },
+  {
+    "id": "e-hp",
+    "symbol": "E[HP∞]",
+    "name": "E tensored with the suspension spectrum of HP∞ with disjoint basepoint",
+    "aliases": [
+      "E smash HP infinity+",
+      "E[HP infinity]",
+      "E[BSp(1)]"
+    ],
+    "display": "$E[\\mathbb{HP}^\\infty]$"
+  },
+  {
+    "id": "cochains-hp",
+    "symbol": "E^HP∞",
+    "name": "E-valued cochains on infinite quaternionic projective space",
+    "aliases": [
+      "E^HP infinity",
+      "E cochains on HP infinity",
+      "E^BSp(1)"
+    ],
+    "display": "$E^{\\mathbb{HP}^\\infty}$"
+  },
+  {
+    "id": "tmf-compactified",
+    "symbol": "Tmf",
+    "name": "Compactified topological modular forms",
+    "aliases": [
+      "nonconnective compactified tmf"
+    ],
+    "display": "$\\mathrm{Tmf}$"
+  },
+  {
+    "id": "tmf1-3-connective",
+    "symbol": "tmf_1(3)",
+    "name": "Connective topological modular forms with level Γ₁(3)",
+    "aliases": [
+      "tmf1(3)",
+      "connective Gamma1(3)"
+    ],
+    "display": "$\\mathrm{tmf}_1(3)$"
+  },
+  {
+    "id": "tmf1-3-compactified",
+    "symbol": "Tmf_1(3)",
+    "name": "Compactified topological modular forms with level Γ₁(3)",
+    "aliases": [
+      "Tmf1(3)",
+      "compactified Gamma1(3)"
+    ],
+    "display": "$\\mathrm{Tmf}_1(3)$"
+  },
+  {"id":"tmf1-5-periodic","symbol":"TMF_1(5)","display":"$\\mathrm{TMF}_1(5)$","name":"Periodic topological modular forms with a marked point of order five","aliases":["TMF1(5)","periodic Gamma1(5) topological modular forms","periodic level Gamma_1(5)"]},
+  {"id":"tmf0-5-periodic","symbol":"TMF_0(5)","display":"$\\mathrm{TMF}_0(5)$","name":"Periodic topological modular forms with a cyclic subgroup of order five","aliases":["TMF0(5)","periodic Gamma0(5) topological modular forms","periodic level Gamma_0(5)"]},
+  {
+    "id": "tmf1-3-periodic",
+    "symbol": "TMF_1(3)",
+    "name": "Periodic topological modular forms with level Γ₁(3)",
+    "aliases": [
+      "TMF1(3)",
+      "periodic Gamma1(3)"
+    ],
+    "display": "$\\mathrm{TMF}_1(3)$"
+  },
+  {"id":"tmf-full-two-connective","symbol":"tmf(2)","display":"$\\mathrm{tmf}(2)$","name":"Connective topological modular forms with full level two structure","aliases":["connective full level two topological modular forms"]},
+  {"id":"tmf-full-two-compactified","symbol":"Tmf(2)","display":"$\\mathrm{Tmf}(2)$","name":"Compactified topological modular forms with full level two structure","aliases":["compactified full level two topological modular forms"]},
+  {"id":"tmf-full-two-periodic","symbol":"TMF(2)","display":"$\\mathrm{TMF}(2)$","name":"Periodic topological modular forms with full level two structure","aliases":["periodic full level two topological modular forms"]},
+  {
+    "id": "tmf0-2-connective",
+    "symbol": "tmf_0(2)",
+    "name": "Connective topological modular forms with level Γ₀(2)",
+    "aliases": [
+      "tmf0(2)",
+      "connective Gamma0(2)"
+    ],
+    "display": "$\\mathrm{tmf}_0(2)$"
+  },
+  {
+    "id": "tmf0-2-compactified",
+    "symbol": "Tmf_0(2)",
+    "name": "Compactified topological modular forms with level Γ₀(2)",
+    "aliases": [
+      "Tmf0(2)",
+      "compactified Gamma0(2)"
+    ],
+    "display": "$\\mathrm{Tmf}_0(2)$"
+  },
+  {
+    "id": "tmf0-2-periodic",
+    "symbol": "TMF_0(2)",
+    "name": "Periodic topological modular forms with level Γ₀(2)",
+    "aliases": [
+      "TMF0(2)",
+      "periodic Gamma0(2)"
+    ],
+    "display": "$\\mathrm{TMF}_0(2)$"
+  },
+  {
+    "id": "tmf0-3-connective",
+    "symbol": "tmf_0(3)",
+    "name": "Connective topological modular forms with level Γ₀(3)",
+    "aliases": [
+      "tmf0(3)",
+      "connective Gamma0(3)"
+    ],
+    "display": "$\\mathrm{tmf}_0(3)$"
+  },
+  {
+    "id": "tmf0-3-periodic",
+    "symbol": "TMF_0(3)",
+    "name": "Periodic topological modular forms with level Γ₀(3)",
+    "aliases": [
+      "TMF0(3)",
+      "periodic Gamma0(3)"
+    ],
+    "display": "$\\mathrm{TMF}_0(3)$"
+  },
+  {
+    "id": "hopf-cofiber",
+    "symbol": "Cη",
+    "name": "Cofiber of the stable Hopf map",
+    "aliases": [
+      "Ceta",
+      "C eta",
+      "C eta spectrum",
+      "cofiber of eta",
+      "cofiber of the Hopf map"
+    ],
+    "display": "$C\\eta$"
+  },
+  {
+    "id": "ba-finite",
+    "symbol": "BA",
+    "name": "Classifying space of a finite discrete group",
+    "aliases": [
+      "B A",
+      "BB",
+      "finite group classifying space",
+      "finite abelian group classifying space"
+    ],
+    "display": "$BA$"
+  },
+  {
+    "id": "ku-units",
+    "symbol": "GL_1(KU)",
+    "name": "Units of periodic complex K-theory",
+    "aliases": [
+      "GL1 KU",
+      "gl1 KU",
+      "spectrum of units of KU"
+    ],
+    "display": "$GL_1(\\mathrm{KU})$"
+  },
+  {
+    "id": "ku-p-complete",
+    "symbol": "KU_p^∧",
+    "name": "p-completed periodic complex K-theory",
+    "aliases": [
+      "KU_p^wedge",
+      "KU_p",
+      "p-complete KU",
+      "p-completed KU",
+      "p-adic KU",
+      "KU completed at p"
+    ],
+    "display": "$\\mathrm{KU}_p^\\wedge$"
+  },
+  {
+    "id": "thh-fq",
+    "symbol": "THH(Fq)",
+    "name": "Topological Hochschild homology of a finite field",
+    "aliases": ["THH(F_q)", "THH of finite fields"],
+    "display": "$\\mathrm{THH}(\\mathbb F_q)$"
+  },
+  {
+    "id": "thh-fp",
+    "symbol": "THH(𝔽ₚ)",
+    "name": "Topological Hochschild homology of the prime field",
+    "aliases": [
+      "THH(Fp)",
+      "THH(HF_p)",
+      "THH of Fp",
+      "THH(HFp)"
+    ],
+    "display": "$\\mathrm{THH}(\\mathbb F_p)$"
+  },
+  {
+    "id": "thh-z",
+    "symbol": "THH(ℤ)",
+    "name": "Topological Hochschild homology of the integers",
+    "aliases": [
+      "THH(Z)",
+      "THH of the integers",
+      "THH(HZ)"
+    ],
+    "display": "$\\mathrm{THH}(\\mathbb Z)$"
+  },
+  {
+    "id": "tc-perfect-field",
+    "symbol": "TC(k)",
+    "name": "Topological cyclic homology of a perfect field",
+    "aliases": [
+      "TC(Fp)",
+      "TC(Fq)",
+      "TC of a finite field",
+      "TC of a perfect field"
+    ],
+    "display": "$\\mathrm{TC}(k)$"
+  },
+  {
+    "id": "tc-minus-perfect-field",
+    "symbol": "TC^-(k)",
+    "name": "Negative topological cyclic homology of a perfect field",
+    "aliases": [
+      "TC^-(Fp)",
+      "TC^-(Fq)",
+      "TC minus of a perfect field"
+    ],
+    "display": "$\\mathrm{TC}^-(k)$"
+  },
+  {
+    "id": "tp-perfect-field",
+    "symbol": "TP(k)",
+    "name": "Periodic topological cyclic homology of a perfect field",
+    "aliases": [
+      "TP(Fp)",
+      "TP(Fq)",
+      "TP of a perfect field"
+    ],
+    "display": "$\\mathrm{TP}(k)$"
+  },
+  {
+    "id": "algebraic-k-fq",
+    "symbol": "K(Fq)",
+    "name": "Algebraic K-theory of a finite field",
+    "aliases": [
+      "K(F_q)",
+      "K(Fp)",
+      "algebraic K-theory of finite fields",
+      "Quillen finite fields"
+    ],
+    "display": "$K(\\mathbb F_q)$"
+  },
+  {
+    "id": "tc-sphere",
+    "symbol": "TC(𝕊)",
+    "name": "Topological cyclic homology of the sphere spectrum",
+    "aliases": [
+      "TC(S^0)",
+      "TC(S)",
+      "TC sphere",
+      "topological cyclic homology of the sphere"
+    ],
+    "display": "$\\mathrm{TC}(\\mathbb S)$"
+  },
+  {
+    "id": "bspin",
+    "symbol": "BSpin",
+    "display": "$B\\mathrm{Spin}$",
+    "name": "Classifying space of stable spin bundles",
+    "aliases": [
+      "B Spin",
+      "stable BSpin",
+      "classifying space of Spin"
+    ]
+  },
+  {
+    "id": "thh-mu",
+    "symbol": "THH(MU)",
+    "display": "$\\mathrm{THH}(\\mathrm{MU})$",
+    "name": "Absolute topological Hochschild homology of complex bordism",
+    "aliases": [
+      "THH of MU",
+      "topological Hochschild homology of MU"
+    ]
+  },
+  {
+    "id": "thh-bp",
+    "symbol": "THH(BP)",
+    "display": "$\\mathrm{THH}(\\mathrm{BP})$",
+    "name": "Absolute topological Hochschild homology of the Brown–Peterson spectrum",
+    "aliases": [
+      "THH of BP"
+    ]
+  },
+  {
+    "id": "thh-ell",
+    "symbol": "THH(ℓ)",
+    "display": "$\\mathrm{THH}(\\ell)$",
+    "name": "Absolute topological Hochschild homology of the connective Adams summand",
+    "aliases": [
+      "THH(ell)",
+      "THH of the connective Adams summand"
+    ]
+  },
+  {
+    "id": "thh-zp",
+    "symbol": "THH(ℤₚ)",
+    "display": "$\\mathrm{THH}(\\mathbb Z_p)$",
+    "name": "Absolute topological Hochschild homology of the discrete p-adic integers",
+    "aliases": [
+      "THH(Z_p)",
+      "THH(Zp)",
+      "THH of the p-adic integers",
+      "THH(Hℤₚ)"
+    ]
+  },
+  {
+    "id": "hzp",
+    "symbol": "ℤₚ",
+    "display": "$\\mathbb Z_p$",
+    "name": "Eilenberg–MacLane spectrum of the p-adic integers",
+    "aliases": [
+      "HZ_p",
+      "HZp",
+      "H(Z_p)",
+      "Hℤₚ"
+    ]
+  },
+  {
+    "id": "thh-fp-relative-hz",
+    "symbol": "THH(𝔽ₚ/ℤ)",
+    "display": "$\\mathrm{THH}(\\mathbb F_p/\\mathbb Z)$",
+    "name": "Derived Hochschild homology of the prime field over the integers",
+    "aliases": [
+      "THH(Fp/HZ)",
+      "THH(F_p/Z)",
+      "derived HH(Fp/Z)",
+      "THH(HFₚ/Hℤ)"
+    ]
+  },
+  {
+    "id": "thh-bp2",
+    "symbol": "THH(BP⟨2⟩)",
+    "display": "$\\mathrm{THH}(\\mathrm{BP}\\langle2\\rangle)$",
+    "name": "Topological Hochschild homology of the indicated form of truncated Brown–Peterson",
+    "aliases": [
+      "THH(BP<2>)",
+      "THH of BP<2>"
+    ]
+  }
+]

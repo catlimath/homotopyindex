@@ -1,0 +1,20 @@
+title: The Brown–Peterson coefficient ring $\mathrm{BP}_*$
+description: The graded ring $\mathrm{BP}_*$, height ideals, and the Hazewinkel and Araki generators.
+area: groups
+browseOrder: 32
+aliases:
+  - BP coefficients
+  - Hazewinkel generators
+  - Homotopy groups of BP
+sectionOrder:
+  - bp-coefficients
+  - bp-hazewinkel
+names:
+  - BP
+  - BP-theory
+  - Brown Peterson
+  - Brown Peterson spectrum
+  - Brown–Peterson spectrum
+  - BP coefficients
+  - homotopy groups of BP
+  - Hazewinkel generators

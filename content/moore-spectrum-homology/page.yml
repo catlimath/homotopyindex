@@ -1,0 +1,18 @@
+title: 'Homology of the Moore spectrum $\mathbb{S}/p^r$'
+description: 'The two cells lie in degrees zero and one. $\mathbb{S}/p^r$ is the cofiber of multiplication by $p^r$ on the sphere spectrum.'
+area: homology
+browseOrder: 160
+aliases:
+  - '$H_*$, $\mathrm{BP}_*$, $K(n)_*$ and $K$-homology of the Moore spectrum $S/p^r$'
+  - 'Homology of Moore spectra'
+sectionOrder:
+  - moore-general-homology
+  - 'moore-ordinary-homology'
+  - 'moore-bp-homology'
+  - 'moore-morava-k-homology'
+  - 'moore-topological-k-homology'
+names:
+  - S/p
+  - 𝕊/p
+  - Homology of S/p^r
+  - Homology of the Moore spectrum

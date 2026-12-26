@@ -1,0 +1,10 @@
+title: 'Arithmetic localization and completion of spectra'
+collection: true
+description: 'The effect of $p$-localization, rationalization, and $p$-completion on homotopy groups, and the arithmetic square for the Prüfer group.'
+introduction: 'On this page we discuss $p$-localization, rationalization, and $p$-completion of spectra, as well as the arithmetic fracture square.'
+area: functors
+browseOrder: 10
+sectionOrder: [arithmetic-localization, spectrum-completion, arithmetic-fracture]
+names:
+  - Arithmetic localization of spectra
+  - Localization and completion on homotopy groups

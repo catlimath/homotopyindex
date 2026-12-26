@@ -1,0 +1,19 @@
+title: Unoriented and oriented bordism · $\mathrm{MO}_*$ and $\mathrm{MSO}_*$
+description: Generators of $MO_*$ and of the torsion-free quotient of $MSO_*$, characteristic number tests, and Wall’s calculation of the torsion and its products.
+area: groups
+browseOrder: 120
+aliases:
+  - Unoriented and oriented bordism
+  - Thom bordism ring
+  - Wall oriented cobordism
+  - 'Unoriented and oriented bordism: $\pi_*\mathrm{MO}$, $\Omega^{SO}_n$ through dimension $12$ and $\Omega^{SO}_*$ modulo torsion'
+  - 'Unoriented and oriented bordism: $\mathrm{MO}_*$ and $\mathrm{MSO}_*$'
+sectionOrder:
+  - mo-coefficients
+  - mso-modulo-torsion
+  - mso-low-groups
+names:
+  - MO and MSO bordism groups
+  - unoriented and oriented cobordism
+introduction: 'We describe the unoriented and oriented bordism rings and the map between them that forgets the orientation of a manifold. This map is particularly useful for computing products involving torsion in oriented bordism, since it is injective on the torsion subgroup.'
+collection: true

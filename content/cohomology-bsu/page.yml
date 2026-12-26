@@ -1,0 +1,22 @@
+title: Cohomology of $BSU$
+description: 'Let $E$ be a homotopy-commutative ring spectrum with a complex orientation and $\iota\colon BSU\to BU$ the inclusion.'
+area: homology
+browseOrder: 50
+aliases:
+  - 'Cohomology of $BSU$: the quotient $E^*(BU)/(c_1^E(\det))$ and restriction from $BU$'
+  - Cohomology of $BSU$ and $BSU(n)$
+  - E^BSU
+  - E^*(BSU)
+  - K-theory of BSU(n)
+sectionOrder: [bsu-general-cohomology, bsu-bu-cohomology, bsu-whitney, bsu-cocycle-cohomology, ku-stable-bsu, ku-bsu-bsp-exterior-powers]
+sectionGroups:
+  'Complex $K$-theory': [ku-stable-bsu, ku-bsu-bsp-exterior-powers]
+
+names:
+  - H^*(BSU)
+  - E^*(BSU)
+  - cohomology of BSU
+  - cohomology of BSU(n)
+  - cohomology of the special unitary classifying space
+introduction: 'We describe the complex-oriented cohomology of $BSU$. Since an $SU$-bundle has trivial determinant, we can start with the cohomology of $BU$ and set the first Chern class of the determinant line equal to zero. We explain how this relation differs in general from setting the first Chern class of the bundle equal to zero.'
+collection: true

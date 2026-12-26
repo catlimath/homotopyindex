@@ -1,0 +1,28 @@
+title: 'Cohomology of dihedral and generalized quaternion groups'
+description: 'Restriction to the center and elementary abelian subgroups, quaternionic periodicity, and the Chern classes in $K(n)^*$ at $p=2$.'
+area: homology
+browseOrder: 250
+aliases:
+  - 'Cohomology of finite abelian groups, dihedral $2$-groups, and generalized quaternion groups'
+  - 'Cohomology of finite abelian groups, dihedral $2$-groups and generalized quaternion groups'
+  - 'Ordinary cohomology of finite groups: finite abelian, elementary abelian with $GL_r(\mathbb F_p)$, dihedral $2$-groups and generalized quaternion groups'
+  - group cohomology of finite groups
+  - cohomology of dihedral groups
+  - cohomology of quaternion groups
+  - H^*(BD_8;F_2)
+  - H^*(BQ_8;F_2)
+  - $K(n)$-cohomology of $BD_8$ and $BQ_8$
+  - Morava $K$-theory of $BD_8$ and $BQ_8$
+  - Morava K cohomology of the dihedral and quaternion groups of order 8
+  - Morava K-theory rings of BD8 and BQ8
+  - Morava $K$-cohomology rings of $BD_8$ and $BQ_8$ at heights $n\ge 2$
+sectionOrder:
+  - dihedral-mod-two-cohomology
+  - dihedral-restriction-klein-center
+  - quaternion-mod-two-cohomology
+  - generalized-quaternion-integral-cohomology
+  - morava-k-dihedral-quaternion-eight
+names:
+  - cohomology of dihedral 2 groups
+  - cohomology of generalized quaternion groups
+collection: true

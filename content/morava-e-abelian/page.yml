@@ -1,0 +1,15 @@
+title: '$E_n$-cohomology of finite abelian $p$-groups'
+description: 'Euler classes of characters give coordinates for restriction maps, transfers from proper subgroups, and Drinfeld level structures.'
+area: homology
+browseOrder: 255
+sectionOrder:
+  - en-abelian-ring
+  - en-abelian-restriction
+  - en-abelian-transfer
+  - en-abelian-level
+names:
+  - E_n^0(BA)
+  - Morava E theory of finite abelian groups
+  - Morava E theory of BA
+  - E_n cohomology of BA
+  - E_n^0(B(C_p)^r)

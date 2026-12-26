@@ -1,0 +1,17 @@
+js-yaml 4.1.1, vendored unmodified.
+
+Upstream:   https://github.com/nodeca/js-yaml (npm package "js-yaml")
+Licence:    MIT, see LICENSE in this directory (copied from the package).
+Package:    js-yaml@4.1.1, copied 2026-12-01. No network access is needed
+            to build or use the project.
+Files:
+  js-yaml.mjs  package path dist/js-yaml.mjs (standalone ES module)
+               sha256 efbc45850bf15f0c8ee3434983f512be656002d7507dc292c7ade4449b5d57fa
+  LICENSE      package path LICENSE
+               sha256 a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550
+npm tarball shasum (sha1): 854c292467705b699476e1a2decc0c8a3458806b
+
+Used only through tools/yaml.mjs, which loads with the YAML 1.2 core schema and
+rejects anchors/aliases, merge keys, collection keys, and other ambiguous input.
+To upgrade: replace both files from the new package version, update this file,
+and run node --test tools/yaml.test.mjs.

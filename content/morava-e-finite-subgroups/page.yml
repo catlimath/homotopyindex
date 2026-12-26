@@ -1,0 +1,18 @@
+title: 'Transfer ideals in the $E_n$-cohomology of symmetric groups and wreath products'
+description: 'The quotient by Young transfers represents finite subgroups of the formal group of $E_n$. For wreath products the additional data are characters valued in the quotient formal group.'
+area: homology
+browseOrder: 110
+aliases:
+  - Morava $E_n$-theory of $B\Sigma_m$ and $BA$
+  - Morava $E$-theory of elementary abelian and symmetric groups
+  - Morava $E$-theory of $B\Sigma_m$ and $B(C_p)^r$
+  - 'Morava $E$-theory of symmetric and finite abelian groups: rings, transfers and level structures'
+  - $E_n$-cohomology of $B\Sigma_m$ and $BA$
+sectionOrder:
+  - en-sigma-transfer
+  - en-wreath-young
+names:
+  - Transfer quotients for symmetric groups and wreath products
+  - Morava E transfer quotients
+  - Subgroup schemes and Morava E transfer ideals
+  - Transfer quotients in $E_n^0(B\Sigma_m)$ and $E_n^0(BA)$

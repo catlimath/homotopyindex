@@ -1,0 +1,443 @@
+{
+  "algebraic-k-finite-fields": [
+    "$K_i(\\mathbb F_q)$, field extensions and the cyclotomic trace"
+  ],
+  "algebraic-k-traces-connective-k": [
+    "$V(1)$-homotopy of $\\mathrm{TC}(\\ell)$, $K(\\ell/p)$ and $K(ku_p^\\wedge)$ at $p\\ge5$; the motivic associated graded of $A(1)_*\\mathrm{TC}(ko)$ at $2$",
+    "Algebraic $K$-theory and TC of $\\ell$, $ku$ and $ko$"
+  ],
+  "bordism-hopf-rings": [
+    "$H_*(\\underline{\\mathrm{MU}}_{2*})$ as the Ravenel–Wilson Hopf ring, and the $\\mathrm{BP}$ analogue with its polynomial generators"
+  ],
+  "bp-truncated-coefficients": [
+    "Coefficients of $\\mathrm{BP}\\langle n\\rangle$ and endomorphisms of $\\mathrm{BP}\\langle n-1\\rangle$ over it"
+  ],
+  "brown-peterson-cohomology": [
+    "Ordinary cohomology groups of $\\mathrm{BP}$"
+  ],
+  "brown-peterson-cooperations": [
+    "$\\mathrm{BP}_*$ and $\\mathrm{BP}_*\\mathrm{BP}$: Hazewinkel generators, units and coproduct",
+    "Brown–Peterson coefficients and cooperations",
+    "The Hopf algebroid $(\\mathrm{BP}_*,\\mathrm{BP}_*\\mathrm{BP})$",
+    "The cooperations $\\mathrm{BP}_*\\mathrm{BP}$"
+  ],
+  "chromatic-splitting": [
+    "Chromatic splitting at height two: $L_{K(1)}L_{K(2)}S^0$ at $p=2,3$"
+  ],
+  "chromatic-tate-fixed-points": [
+    "Tate spectra $X^{tG}$ and geometric fixed points $\\Phi^{C_p}X$",
+    "$K(n)$-local Tate vanishing, $(\\mathrm{KU}_p^\\wedge)^{tC_p}$, and the type of $\\Phi^{C_p}$"
+  ],
+  "classical-group-homotopy": [
+    "Homotopy groups of $O$, $SO$, $U$, $SU$ and $Sp$: Bott periodicity, stable ranges and the first unstable unitary groups",
+    "Homotopy groups of $O(n)$, $SO(n)$, $U(n)$, $SU(n)$ and $Sp(n)$"
+  ],
+  "classifying-mapping-spaces": [
+    "Mapping spaces $BA\\to BB$ and $BA\\to\\mathbb{CP}^\\infty$ for finite groups, and $BSU\\to BU$"
+  ],
+  "cohomology-bcp": [
+    "Cohomology of $BC_p$ and the $p$-series"
+  ],
+  "cohomology-bsp": [
+    "Cohomology of $BSp(n)$ and $BSp$: quaternionic classes $q_i$ and pullback of Chern classes",
+    "Cohomology of $BSp$ and $BSp(n)$"
+  ],
+  "cohomology-bspin": [
+    "Cohomology of $B\\mathrm{Spin}$: Stiefel–Whitney classes mod $2$ and Pontryagin classes away from $2$",
+    "Cohomology of $B\\mathrm{Spin}$"
+  ],
+  "cohomology-bsu": [
+    "Cohomology of $BSU$: the quotient $E^*(BU)/(c_1^E(\\det))$ and restriction from $BU$",
+    "Cohomology of $BSU$",
+    "Cohomology of $BSU$ and $BSU(n)$"
+  ],
+  "cohomology-bu": [
+    "Cohomology of $BU$: power series in the universal Chern classes $c_i$",
+    "Cohomology of $BU$",
+    "$\\mathrm{KU}$-cohomology of $BT^n$, $BU(n)$, $BSU(n)$, $BSp(n)$, $BU$, $BSU$ and $BSp$",
+    "Complex $K$-theory of $BT^n$, $BU(n)$, $BSU(n)$, $BSp(n)$, $BU$, $BSU$ and $BSp$",
+    "Complex $K$-theory of $BT^n$, $BU(n)$, $BSU(n)$ and $BSp(n)$",
+    "Cohomology of $BU$ and $BU(n)$"
+  ],
+  "cohomology-cp": [
+    "Cohomology of $\\mathbb{CP}^n$ and $\\mathbb{CP}^\\infty$: complex orientations and real $K$-theory",
+    "Cohomology of $\\mathbb{CP}^n$ and $\\mathbb{CP}^\\infty$"
+  ],
+  "cohomology-hp": [
+    "Cohomology of $\\mathbb{HP}^m$ and $\\mathbb{HP}^\\infty$: the quaternionic line class $q_1=-c_2^E$"
+  ],
+  "cohomology-symmetric-groups": [
+    "Cohomology of the finite symmetric groups on fewer than $p^2$ letters"
+  ],
+  "complex-bordism": [
+    "The ring $\\mathrm{MU}_*$, the classes $[\\mathbb{CP}^n]$, the integral Hurewicz map and the Quillen splitting of $\\mathrm{MU}_{(p)}$"
+  ],
+  "complex-bordism-cooperations": [
+    "The cooperations $\\mathrm{MU}_*\\mathrm{MU}$ and the Landweber–Novikov operations",
+    "Complex bordism cooperations $\\mathrm{MU}_*\\mathrm{MU}$"
+  ],
+  "complex-grassmannians-flags": [
+    "Complex Grassmannians and flags: integral Schubert products and the complex-oriented Grassmannian ring",
+    "Cohomology of $Gr(k,n)$ and $Fl(n)$",
+    "Cohomology of $Gr(k,n)$, $Gr(k,\\infty)$ and $Fl(n)$"
+  ],
+  "connective-topological-k-theory": [
+    "$\\pi_*ko$, $\\pi_*ku$, Wood’s cofiber sequence, mod-2 homology",
+    "Connective $K$-theory: $ko$ and $ku$",
+    "Connective real and complex $K$-theory: $\\mathrm{ko}$ and $\\mathrm{ku}$"
+  ],
+  "dual-steenrod-algebra": [
+    "The dual Steenrod algebra at $2$ and odd primes: Milnor generators and coproduct"
+  ],
+  "equivariant-ordinary-coefficients": [
+    "$RO(C_2)$-graded coefficients of $H\\underline{\\mathbb F}_2$ and $H\\underline{\\mathbb Z}$",
+    "$RO(C_2)$-graded cohomology of a point"
+  ],
+  "finite-periodic-self-maps": [
+    "$v_1$-self-maps of $S/p$, $v_2$-self-maps of $V(1)$ and $A_1$, and $\\mathrm{BP}_*V(2)$"
+  ],
+  "gross-hopkins-duality": [
+    "The Gross–Hopkins dualizing spectrum $I_n$: Morava module and determinant sphere"
+  ],
+  "group-ring-mapping-space": [
+    "Algebra maps out of $E[X]$: units for $BSU$ and $\\mathbb Z$, maps to $\\mathrm{KU}_p^\\wedge$ for $\\mathbb{CP}^\\infty$ and $BC_p$"
+  ],
+  "height-two-finite-spectra": [
+    "Height-two local homotopy of $S/p$ and $S/(p,v_1^N)$"
+  ],
+  "height-two-power-operations": [
+    "Height-two total power operations at $p=2$ (Rezk) and $p=3$ (Zhu)",
+    "Power operations in height-two Morava $E$-theory",
+    "Power operations in Morava $E_2$-theory"
+  ],
+  "homology-bcp": [
+    "Homology and Pontryagin products of $BC_p$"
+  ],
+  "homology-bsp": [
+    "Homology of $BSp$: the polynomial generators, complexification to $BSU$ and $BU$, quaternionification from $BU$",
+    "Homology of $BSp$",
+    "Homology of $BSp$ and $BSp(n)$"
+  ],
+  "homology-bspin": [
+    "Homology of $B\\mathrm{Spin}$: homology rings mod $2$, away from $2$, and in $K(1)$ and $K(2)$",
+    "Homology of $B\\mathrm{Spin}$"
+  ],
+  "homology-bsu": [
+    "Homology of $BSU$ and $BSU(n)$: cocycle presentation, generators $d_k$, and the map to $BU$",
+    "Homology of $BSU$ and $BSU(n)$"
+  ],
+  "homology-cp": [
+    "Homology of $\\mathbb{CP}^\\infty$ in complex-oriented theories and real $K$-theory",
+    "Homology of $\\mathbb{CP}^\\infty$",
+    "Homology of $\\mathbb{CP}^n$ and $\\mathbb{CP}^\\infty$"
+  ],
+  "homology-hp": [
+    "Homology of $\\mathbb{HP}^m$ and $\\mathbb{HP}^\\infty$: the dual basis $\\gamma_j$ and the map from $\\mathbb{CP}^\\infty$"
+  ],
+  "homology-symmetric-groups": [
+    "Homology of the finite symmetric groups"
+  ],
+  "johnson-wilson-theory": [
+    "$E(n)_*$, $E(n)_*E(n)$ and the Bockstein spectral sequence for $ER(2)$"
+  ],
+  "k-theory-adams-operations": [
+    "Adams operations on the Bott powers and on $\\mathrm{KU}^*(C\\eta)$; the $K(1)$-local logarithm",
+    "Operations in $\\mathrm{KU}$ and $\\mathrm{KO}$"
+  ],
+  "k-theory-finite-abelian-groups": [
+    "$K$-theory of $BG$ for finite $G$",
+    "$K$-cohomology of finite groups: $\\mathrm{KU}^*(BG)$ and $\\mathrm{KO}^*(B(C_2)^r)$"
+  ],
+  "k-theory-truncated-polynomials": [
+    "$K\\bigl(k[x]/(x^e),(x)\\bigr)$ and weight summands of $\\mathrm{THH}$ and $\\mathrm{TC}$ over perfect fields of characteristic $p$"
+  ],
+  "ku-cooperations": [
+    "Cooperations in periodic complex $K$-theory",
+    "The cooperations $\\mathrm{KU}_*\\mathrm{KU}$"
+  ],
+  "ku-homology-finite-groups": [
+    "$K$-homology of $BG$ for finite $G$",
+    "$K$-homology of finite groups: $\\mathrm{KU}_*(BG)$ and $\\mathrm{KO}_*(B(C_2)^r)$"
+  ],
+  "ku-zero-space-hopf-ring": [
+    "The integral Hopf ring of $\\mathbb Z\\times BU$: direct sum and tensor product",
+    "The Hopf ring of $BU\\times\\mathbb Z$"
+  ],
+  "lens-projective-cohomology": [
+    "Cup products on lens spaces and $\\mathbb{RP}^n$; integral cohomology of $(\\mathbb{RP}^\\infty)^r$",
+    "$\\mathrm{KU}$- and $\\mathrm{KO}$-cohomology of $L^{2d-1}(m)$ and $\\mathbb{RP}^n$",
+    "$K$-theory of $L^{2d-1}(m)$ and $\\mathbb{RP}^n$",
+    "Complex and real $K$-theory of lens spaces and $\\mathbb{RP}^n$",
+    "Cohomology of lens spaces $L^{2d-1}(m)$, $\\mathbb{RP}^n$ and $(\\mathbb{RP}^\\infty)^r$"
+  ],
+  "local-picard-groups": [
+    "$K(n)$-local Picard groups: the algebraic group, large primes and heights one and two"
+  ],
+  "local-sphere-homotopy": [
+    "Local sphere homotopy at heights one and two; rational homotopy at all heights"
+  ],
+  "loop-space-homology": [
+    "The Pontryagin rings of $\\Omega S^{n+1}$, $\\Omega\\Sigma X$, $\\Omega SU(n)$ and $\\Omega Sp(n)$"
+  ],
+  "moore-spectrum-homology": [
+    "$H_*$, $\\mathrm{BP}_*$, $K(n)_*$ and $K$-homology of the Moore spectrum $S/p^r$"
+  ],
+  "morava-e-characters": [
+    "Hopkins–Kuhn–Ravenel characters and the height-two to height-one character of $B\\Sigma_p$",
+    "Character maps in Morava $E_n$-theory"
+  ],
+  "morava-e-eilenberg-maclane-cohomology": [
+    "Morava $E$-cohomology of integral and finite abelian Eilenberg–Mac Lane spaces",
+    "Morava $E$-cohomology of $K(A,q)$"
+  ],
+  "morava-e-eilenberg-maclane-homology": [
+    "Completed Morava $E$-homology of $K(\\mathbb Z/p^r,q)$"
+  ],
+  "morava-e-finite-general-linear": [
+    "Morava $E$-cohomology of $B\\mathrm{GL}_d(\\mathbb F_q)$ for $p$ odd and $q\\equiv1\\pmod p$",
+    "Morava $E$-cohomology of $B\\mathrm{GL}_d(\\mathbb F_q)$",
+    "Morava $E$-cohomology of $B\\mathrm{GL}(\\mathbb F_q)$ and $B\\mathrm{GL}_d(\\mathbb F_q)$"
+  ],
+  "morava-e-finite-subgroups": [
+    "Morava $E$-theory of $B\\Sigma_m$ and $B(C_p)^r$",
+    "Morava $E_n$-theory of $B\\Sigma_m$ and $BA$",
+    "$E_n$-cohomology of $B\\Sigma_m$ and $BA$"
+  ],
+  "morava-e-free-loops": [
+    "Morava $E$-cohomology of $\\mathcal L^h BA$"
+  ],
+  "morava-e-homotopy-fixed-points": [
+    "Morava $E$-theory homotopy fixed points: $C_2$ and $C_4$ at $2$, $G_{24}$ and $SD_{16}$ at $3$, and $C_p$ at height $p-1$",
+    "Homotopy fixed points $E_n^{hG}$ of Morava $E$-theory"
+  ],
+  "morava-e-theory": [
+    "Morava $E$-theory: coefficients, completed cooperations and stable operations"
+  ],
+  "morava-k-eilenberg-maclane": [
+    "$K(n)_*K(\\mathbb Z/p^j,q)$ at odd primes: Hopf algebras and Hopf ring",
+    "Morava $K$-homology of $K(\\mathbb Z/p^j,q)$ at odd primes",
+    "$K(n)$-homology of $K(\\mathbb Z/p^j,q)$ at odd primes",
+    "$K(n)$-homology of $K(\\mathbb Z/2^r,q)$",
+    "Morava $K$-homology of $K(\\mathbb Z/2^r,q)$",
+    "$K(n)$-homology of $K(A,q)$ for finite abelian $A$",
+    "$K(n)$-homology of $K(\\mathbb Z,q)$",
+    "Morava $K$-homology of $K(\\mathbb Z,q)$"
+  ],
+  "morava-k-finite-eilenberg-maclane-cohomology": [
+    "Morava $K$-cohomology of finite abelian Eilenberg–Mac Lane spaces",
+    "Morava $K$-cohomology of $K(A,q)$ for finite abelian $A$",
+    "$K(n)$-cohomology of $K(A,q)$ for finite abelian $A$",
+    "$K(n)$-cohomology of $K(\\mathbb Z,q)$",
+    "Morava $K$-cohomology of $K(\\mathbb Z,q)$"
+  ],
+  "morava-k-orthogonal-homology": [
+    "Morava $K$-homology of $BO$, $BO(q)$ and the Thom spaces $MO(q)$ at $2$",
+    "Morava $K$-homology of $BO$, $BO(q)$ and $MO(q)$",
+    "$K(n)$-homology of $BO$, $BO(q)$ and $MO(q)$"
+  ],
+  "morava-k-theory": [
+    "$K(n)_*$ and the cooperation algebra $K(n)_*K(n)$"
+  ],
+  "morava-stabilizer-actions": [
+    "Actions on $\\pi_*E_n$: central units, Teichmüller units, Frobenius and $G_{24}$ at $2$ and $3$",
+    "The Morava stabilizer action on $\\pi_* E_n$"
+  ],
+  "morava-stabilizer-cyclic": [
+    "Cyclic stabilizer actions on $\\pi_*E_n$: $C_p$ at height $p-1$ and group cohomology",
+    "Cyclic subgroup actions on $\\pi_* E_n$"
+  ],
+  "morava-stabilizer-groups": [
+    "Morava stabilizer groups: Honda units, height-two subgroups and continuous cohomology"
+  ],
+  "ordinary-abelian-eilenberg-maclane-maps": [
+    "Mod-$p$ cohomology of $K(A,q)$ and maps of finitely generated abelian groups",
+    "Mod-$2$ cohomology of $K(\\mathbb Z/2^r,n)$ and $K(\\mathbb Z,n)$",
+    "Mod-$p$ cohomology of $K(\\mathbb Z/p^r,n)$ and $K(\\mathbb Z,n)$ at odd primes",
+    "Mod-$p$ cohomology of $K(A,q)$ for finitely generated $A$"
+  ],
+  "ordinary-classical-groups": [
+    "Cohomology of $U(n)$, $SU(n)$, $Sp(n)$ and $SO(n)$: exterior generators and the $2$-torsion of $SO(n)$",
+    "Cohomology of $U(n)$, $SU(n)$, $Sp(n)$ and $SO(n)$"
+  ],
+  "ordinary-finite-general-linear": [
+    "Mod-$\\ell$ cohomology of $B\\mathrm{GL}_d(\\mathbb F_q)$ for $\\ell\\nmid q$",
+    "Ordinary cohomology of $B\\mathrm{GL}_d(\\mathbb F_q)$"
+  ],
+  "orthogonal-classifying-spaces": [
+    "$H^*(BO(n))$ and $H^*(BSO(n))$: integral and mod-$2$ rings, Pontryagin and Euler classes",
+    "Cohomology of $BO$, $BSO$, $BO(n)$ and $BSO(n)$"
+  ],
+  "orthogonal-complex-oriented-cohomology": [
+    "Cohomology of $BO(q)$ in $\\mathrm{BP}$ and $K(n)$, and of $MO(q)$ in $K(n)$, at $2$",
+    "$\\mathrm{BP}$- and Morava $K$-cohomology of $BO(q)$ and $MO(q)$",
+    "$\\mathrm{BP}$- and Morava $K$-cohomology of $BO$, $BO(q)$ and $MO(q)$",
+    "$\\mathrm{BP}$- and $K(n)$-cohomology of $BO$, $BO(q)$ and $MO(q)$"
+  ],
+  "periodic-stable-families": [
+    "Image of $J$ in $\\pi_{4k-1}S^0$; $\\beta_1$ and $d_{2p-1}(\\beta_{p/p})$ at odd $p$"
+  ],
+  "periodic-topological-k-theory": [
+    "Periodic real and complex $K$-theory",
+    "Periodic real and complex $K$-theory: $\\mathrm{KO}$ and $\\mathrm{KU}$"
+  ],
+  "special-unitary-bordism": [
+    "$\\mathrm{MSU}_*$ through degree 18, generators of $\\mathrm{MSU}_*[1/2]$ and the map to $\\mathrm{MU}_*$"
+  ],
+  "sphere-infinite-loop-homology": [
+    "Dyer–Lashof generators of $H_*(Q_0S^0;\\mathbb F_2)$ and $H_*(QS^n;\\mathbb F_2)$ for $n\\ge1$"
+  ],
+  "spheres": [
+    "Homotopy groups of spheres: stable stems 0–60 and $\\pi_m(S^n)$ for $2\\le n\\le6$, $1\\le m\\le16$"
+  ],
+  "spin-bordism-coefficients": [
+    "Integral spin bordism groups through dimension 16",
+    "Spin bordism $\\Omega_*^{\\mathrm{Spin}}$",
+    "String bordism $\\Omega_*^{\\mathrm{String}}$",
+    "Integral string bordism groups through dimension 15"
+  ],
+  "spin-string-orientations": [
+    "The Atiyah–Bott–Shapiro orientation $\\mathrm{MSpin}\\to ko$ and the Witten genus"
+  ],
+  "steenrod-algebra": [
+    "The Steenrod algebra of stable cohomology operations",
+    "The Steenrod algebra of stable cohomology operations: $\\mathcal A$"
+  ],
+  "steenrod-algebra-actions": [
+    "Steenrod squares and reduced powers: Adem relations and the action on real and complex projective spaces"
+  ],
+  "steenrod-comodule-homology": [
+    "Steenrod coactions on $H_*(\\mathrm{BP}\\langle n\\rangle;\\mathbb F_p)$ and $H_*(\\mathrm{tmf};\\mathbb F_2)$"
+  ],
+  "syntomic-connective-morava-k": [
+    "Syntomic cohomology of $k(2)$ at $p=2$ modulo $(2,v_1,v_2,v_3)$: dimension and basis bidegrees"
+  ],
+  "thh-adams-summand": [
+    "THH of $\\ell$: $p$-local homotopy, mod-$p$ homology, and reductions by $p$ and $v_1$"
+  ],
+  "thh-brown-peterson": [
+    "$\\pi_*\\mathrm{THH}(\\mathrm{BP})$ as an exterior algebra over $\\mathrm{BP}_*$"
+  ],
+  "thh-complex-bordism": [
+    "The integral homotopy ring of $\\mathrm{THH}(\\mathrm{MU})$, its unit and its augmentation"
+  ],
+  "thh-fp-relative-integers": [
+    "THH of $\\mathbb F_p$ relative to $\\mathbb Z$: the divided power algebra $\\mathrm{HH}_*(\\mathbb F_p/\\mathbb Z)$"
+  ],
+  "thh-integers": [
+    "THH of $\\mathbb Z$ and of the $p$-local integers $\\mathbb Z_{(p)}$"
+  ],
+  "thh-p-adic-integers": [
+    "THH of the $p$-adic integers $\\mathbb Z_p$: completed and uncompleted",
+    "Relative THH of $\\mathbb Z_p$ over $\\mathbb S[z]$",
+    "THH of $\\mathbb Z_p$ relative to $\\mathbb S[z]$, with $z\\mapsto p$"
+  ],
+  "thh-polynomial-rings-characteristic-p": [
+    "THH of polynomial rings over $\\mathbb F_p$ and over perfect fields of characteristic $p$",
+    "THH of $k[t_1,\\ldots,t_d]$ in characteristic $p$"
+  ],
+  "thh-spherical-polynomial-rings": [
+    "THH of the spherical polynomial rings $\\mathbb S[\\mathbb N]=\\mathbb S[t]$ and $\\mathbb S[\\mathbb N^d]$",
+    "THH of spherical polynomial rings $\\mathbb S[t_1,\\ldots,t_d]$",
+    "THH of the spherical Laurent ring $\\mathbb S[t^{\\pm1}]$",
+    "THH of the spherical Laurent ring $\\mathbb S[\\mathbb Z]=\\mathbb S[t^{\\pm1}]$",
+    "THH of $\\mathbb S[t_1,\\ldots,t_d]$ and $\\mathbb S[t^{\\pm1}]$"
+  ],
+  "tmf-full-level-two": [
+    "Topological modular forms for $\\Gamma(2)$",
+    "Topological modular forms with full level $2$ structure",
+    "Topological modular forms for $\\Gamma(2)$: $\\mathrm{TMF}(2)$ and $\\mathrm{Tmf}(2)$"
+  ],
+  "tmf-hurewicz": [
+    "The $\\mathrm{tmf}$-Hurewicz image at $2$ through degree $48$ and at $3$"
+  ],
+  "tmf-level-five": [
+    "Periodic TMF at levels $\\Gamma_1(5)$ and $\\Gamma_0(5)$: coefficients, diamond operators and $5$-isogenies"
+  ],
+  "tmf-picard-groups": [
+    "$\\operatorname{Pic}(\\mathrm{TMF})\\cong\\mathbb Z/576$ and $\\operatorname{Pic}(\\mathrm{Tmf})\\cong\\mathbb Z\\oplus\\mathbb Z/24$",
+    "Picard groups of $\\mathrm{TMF}$ and $\\mathrm{Tmf}$"
+  ],
+  "topological-cyclic-homology-sphere": [
+    "Topological cyclic homology of $\\mathbb S$",
+    "The splitting of $\\mathrm{TC}(\\mathbb S)_p^\\wedge$ and the relative trace for $\\mathbb S\\to H\\mathbb Z$",
+    "Topological cyclic homology of $\\mathbb S$: $\\mathrm{TC}(\\mathbb S)_p^\\wedge$"
+  ],
+  "topological-hochschild-homology-discrete-rings": [
+    "THH of $\\mathbb F_p$ and of perfect fields of characteristic $p$",
+    "$\\mathrm{THH}(k)$ for perfect fields of characteristic $p$",
+    "$\\mathrm{TC}(k)$ for perfect fields of characteristic $p$",
+    "$p$-complete TC, $\\mathrm{TC}^-$ and TP of perfect fields of characteristic $p$"
+  ],
+  "topological-modular-forms": [
+    "Level-one topological modular forms: coefficients, modular forms, the edge map and $q$-expansions"
+  ],
+  "topological-modular-forms-level": [
+    "TMF at levels $\\Gamma_1(3)$, $\\Gamma_0(3)$ and $\\Gamma_0(2)$: coefficient rings, isogenies and the cusp map",
+    "TMF with level $\\Gamma_0(2)$, $\\Gamma_0(3)$ or $\\Gamma_1(3)$ structure"
+  ],
+  "torus-homology-cohomology": [
+    "Pontryagin products in $E_*(T^r)$, cup products in $E^*(T^r)$, and maps between tori",
+    "Homology and cohomology of $T^r$"
+  ],
+  "traces-truncated-brown-peterson": [
+    "$V(2)$-homotopy of THH and TC of $\\mathrm{BP}\\langle2\\rangle$ at $p\\ge7$"
+  ],
+  "unoriented-oriented-bordism": [
+    "Unoriented and oriented bordism: $\\pi_*\\mathrm{MO}$, $\\Omega^{SO}_n$ through dimension $12$ and $\\Omega^{SO}_*$ modulo torsion",
+    "Unoriented and oriented bordism: $\\mathrm{MO}_*$ and $\\mathrm{MSO}_*$"
+  ],
+  "unstable-e8-periodic-homotopy": [
+    "The $v_1$-periodic homotopy groups of $E_8$ at $3$ and $5$",
+    "$v_1$-periodic homotopy of $E_8$"
+  ],
+  "unstable-sphere-goodwillie": [
+    "The Goodwillie layers and periodic homotopy of odd spheres"
+  ],
+  "unstable-unitary-periodic-homotopy": [
+    "The $2$-primary $v_1$-periodic homotopy groups $v_1^{-1}\\pi_*SU(3)$",
+    "$v_1$-periodic homotopy of $SU(3)$"
+  ],
+  "weierstrass-hopf-algebroids": [
+    "Weierstrass Hopf algebroid, its 3-local reduction, and the quadratic-curve algebroid of $ko$",
+    "Hopf algebroids of curves for $\\mathrm{tmf}$ and $ko$"
+  ],
+  "homology-bu": [
+    "$\\mathrm{KU}$-homology of $BT^n$, $BU(n)$, $BSU(n)$ and $BSp(n)$",
+    "Homology of $BU$ and $BU(n)$"
+  ],
+  "homology-lens-projective": [
+    "$\\mathrm{KU}$- and $\\mathrm{KO}$-homology of $\\mathbb{RP}^m$ and $L^{2h-1}(p)$",
+    "$\\mathrm{KO}$-homology of $\\mathbb{RP}^m$ and $L^{2h-1}(p)$",
+    "Real $K$-homology of $\\mathbb{RP}^m$ and $L^{2h-1}(p)$",
+    "Homology of lens spaces $L^{2d-1}(m)$, $\\mathbb{RP}^n$ and $(\\mathbb{RP}^\\infty)^r$"
+  ],
+  "cohomology-finite-groups": [
+    "$K(n)$-cohomology of $BD_8$ and $BQ_8$",
+    "Morava $K$-cohomology rings of $BD_8$ and $BQ_8$ at heights $n\\ge 2$",
+    "Morava $K$-theory of $BD_8$ and $BQ_8$"
+  ],
+  "johnson-wilson-cooperations": [
+    "The cooperations $E(n)_*E(n)$"
+  ],
+  "morava-k-cooperations": [
+    "The cooperations $K(n)_*K(n)$"
+  ],
+  "morava-e-cooperations": [
+    "The completed cooperations $\\pi_*L_{K(n)}(E_n\\otimes E_n)$"
+  ],
+  "homology-bo": [
+    "Homology of $BO$, $BSO$, $BO(n)$ and $BSO(n)$"
+  ],
+  "cohomology-bu-covers": [
+    "Cohomology of $BU\\langle2k\\rangle$"
+  ],
+  "homology-bu-covers": [
+    "Homology of $BU\\langle2k\\rangle$"
+  ],
+  "homology-abelian-eilenberg-maclane": [
+    "Mod-$p$ homology of $K(A,q)$ for finitely generated $A$"
+  ],
+  "loop-space-cohomology": [
+    "Cohomology of $\\Omega S^{n+1}$ and $\\Omega Sp$"
+  ]
+}

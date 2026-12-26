@@ -1,0 +1,22 @@
+title: 'Cohomology of $\mathbb{CP}^\infty$'
+description: 'The tensor product of lines on $\mathbb{CP}^\infty$ determines the formal group law of a complex orientation.'
+area: homology
+browseOrder: 10
+aliases:
+  - 'Cohomology of $\mathbb{CP}^n$ and $\mathbb{CP}^\infty$'
+  - 'Cohomology of $\mathbb{CP}^n$ and $\mathbb{CP}^\infty$: complex orientations and real $K$-theory'
+  - 'Cohomology of $\mathbb{CP}^n$ and $\mathbb{CP}^\infty$: the orientation class, tensor product of lines and $\mathrm{KU}$ operations'
+  - 'Cohomology of complex projective spaces'
+  - 'E^CP infinity'
+  - 'E^*(CP infinity)'
+  - 'cohomology of BU(1)'
+sectionOrder: [cp-general-cohomology, cp-bu-line-cohomology, ku-line-power, cp-infinite-ko, cp-finite-ko]
+sectionGroups:
+  'Complex and real $K$-theory': [ku-line-power, cp-infinite-ko, cp-finite-ko]
+
+names:
+  - H^*(CP^∞)
+  - cohomology of CP
+  - cohomology of CP^n
+  - cohomology of CP∞
+  - cohomology of complex projective space

@@ -1,0 +1,22 @@
+title: Hopf algebroids of curves for $\mathrm{tmf}$ and $\mathrm{ko}$
+description: The Weierstrass and quadratic Hopf algebroids, the $\mathrm{ku}$ cover of $\mathrm{ko}$, and smaller presentations for $\mathrm{tmf}$ at $p=2$ and $p=3$.
+area: operations
+browseOrder: 80
+aliases:
+  - Weierstrass and quadratic-curve Hopf algebroids
+  - elliptic curve Hopf algebroid
+  - Weierstrass Hopf algebroid
+  - Hopf algebroid for tmf
+  - Hopf algebroid for ko
+  - Weierstrass Hopf algebroid, its 3-local reduction, and the quadratic-curve algebroid of $ko$
+  - Hopf algebroids of curves for $\mathrm{tmf}$ and $ko$
+sectionOrder:
+  - weierstrass-hopf-algebroid
+  - bo-quadratic-hopf-algebroid
+  - weierstrass-three-local-reduction
+  - weierstrass-two-local-reduction
+names:
+  - Hopf algebroids of elliptic and quadratic curves
+  - Weierstrass Hopf algebroid
+introduction: 'Here we describe two Hopf algebroids that arise in computing the homotopy groups of $\mathrm{tmf}$ and $\mathrm{ko}$. For $\mathrm{tmf}$ we work with Weierstrass equations and changes of coordinates. We will see how a similar description for $\mathrm{ko}$ arises by looking at the tangents at a singular point of a Weierstrass cubic.'
+collection: true

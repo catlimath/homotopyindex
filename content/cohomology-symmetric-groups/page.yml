@@ -1,0 +1,33 @@
+title: Cohomology of $B\Sigma_m$
+description: The full $E_n$-cohomology ring at $m=p$, the rank at arbitrary $m$, and cup products, transfers, and restriction in ordinary cohomology.
+area: homology
+browseOrder: 90
+aliases:
+  - Cohomology of the finite symmetric groups on fewer than $p^2$ letters
+  - ordinary cohomology of symmetric groups
+  - H^*(B Sigma_m; F_p)
+sectionOrder:
+  - en-symmetric-groups-additive
+  - en-sym-prime-full-ring
+  - bsigma-abelian-sylow-cup
+  - bsigma-mod-two-cup
+  - bsigma-mod-odd-cup
+  - bsigma-block-sum-cohomology
+  - bsigma-stabilization-cohomology
+collection: true
+sectionGroups:
+  '$E_n$-cohomology':
+    - en-symmetric-groups-additive
+    - en-sym-prime-full-ring
+  'Ordinary cohomology':
+    - bsigma-abelian-sylow-cup
+    - bsigma-mod-two-cup
+    - bsigma-mod-odd-cup
+  'Restriction to block subgroups':
+    - bsigma-block-sum-cohomology
+    - bsigma-stabilization-cohomology
+names:
+  - cohomology of B Sigma m
+  - cohomology of symmetric groups
+  - cohomology of the symmetric group on m letters
+introduction: 'On this page we collect some calculations of the cohomology of symmetric groups. We begin with Morava $E$-theory, where we give the rank for every symmetric group and describe the ring explicitly for $\Sigma_p$. We then turn to ordinary cohomology.'

@@ -1,0 +1,26 @@
+title: Cohomology of $BU$
+description: 'The universal Chern classes restrict to the elementary symmetric functions in the Chern roots.'
+area: homology
+browseOrder: 30
+aliases:
+  - 'Cohomology of $BU$: power series in the universal Chern classes $c_i$'
+  - Cohomology of $BU$ and $BU(n)$
+  - E^BU
+  - E^*(BU)
+  - $\mathrm{KU}$-cohomology of $BT^n$, $BU(n)$, $BSU(n)$, $BSp(n)$, $BU$, $BSU$ and $BSp$
+  - Complex $K$-theory of $BT^n$, $BU(n)$, $BSU(n)$, $BSp(n)$, $BU$, $BSU$ and $BSp$
+  - Complex $K$-theory of $BT^n$, $BU(n)$, $BSU(n)$ and $BSp(n)$
+  - K-theory of BU(n)
+  - K^0(BU(n)) exterior powers
+  - K-theory of BT^n
+sectionOrder: [bu-general-cohomology, bu-finite-rank-cohomology, bu-whitney, bu-tensor, bu-dual, bu-det-cohomology, ku-stable-classifying, ku-bu-n-representation, ku-torus-unitary-pullback]
+sectionGroups:
+  'Operations on vector bundles': [bu-whitney, bu-tensor, bu-dual, bu-det-cohomology]
+  'Complex $K$-theory': [ku-stable-classifying, ku-bu-n-representation, ku-torus-unitary-pullback]
+
+names:
+  - H^*(BU)
+  - E^*(BU)
+  - cohomology of BU
+  - cohomology of BU(n)
+  - cohomology of the unitary classifying space

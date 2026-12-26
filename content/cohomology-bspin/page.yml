@@ -1,0 +1,24 @@
+title: Cohomology of $B\mathrm{Spin}$ and $B\mathrm{Spin}(n)$
+description: Power series generators for $K(1)$, $K(2)$, and complex-oriented theories away from $2$. Stiefel–Whitney classes and integral spin classes in stable and finite rank.
+area: homology
+browseOrder: 330
+aliases:
+  - 'Cohomology of $B\mathrm{Spin}$: Stiefel–Whitney classes mod $2$ and Pontryagin classes away from $2$'
+  - Cohomology of $B\mathrm{Spin}$
+  - H^*(BSpin)
+  - cohomology of BSpin
+  - spin characteristic classes
+  - H^*(BO<4>)
+sectionOrder:
+  - bspin-low-height-morava-k-cohomology
+  - bspin-oriented-away-two-cohomology
+  - bspin-mod-two-cohomology
+  - bspin-finite-mod-two-cohomology
+  - bspin-rational-cohomology
+  - bspin-integral-cohomology
+  - bspin-integral-ring
+names:
+  - cohomology of BSpin
+  - cohomology of BSpin(n)
+  - cohomology of the spin classifying space
+collection: true

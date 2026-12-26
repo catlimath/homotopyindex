@@ -1,0 +1,16 @@
+title: 'The cooperations $\mathrm{MU}_*\mathrm{MU}$'
+description: 'The two orientations on $\mathrm{MU}\otimes\mathrm{MU}$ differ by a strict change of coordinate. Its coefficients give polynomial generators for the cooperations; the dual operations act on complex bordism classes.'
+area: operations
+browseOrder: 60
+aliases: ['Complex bordism cooperations $\mathrm{MU}_*\mathrm{MU}$', 'The cooperations $\mathrm{MU}_*\mathrm{MU}$ and the Landweber–Novikov operations', 'MU cooperations', 'Landweber–Novikov algebra', 'Lazard Hopf algebroid', 'complex bordism operations']
+sectionOrder: [mu-cooperation-algebra, mu-mu-hopf-algebroid, mu-cooperation-coproduct, mu-right-unit-classes, mu-stable-dual, mu-landweber-novikov-operations]
+sectionGroups:
+  Hopf algebroid structure: [mu-mu-hopf-algebroid, mu-cooperation-coproduct, mu-right-unit-classes]
+  Landweber–Novikov operations: [mu-stable-dual, mu-landweber-novikov-operations]
+sectionIntroductions:
+  Hopf algebroid structure: 'We describe the structure maps of the Hopf algebroid $(\mathrm{MU}_*,\mathrm{MU}_*\mathrm{MU},\eta_L,\eta_R,\Delta,\epsilon,\chi)$.'
+names:
+  - MU Hopf algebroid
+  - MU cooperations
+  - MU_*MU
+  - complex cobordism cooperations

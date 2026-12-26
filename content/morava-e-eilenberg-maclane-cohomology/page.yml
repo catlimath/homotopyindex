@@ -1,0 +1,16 @@
+title: '$E_n$-cohomology of $K(A,q)$'
+description: 'The cup rings and the pullbacks along the integral Bockstein and finite abelian group homomorphisms at every prime.'
+area: homology
+browseOrder: 190
+aliases:
+  - 'Morava $E$-cohomology of $K(A,q)$'
+  - 'Morava $E$-cohomology of integral and finite abelian Eilenberg–Mac Lane spaces'
+  - 'Lubin Tate cohomology of Eilenberg–Mac Lane spaces'
+  - 'Morava E-cohomology of K(Z/p^r,q) and K(Z,q+1)'
+sectionOrder:
+  - 'en-eilenberg-maclane-cohomology'
+  - en-em-bockstein
+  - 'en-finite-abelian-eilenberg-maclane-maps'
+names:
+  - E_n-cohomology of K(A,q)
+  - Morava E-cohomology of Eilenberg Mac Lane spaces

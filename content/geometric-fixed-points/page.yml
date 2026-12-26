@@ -1,0 +1,12 @@
+title: 'Geometric fixed points $\Phi^G X$'
+collection: true
+description: 'Geometric fixed points from representation-graded homotopy groups, the comparison with Tate fixed points, and chromatic type.'
+introduction: 'Let $G$ be a finite group. Geometric fixed points extend the operation of taking fixed points of a space to genuine $G$-spectra. On a cell spectrum, taking geometric fixed points discards the cells with proper stabilizer. We will see how to compute $\pi_*\Phi^G X$ by inverting a single class in the $RO(G)$-graded homotopy groups of $X$.'
+area: equivariant
+browseOrder: 30
+sectionOrder: [geometric-cells, geometric-inversion, geometric-integral, geometric-borel-height, geometric-norm, geometric-fixed-points-type]
+names:
+  - Geometric fixed points
+  - Geometric fixed points of spectra
+  - Geometric fixed points of genuine equivariant spectra
+  - Phi^G

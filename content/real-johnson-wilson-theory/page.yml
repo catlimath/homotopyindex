@@ -1,0 +1,11 @@
+title: Real Johnson–Wilson theory $ER(n)$
+description: The coefficients of $ER(n)$, restriction to $E(n)$, and the $RO(C_2)$-grading.
+area: groups
+browseOrder: 79
+sectionOrder:
+  - er-restriction
+  - er-graded-coefficients
+names:
+  - Real Johnson–Wilson theory
+  - Real Johnson–Wilson spectrum
+  - ER(n)

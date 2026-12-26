@@ -1,0 +1,21 @@
+title: TMF with level $\Gamma_0(2)$ or $\Gamma(2)$ structure
+description: Coefficients at full level two and at $\Gamma_0(2)=\Gamma_1(2)$, the change of level, and the dual isogeny.
+area: groups
+collection: true
+browseOrder: 101
+aliases:
+  - Topological modular forms for $\Gamma(2)$
+  - Topological modular forms with full level $2$ structure
+  - Full level two topological modular forms
+  - Gamma(2) modular forms
+  - homotopy of TMF with full level 2 structure
+  - 'Topological modular forms for $\Gamma(2)$: $\mathrm{TMF}(2)$ and $\mathrm{Tmf}(2)$'
+sectionOrder:
+  - tmf-full-two-periodic
+  - tmf0-2-coefficients
+  - tmf0-2-isogenies
+  - tmf-full-two-compactified
+names:
+  - TMF at level 2
+  - full level 2 topological modular forms
+  - topological modular forms with level two structure

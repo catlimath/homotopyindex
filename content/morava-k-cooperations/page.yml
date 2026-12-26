@@ -1,0 +1,16 @@
+title: Morava $K$-theory cooperations $K(n)_*K(n)$
+description: The stabilizer algebra, the odd generators dual to Bocksteins, their coproducts, and the two products at $p=2$.
+area: operations
+browseOrder: 72
+sectionOrder:
+  - kn-kn-odd
+  - kn-stable-operations
+  - kn-bocksteins
+names:
+  - K(n)_*K(n)
+  - Morava K-theory cooperations
+  - Morava K cooperations
+aliases:
+  - The cooperations $K(n)_*K(n)$
+introduction: 'We describe the ring of cooperations in Morava $K$-theory and its coproduct. Part of the answer can be understood in terms of strict automorphisms of the formal group law of $K(n)$. To describe the full ring we also need the classes dual to the Bockstein operations.'
+collection: true

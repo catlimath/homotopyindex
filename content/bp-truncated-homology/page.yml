@@ -1,0 +1,16 @@
+title: 'Homology of $\mathrm{BP}\langle n\rangle$'
+description: 'The mod-$p$ homology ring, integral homology groups, and $\mathrm{BP}$-homology of the truncated spectra, $n\ge0$.'
+area: homology
+browseOrder: 150
+aliases:
+  - 'Mod-p homology of BP<n>'
+  - 'The homology of BP<n>: the mod-p algebra and p-local integral groups'
+  - 'homology of truncated Brown–Peterson spectra'
+  - 'H_*(BP<n>)'
+sectionOrder:
+  - 'bp-truncated-homology-ring'
+  - 'bp-truncated-integral-homology'
+  - 'bp-homology-truncation'
+names:
+  - H_*(BP⟨n⟩)
+  - homology of truncated Brown Peterson spectra

@@ -1,0 +1,23 @@
+title: The homology Hopf ring of $BU\times\mathbb Z$
+description: Whitney sum, tensor product, and the change from a line to a virtual bundle of rank zero in complex-oriented homology.
+area: operations
+browseOrder: 160
+aliases:
+  - The Hopf ring of $\mathbb Z\times BU$
+  - 'The integral Hopf ring of $\mathbb Z\times BU$: direct sum and tensor product'
+  - 'The integral Hopf ring of $BU\times\mathbb Z$: direct sum and tensor product'
+  - Hopf ring of Z x BU
+  - Hopf ring of the zeroth space of KU
+  - H_*(Z x BU)
+  - The Hopf ring of $BU\times\mathbb Z$
+sectionOrder:
+  - ku-zero-space-hopf-ring
+  - ku-zero-space-reduced-product
+names:
+  - BU × ℤ
+  - BU x Z
+  - Z x BU
+  - Hopf ring of BU x Z
+  - H_*(BU x Z)
+  - Hopf ring of Z x BU
+  - Hopf ring of the zeroth space of KU

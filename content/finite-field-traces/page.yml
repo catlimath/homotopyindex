@@ -1,0 +1,13 @@
+title: 'Trace maps from $K(\mathbb F_q)$ to $\mathrm{THH}(\mathbb F_q)$'
+description: 'Let $q=p^r$ with $p$ prime and $r\ge1$. We work at $p$-completion unless otherwise indicated. Write $W(\mathbb F_q)$ for the ring of $p$-typical Witt vectors.'
+area: trace
+browseOrder: 30
+names:
+  - Trace maps for finite fields
+  - Trace maps for F_p
+  - Trace maps for F_q
+sectionOrder:
+  - finite-field-cyclotomic-trace
+  - finite-field-tc-to-tc-minus
+  - finite-field-tc-minus-to-thh
+  - finite-field-dennis-trace

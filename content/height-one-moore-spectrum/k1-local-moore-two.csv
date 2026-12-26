@@ -1,0 +1,8 @@
+$r$,Generators
+$-1$,$\zeta_1 e_0$
+$0$,"$e_0,\ \zeta_1\eta e_0$"
+$1$,"$\zeta_1x,\ \eta e_0$"
+$2$,"$x,\ \zeta_1\eta x$"
+$3$,"$\eta x,\ \zeta_1\eta^2 x$"
+$4$,$\eta^2 x$
+"$5,6$",None

@@ -1,0 +1,5 @@
+Inclusion,$i\equiv3$,$i\equiv7$
+$O(n)\to U(n)$,$2$,$1$
+$U(n)\to O(2n)$,$1$,$2$
+$\mathrm{Sp}(n)\to U(2n)$,$1$,$2$
+$U(n)\to\mathrm{Sp}(n)$,$2$,$1$

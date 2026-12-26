@@ -1,0 +1,25 @@
+title: Homology of lens spaces and real projective spaces
+description: Relations among lens space classes, $K(h)$-homology, completed $E_h$-homology of products of $\mathbb{RP}^\infty$, and Steenrod operations.
+area: homology
+collection: true
+browseOrder: 480
+aliases:
+  - integral homology of lens spaces
+  - ordinary homology of real projective spaces
+  - integral homology of products of RP infinity
+  - $\mathrm{KU}$- and $\mathrm{KO}$-homology of $\mathbb{RP}^m$ and $L^{2h-1}(p)$
+  - $\mathrm{KO}$-homology of $\mathbb{RP}^m$ and $L^{2h-1}(p)$
+  - Real $K$-homology of $\mathbb{RP}^m$ and $L^{2h-1}(p)$
+  - KO homology of finite real projective spaces and lens spaces
+  - real K-homology of finite skeleta of BC_p
+  - Homology of lens spaces $L^{2d-1}(m)$, $\mathbb{RP}^n$ and $(\mathbb{RP}^\infty)^r$
+sectionOrder:
+  - lens-oriented-homology
+  - lens-morava-homology
+  - elementary-two-morava-homology
+  - lens-integral-homology
+  - elementary-two-integral-homology
+names:
+  - Homology of lens spaces
+  - Homology of real projective space
+introduction: 'The finite lens spaces of order $m$ fit together to give a model for $BC_m$, just as the odd-dimensional real projective spaces fit together to give $\mathbb{RP}^\infty$. We describe their homology in several theories, keeping track of the maps induced by the inclusions.'

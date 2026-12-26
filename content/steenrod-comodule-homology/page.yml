@@ -1,0 +1,17 @@
+title: 'Steenrod coactions for $\mathrm{BP}\langle n\rangle$, $\mathrm{ku}$, $\mathrm{ko}$, and $\mathrm{tmf}$'
+description: 'For the primes and spectra specified below, ordinary homology embeds in the dual Steenrod algebra. Its coproduct restricts to the left coaction.'
+area: operations
+browseOrder: 40
+aliases:
+  - 'Steenrod coactions for $\mathrm{BP}\langle n\rangle$ and $\mathrm{tmf}$'
+  - 'Steenrod coactions on truncated Brown–Peterson spectra and $\mathrm{tmf}$'
+  - 'Steenrod coactions on $H_*(\mathrm{BP}\langle n\rangle;\mathbb F_p)$ and $H_*(\mathrm{tmf};\mathbb F_2)$'
+sectionOrder:
+  - 'bp-truncated-mod-p'
+  - 'connective-k-steenrod-comodules'
+  - 'tmf-steenrod-comodule'
+names:
+  - Steenrod comodule structures of truncated BP and connective tmf
+  - dual Steenrod algebra coactions on BP<n> and tmf
+introduction: 'We describe the Steenrod coaction on the mod $p$ homology of several spectra, beginning with $\mathrm{BP}\langle n\rangle$ and $\mathrm{BP}$. In the cases considered here we can identify the homology with a subalgebra of the dual Steenrod algebra and read off the coaction from its coproduct.'
+collection: true

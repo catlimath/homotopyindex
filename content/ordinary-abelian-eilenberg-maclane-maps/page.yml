@@ -1,0 +1,23 @@
+title: Mod-$p$ cohomology of $K(A,q)$
+description: Polynomial and exterior generators, Steenrod operations, and coefficient maps for finitely generated abelian groups.
+area: homology
+browseOrder: 210
+aliases:
+  - Mod-$p$ cohomology of $K(A,q)$ and maps of finitely generated abelian groups
+  - Ordinary mod-p cohomology of abelian Eilenberg–Mac Lane spaces
+  - Coefficient group maps on ordinary cohomology of K(A,q)
+  - Mod-$2$ cohomology of $K(\mathbb Z/2^r,n)$ and $K(\mathbb Z,n)$
+  - Mod-$2$ cohomology of $K(\mathbb Z/2,n)$ and $K(\mathbb Z,n)$; integral groups of $K(\mathbb Z,3)$ through degree $12$
+  - Ordinary cohomology of Eilenberg–Mac Lane spaces
+  - cohomology of Eilenberg-MacLane spaces
+  - Serre computation K(Z/2,n)
+  - Mod-$p$ cohomology of $K(\mathbb Z/p^r,n)$ and $K(\mathbb Z,n)$ at odd primes
+  - odd primary ordinary cohomology of Eilenberg Mac Lane spaces
+  - Cartan cohomology of Eilenberg-MacLane spaces
+  - Mod-$p$ cohomology of $K(A,q)$ for finitely generated $A$
+sectionOrder:
+  - em-abelian-mod-p-cup
+  - kz-cyclic-odd-cohomology-maps
+names:
+  - mod p cohomology of Eilenberg–Mac Lane spaces
+  - ordinary cohomology of K(A,n)

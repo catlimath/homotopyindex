@@ -1,0 +1,27 @@
+title: 'The Lazard ring $\mathrm{MU}_*$'
+description: 'We use the standard complex orientation of $\mathrm{MU}$ and give $\mathbb{CP}^n$ its usual complex structure.'
+area: groups
+browseOrder: 30
+aliases:
+  - 'The ring $\mathrm{MU}_*$, the classes $[\mathbb{CP}^n]$, the integral Hurewicz map and the Quillen splitting of $\mathrm{MU}_{(p)}$'
+  - 'Complex bordism and the Brown–Peterson summand'
+  - 'MU coefficients'
+  - 'complex cobordism'
+  - 'Quillen idempotent'
+sectionOrder:
+  - 'mu-coefficients'
+  - 'mu-cpn-generators'
+  - 'mu-integral-hurewicz'
+  - 'mu-bp-quillen'
+  - 'mu-thom-spaces'
+names:
+  - complex cobordism spectrum
+  - unitary cobordism
+  - "Lazard's ring"
+  - Lazard ring
+  - MU
+  - MU_*
+  - complex bordism
+  - complex cobordism
+index:
+  - formal group law

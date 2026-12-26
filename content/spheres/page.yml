@@ -1,0 +1,35 @@
+title: Homotopy groups of $S^n$
+description: Integral stable stems through 15, unstable stems through 6, and suspension on generators.
+area: groups
+browseOrder: 81
+aliases:
+  - 'Homotopy groups of spheres: stable stems 0–60 and $\pi_m(S^n)$ for $2\le n\le6$, $1\le m\le16$'
+  - Homotopy groups of spheres
+  - sphere
+  - spheres
+  - sphere spectrum
+  - homotopy groups of spheres table
+  - table of stable homotopy groups
+  - unstable homotopy groups
+rowNotes:
+  sphere-third-stem:
+    stem: 3
+sectionOrder:
+  - sphere-stable-generators
+  - sphere-suspension
+  - sphere-unstable-generators
+names:
+  - 𝕊
+  - S^0
+  - homotopy groups of the spheres
+  - homotopy groups of spheres
+  - sphere spectrum homotopy groups
+  - stable stems
+  - unstable homotopy groups of spheres
+index:
+  - Hopf invariant one elements
+  - complex Hopf fibration
+  - quaternionic Hopf fibration
+  - octonionic Hopf fibration
+introduction: 'On this page we give tables of some of the low-dimensional homotopy groups of spheres. We begin with the stable stems through dimension $15$ and then discuss how large $n$ needs to be for $\pi_{n+k}S^n$ to have reached its stable value. For small $k$ we also give the groups outside this range.'
+collection: true

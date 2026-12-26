@@ -1,0 +1,10 @@
+$R$,$\operatorname{Pic}(R)$,$[\Sigma R]$
+"$\mathbb S,\ \mathrm{ko},\ \mathrm{ku},\ \mathrm{tmf}$",$\mathbb Z$,$1$
+$\mathrm{KO}$,$\mathbb Z/8$,$1$
+"$\mathrm{KU},\ E_n$",$\mathbb Z/2$,$1$
+"$E_n^{hC_2}$ at $p=2$",$\mathbb Z/2^{n+2}$,$1$
+"$E_{p-1}^{hC_p}$ at odd $p$",$\mathbb Z/(2p^2)$,$1$
+$\mathrm{Tmf}$,$\mathbb Z\oplus\mathbb Z/24$,"$(1,0)$"
+$\mathrm{TMF}$,$\mathbb Z/576$,$1$
+$\mathrm{Tmf}_0(3)$,$\mathbb Z\oplus\mathbb Z/8$,"$(1,0)$"
+$\mathrm{TMF}_0(3)$,$\mathbb Z/48$,$1$

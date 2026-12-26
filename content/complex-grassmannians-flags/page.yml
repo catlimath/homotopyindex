@@ -1,0 +1,22 @@
+title: Cohomology of complex Grassmannians and complete flags
+description: Chern class presentations, module bases, restriction from $BU(k)$, and pullback to complete flags.
+area: homology
+browseOrder: 460
+aliases:
+  - Cohomology of $Gr(k,n)$ and $Fl(n)$
+  - 'Complex Grassmannians and flags: integral Schubert products and the complex-oriented Grassmannian ring'
+  - cohomology of Grassmannians
+  - H^*(Gr(k,n);Z)
+  - Schubert calculus
+  - cohomology of flag manifolds
+  - cohomology of flag varieties
+  - H^*(Fl(n);Z)
+  - Cohomology of $Gr(k,n)$, $Gr(k,\infty)$ and $Fl(n)$
+sectionOrder:
+  - gr-complex-oriented-cohomology
+  - gr-infinite-cohomology
+  - flag-integral-presentation
+names:
+  - Schubert calculus
+  - cohomology of complex Grassmannians
+  - cohomology of complex flag manifolds

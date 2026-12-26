@@ -1,0 +1,20 @@
+title: 'The Tate construction'
+collection: true
+description: 'The norm, the trivial $C_p$-action on a complex-oriented spectrum, the $K(n)$-local norm, and the Tate diagonal.'
+introduction: 'For a finite group $G$ acting on a spectrum $X$, the Tate construction measures the failure of the norm $X_{hG}\to X^{hG}$ to be an equivalence. Even for a fixed spectrum $X$, the vanishing of $X^{tG}$ can depend on the action of $G$. On this page we discuss computations of $X^{tG}$ and examples in which the norm becomes an equivalence only after localization.'
+area: equivariant
+browseOrder: 20
+aliases:
+  - '$K(n)$-local Tate vanishing, $(\mathrm{KU}_p^\wedge)^{tC_p}$, and the type of $\Phi^{C_p}$'
+  - 'Chromatic height under Tate constructions and geometric fixed points'
+  - 'Tate spectra $X^{tG}$ and geometric fixed points $\Phi^{C_p}X$'
+sectionOrder: [tate-cofiber, ku-tate-actions, ku-tate-trivial, kn-tate-finite, tate-diagonal]
+subsections: [ku-tate-actions]
+names:
+  - Tate construction
+  - Tate spectra
+  - Tate spectrum
+  - Tate fixed points
+  - Tate constructions in chromatic homotopy theory
+  - chromatic Tate spectra and geometric fixed points
+  - X^{tG}

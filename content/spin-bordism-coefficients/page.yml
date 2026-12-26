@@ -1,0 +1,21 @@
+title: Spin and string bordism $\Omega_*^{\mathrm{Spin}}$ and $\Omega_*^{\mathrm{String}}$
+description: Integral groups through degree 16, the orientations to $ko$ and $\mathrm{tmf}$, the Anderson–Brown–Peterson splitting, and the image of the Witten genus.
+area: groups
+collection: true
+browseOrder: 130
+aliases:
+  - Spin bordism coefficients
+  - Integral spin bordism groups through dimension 16
+  - Spin bordism $\Omega_*^{\mathrm{Spin}}$
+  - String bordism $\Omega_*^{\mathrm{String}}$
+  - String bordism coefficients
+  - Integral string bordism groups through dimension 15
+sectionOrder:
+  - mspin-low-coefficients
+  - bordism-orientations
+  - mspin-groups
+  - mstring-groups
+  - witten-genus-image
+names:
+  - integral spin and string cobordism
+  - spin and string bordism groups

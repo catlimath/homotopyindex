@@ -1,0 +1,14 @@
+title: 'Mapping spaces between classifying spaces $BG$'
+collection: true
+description: 'Based and unbased maps between classifying spaces of discrete groups, maps to $BU(1)$, $BU(n)$, and $BU$, and the homotopy type of $\operatorname{Map}(BSU,BU)$.'
+introduction: 'On this page we discuss based and unbased maps between classifying spaces. For discrete groups $G$ and $H$, a homomorphism $G\to H$ determines a based map $BG\to BH$, and conjugation in $H$ describes the homotopies between the corresponding unbased maps. For maps to $BU(n)$ and $BU$, we compare representations, vector bundles on $BG$, and classes in $\widetilde{\mathrm{KU}}^0(BG)$.'
+area: maps
+browseOrder: 50
+aliases:
+  - 'Mapping spaces between classifying spaces'
+  - 'Mapping spaces $BA\to BB$ and $BA\to\mathbb{CP}^\infty$ for finite groups, and $BSU\to BU$'
+sectionOrder: [finite-groups-mapping-spaces, finite-groups-mapping-cp, bp-bun-mapping-spaces, bg-bu-mapping-spaces, bsu-bu-mapping-homotopy-type]
+subsections: [bsu-bu-mapping-homotopy-type]
+names:
+  - mapping spaces of classifying spaces
+  - maps between classifying spaces

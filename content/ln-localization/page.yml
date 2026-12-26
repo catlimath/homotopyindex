@@ -1,0 +1,16 @@
+title: '$L_n$-localization'
+collection: true
+description: 'The chromatic fracture square and $L_n$-localizations of $\mathrm{MU}$-modules.'
+introduction: 'Fix a prime $p$. Whereas $K(n)$-localization captures the height $n$ data of a spectrum, $L_n$-localization retains its data at heights $0$ through $n$. Writing $K(0)=\mathbb Q$, we have $L_0X\simeq X_{\mathbb Q}$ and, for $n\ge1$, $$L_n=L_{K(0)\vee\cdots\vee K(n)}\simeq L_{E(n)}\simeq L_{E_n}.$$ Here $E(n)$ is Johnson–Wilson theory and $E_n$ is Morava $E$-theory.'
+area: functors
+browseOrder: 21
+sectionOrder: [ln-localization, chromatic-fracture, ku-localizations, ln-cech, ln-torsion, ln-height-one, height-localization]
+subsections: [ku-localizations, ln-torsion, ln-height-one, height-localization]
+names:
+  - L_n localization
+  - Ln localization
+  - E(n) localization
+  - Johnson-Wilson localization
+  - Chromatic localization
+  - Chromatic localization of spectra
+  - Localization of spectra

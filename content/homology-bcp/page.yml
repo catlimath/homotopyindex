@@ -1,0 +1,32 @@
+title: 'Homology of $BC_{p^r}$'
+description: 'Let $C_{p^r}=\mathbb Z/p^r$ with $p$ prime and $r\ge1$. Homology is unreduced and uncompleted except for the completed Morava $E$-theory calculation. We write $E[BC_{p^r}]=E\otimes\Sigma^\infty_+BC_{p^r}$.'
+area: homology
+browseOrder: 80
+aliases:
+  - 'Homology and Pontryagin products of $BC_p$'
+  - 'Homology of $BC_p$'
+  - 'E[BC_p]'
+  - 'E_*(BC_p)'
+  - 'homology of the cyclic group'
+sectionOrder:
+  - bcp-general-homology
+  - bcp-oriented-pontryagin
+  - bcp-kn-homology
+  - bcp-completed-morava-e-homology
+  - bcp-ku-homology
+  - bcp-hz-homology
+  - bcp-hf-homology
+  - bcp-character-homology
+sectionGroups:
+  'Complex-oriented theories': [bcp-oriented-pontryagin, bcp-kn-homology, bcp-completed-morava-e-homology, bcp-ku-homology]
+  'Ordinary homology': [bcp-hz-homology, bcp-hf-homology]
+  'Induced map': [bcp-character-homology]
+names:
+  - homology of BC_2
+  - homology of BC_4
+  - E_*(BC_p)
+  - homology of BC_p
+  - homology of a cyclic group of prime order
+  - homology of a cyclic group of prime power order
+  - homology of a cyclic p group
+  - E_*(BC_{p^r})

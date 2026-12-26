@@ -1,0 +1,16 @@
+title: Orientations of $\mathrm{MSpin}$ and $\mathrm{MString}$
+description: The Atiyah–Bott–Shapiro and Ando–Hopkins–Rezk orientations, the images of the $\widehat A$- and Witten genera, and characteristic series of $E_\infty$ orientations.
+area: maps
+browseOrder: 30
+aliases:
+  - ABS orientation MSpin to ko through degree 8; image of the Witten genus
+  - The spin and string orientations
+  - The Atiyah–Bott–Shapiro orientation $\mathrm{MSpin}\to ko$ and the Witten genus
+sectionOrder:
+  - spin-string-orientation-maps
+  - mspin-abs-connectivity
+  - witten-genus-integral-image
+  - spin-string-characteristic-series
+names:
+  - genera of spin and string manifolds
+  - spin and string orientations

@@ -1,0 +1,17 @@
+title: THH of $\mathrm{BP}$
+description: The exterior generators, their images from complex bordism, and the circle operator on the Hazewinkel generators.
+area: trace
+browseOrder: 120
+aliases:
+  - Topological Hochschild homology of the Brown–Peterson spectrum
+  - THH(BP)
+  - THH of Brown-Peterson
+  - topological Hochschild homology of BP
+  - $\pi_*\mathrm{THH}(\mathrm{BP})$ as an exterior algebra over $\mathrm{BP}_*$
+sectionOrder:
+  - thh-bp-coefficients
+  - thh-bp-circle
+  - thh-bp-homology
+names:
+  - THH(BP)
+  - topological Hochschild homology of Brown–Peterson

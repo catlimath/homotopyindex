@@ -1,0 +1,22 @@
+title: Homology of $B\mathrm{Spin}$ and $B\mathrm{Spin}(n)$
+description: Pontryagin algebras for $K(1)$, $K(2)$, and complex-oriented theories away from $2$. Mod $2$ homology, finite-rank coalgebras, and integral torsion.
+area: homology
+browseOrder: 340
+aliases:
+  - 'Homology of $B\mathrm{Spin}$: homology rings mod $2$, away from $2$, and in $K(1)$ and $K(2)$'
+  - Homology of $B\mathrm{Spin}$
+  - H_*(BSpin)
+  - homology of BSpin
+  - BSpin Pontryagin ring
+  - H_*(BO<4>)
+sectionOrder:
+  - bspin-low-height-morava-k-homology
+  - bspin-oriented-away-two
+  - bspin-mod-two-homology
+  - bspin-finite-homology
+  - bspin-rational-homology
+  - bspin-integral-homology
+names:
+  - Homology of BSpin
+  - Homology of the spin classifying space
+collection: true

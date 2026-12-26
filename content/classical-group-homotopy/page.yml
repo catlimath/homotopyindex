@@ -1,0 +1,24 @@
+title: Homotopy groups of $O(n)$, $SO(n)$, $U(n)$, $SU(n)$, and $Sp(n)$
+description: Bott periodicity, stabilization in finite rank, the first unstable groups through degree $2n+2$ for $U(n)$, and the maps induced by change of scalars.
+area: groups
+browseOrder: 210
+aliases:
+  - 'Homotopy groups of $O$, $SO$, $U$, $SU$ and $Sp$: Bott periodicity, stable ranges and the first unstable unitary groups'
+  - Homotopy groups of classical groups
+  - homotopy groups of Lie groups
+  - Bott periodicity for classical groups
+  - stable homotopy of the classical groups
+  - homotopy groups of U(n)
+  - homotopy groups of SO(n)
+  - homotopy groups of Sp(n)
+  - Homotopy groups of $O(n)$, $SO(n)$, $U(n)$, $SU(n)$ and $Sp(n)$
+sectionOrder:
+  - stable-classical-groups
+  - classical-group-stabilization
+  - unitary-first-unstable
+  - classical-scalar-maps
+names:
+  - homotopy groups of compact orthogonal groups
+  - homotopy groups of compact symplectic groups
+  - homotopy groups of compact unitary groups
+  - homotopy groups of the classical groups

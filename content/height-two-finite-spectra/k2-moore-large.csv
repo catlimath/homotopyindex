@@ -1,0 +1,7 @@
+$x$,$m$,$\ell$,Conditions
+$1$,$sp^n$,$a_n$,$p\nmid s$
+$h_0$,$sp^n$,$A_n+2$,"$s\not\equiv0,-1$"
+$h_1$,$sp$,$p-1$,All $s$
+$h_0$,$sp^n-p^{n-2}$,$p^n-p^{n-2}+A_{n-2}+2$,$n\ge2$
+$g_0$,$s$,$1$,$s\not\equiv-1$
+$g_1$,$sp^n-R_{n-1}$,$a_n$,"$n\ge1,\ s\not\equiv-1$"

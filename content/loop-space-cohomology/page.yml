@@ -1,0 +1,17 @@
+title: Cohomology of $\Omega S^{n+1}$ and $\Omega\mathrm{Sp}$
+description: Divided powers on looped spheres, restricted Chern classes on $\mathrm{Sp}/U$, and the map from $\Omega S^3$.
+area: homology
+browseOrder: 410
+aliases:
+  - cohomology of loop spaces of spheres and the stable symplectic group
+  - loop sphere cohomology
+  - cohomology of Omega Sp
+  - Cohomology of $\Omega S^{n+1}$ and $\Omega Sp$
+sectionOrder:
+  - loop-sphere-cohomology
+  - loop-sp-oriented-cohomology
+names:
+  - Cohomology of loop spaces
+  - Cohomology of loop spheres and the loop symplectic group
+introduction: 'On this page we discuss two calculations in the cohomology of loop spaces. We begin with loops on a sphere and then consider loops on the stable symplectic group. The two examples are related by the inclusion of $S^3=\mathrm{Sp}(1)$ into $\mathrm{Sp}$.'
+collection: true

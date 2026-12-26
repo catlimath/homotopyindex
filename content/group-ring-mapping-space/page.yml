@@ -1,0 +1,18 @@
+title: 'Algebra maps out of $E[X]$'
+collection: true
+description: 'Maps out of monoid and group rings, restriction from $\mathbb{CP}^\infty$ to $BC_m$, and calculations for $\mathrm{KU}$, $K(\mathbb F_5)$, and Morava $E$-theory.'
+introduction: 'For an abelian group $A$ and a commutative ring $R$, a ring map $\mathbb Z[A]\to R$ is determined by a homomorphism $A\to R^\times$. On this page we discuss the analogue in spectra. For grouplike $X$, we can compute spaces of algebra maps out of $E[X]$ from the units of the target. Even for $X=\mathbb Z$, a choice of unit need not determine an algebra map up to homotopy.'
+area: maps
+browseOrder: 60
+aliases:
+  - 'Mapping spaces out of monoid and group ring spectra'
+  - 'Algebra maps out of E[X]: units for BSU and Z, maps to p-completed KU for CP infinity and BCp'
+  - 'Maps out of E[BSU]'
+  - 'Map(E[BSU],A)'
+  - 'Group ring maps and strict units in $K$-theory and Lubin–Tate theory'
+  - 'Algebra maps out of $E[X]$: units for $BSU$ and $\mathbb Z$, maps to $\mathrm{KU}_p^\wedge$ for $\mathbb{CP}^\infty$ and $BC_p$'
+sectionOrder: [e-x-algebra-mapping, e-x-ordinary-target, spherical-group-ring-maps, e-x-em-sources, ku-units-cp-bcp-mapping]
+subsections: [ku-units-cp-bcp-mapping]
+names:
+  - algebra maps out of group ring spectra
+  - mapping spaces of E infinity group rings

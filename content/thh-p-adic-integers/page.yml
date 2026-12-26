@@ -1,0 +1,23 @@
+title: THH of the $p$-adic integers $\mathbb Z_p$
+description: Homotopy rings before and after $p$-completion, reduction mod $p$, and the calculation relative to $\mathbb S[z]$.
+area: trace
+browseOrder: 70
+aliases:
+  - Topological Hochschild homology of the $p$-adic integers
+  - THH of the p-adic integers
+  - topological Hochschild homology of Z_p
+  - 'THH of the $p$-adic integers $\mathbb Z_p$: completed and uncompleted'
+  - Relative THH of $\mathbb Z_p$ over $\mathbb S[z]$
+  - THH(Z_p/S[z])
+  - relative THH of Z_p over S[z]
+  - Bokstedt periodicity for Z_p
+  - THH of $\mathbb Z_p$ relative to $\mathbb S[z]$, with $z\mapsto p$
+sectionOrder:
+  - thh-zp-p-complete
+  - thh-zp-uncompleted
+  - thh-zp-relative-uniformizer
+names:
+  - THH of Z_p before and after p-completion
+  - THH of the p-adic integers before and after completion
+introduction: 'To compute the $p$-completed topological Hochschild homology of $\mathbb Z_p$, we can start with Bökstedt’s calculation for $\mathbb Z$ and complete the answer at $p$. We also describe the additional contribution from differential forms that we see before completion.'
+collection: true

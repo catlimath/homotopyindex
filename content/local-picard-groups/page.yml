@@ -1,0 +1,22 @@
+title: '$K(n)$-local Picard groups'
+collection: true
+description: 'Invertible $K(n)$-local spectra, the comparison with Morava modules, and exotic twists at heights one and two.'
+introduction: 'Fix a prime $p$ and a height $n\ge1$. The group $\operatorname{Pic}_n$ classifies invertible $K(n)$-local spectra. On this page we discuss to what extent such a spectrum is determined by its Morava module, with particular attention to heights one and two.'
+area: functors
+browseOrder: 41
+aliases:
+  - '$K(n)$-local Picard groups: the algebraic group, large primes and heights one and two'
+  - 'Picard groups of $K(n)$-local spectra'
+  - '$K(n)$-local Picard groups: $\operatorname{Pic}_1$ at every prime, $\operatorname{Pic}_2$ at $3$'
+sectionOrder: [local-picard-comparison, kn-algebraic-picard, kn-picard-large-primes, k1-picard-odd, k1-picard-two, k2-picard-full-three, k2-picard-three, det-sphere-v1-three, k2-exotic-picard-two]
+subsections: [kn-algebraic-picard, kn-picard-large-primes]
+sectionGroups:
+  'Height one': [k1-picard-odd, k1-picard-two]
+  'Exotic twists at height two': [k2-picard-full-three, k2-picard-three, det-sphere-v1-three, k2-exotic-picard-two]
+sectionIntroductions:
+  'Height one': 'At height one, $E=\mathrm{KU}_p^\wedge$. For odd $p$, the Adams operations on completed $E$-homology determine the Picard class. At $p=2$, each algebraic class has two lifts.'
+  'Exotic twists at height two': 'At $p=3$, all nine elements of $\kappa_2$ act by suspensions on $E_2^{hG_{24}}$, but only three act by suspensions on $L_{K(2)}V(1)$. This distinction allows us to identify the exotic factor in the Gross–Hopkins dualizing spectrum.'
+names:
+  - Invertible K(n)-local spectra
+  - K(n)-local Picard groups
+  - Picard groups of local spectra

@@ -1,0 +1,16 @@
+title: Homology of $T^r$
+description: The Pontryagin algebra, the diagonal, and maps induced by homomorphisms of tori.
+area: homology
+browseOrder: 440
+aliases:
+  - Pontryagin products in $E_*(T^r)$, cup products in $E^*(T^r)$, and maps between tori
+  - The Pontryagin ring $E_*(T^r)$, the cup ring $E^*(T^r)$ and maps between tori
+  - generalized homology and cohomology of tori
+  - torus group ring and cohomology
+  - Homology and cohomology of $T^r$
+sectionOrder:
+  - torus-pontryagin-ring
+  - torus-homology-maps
+names:
+  - E-homology of a product of circles
+  - homology of the torus

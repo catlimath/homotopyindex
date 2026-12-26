@@ -1,0 +1,12 @@
+MiniSearch 7.2.0, by Luca Ongaro, MIT (see LICENSE).
+Upstream: https://github.com/lucaong/minisearch.git
+Distribution: npm package minisearch@7.2.0, package files verified 2026-12-11.
+Tarball SHA-512 (base64), verified against npm's dist.integrity:
+dqT2XBYUOZOiC5t2HRnwADjhNS2cecp9u+TJRiJ1Qp/f5qjkeT5APcGPjHw+bz89Ms8Jp+cG4AlE+QZ/QnDglg==
+
+index.js is the unchanged package/dist/umd/index.js. SHA-256:
+03c27931eb603af1d3358579e9885eafdb6a2f5fa9929557b3e77d7e99d06d03
+LICENSE is the unchanged package/LICENSE.txt. There are no runtime dependencies.
+To refresh, obtain a pinned npm release, verify dist.integrity, replace these two files,
+update this note, build, and run the search tests. The build embeds the library and
+license in index.html; the website and its tests do not access the network.

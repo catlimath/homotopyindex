@@ -1,0 +1,31 @@
+title: $\mathrm{THH}$ of $\mathbb S[t_1,\ldots,t_d]$ and $\mathbb S[t^{\pm1}]$
+description: Weight decompositions, the circle action, the cyclotomic Frobenius, and products on homotopy groups.
+area: trace
+collection: true
+browseOrder: 80
+aliases:
+  - THH of spherical polynomial rings
+  - THH of spherical monoid rings
+  - THH(S[N])
+  - THH(S[ℕ])
+  - THH(𝕊[ℕ])
+  - THH(S[t])
+  - THH(S[N^d])
+  - THH(S[x,y])
+  - THH of the spherical polynomial rings $\mathbb S[\mathbb N]=\mathbb S[t]$ and $\mathbb S[\mathbb N^d]$
+  - THH of spherical polynomial rings $\mathbb S[t_1,\ldots,t_d]$
+  - THH of the spherical Laurent ring $\mathbb S[t^{\pm1}]$
+  - THH of the spherical Laurent ring
+  - THH(S[Z])
+  - THH(𝕊[ℤ])
+  - THH(S[t^{±1}])
+  - THH of the spherical Laurent ring $\mathbb S[\mathbb Z]=\mathbb S[t^{\pm1}]$
+  - THH of $\mathbb S[t_1,\ldots,t_d]$ and $\mathbb S[t^{\pm1}]$
+sectionOrder:
+  - thh-spherical-polynomial
+  - thh-spherical-frobenius
+  - thh-spherical-laurent
+names:
+  - THH of polynomial monoid rings over the sphere
+  - topological Hochschild homology of spherical polynomial and Laurent rings
+introduction: 'We can compute the contribution of a polynomial or Laurent polynomial variable to $\mathrm{THH}$ once and for all over the sphere. To pass to a coefficient ring $R$, we then tensor with $\mathrm{THH}(R)$.'

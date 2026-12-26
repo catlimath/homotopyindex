@@ -1,0 +1,20 @@
+title: Homology of $BSU$
+description: 'The product on $E_*(BSU)$ is induced by Whitney sum.'
+area: homology
+browseOrder: 60
+aliases:
+  - 'Homology of $BSU$ and $BSU(n)$: cocycle presentation, generators $d_k$, and the map to $BU$'
+  - Homology of $BSU$ and $BSU(n)$
+  - E[BSU]
+  - E_*(BSU)
+  - homology of BSU
+sectionOrder: [bsu-homology, bsu-cocycle, bsu-polynomial-generators, bsu-bu-homology, bsu-finite-rank-homology, bsu-ku-example, ku-special-symplectic-finite-duals, ku-special-unitary-pushforward]
+sectionGroups:
+  '$\mathrm{KU}$-homology': [bsu-ku-example, ku-special-symplectic-finite-duals, ku-special-unitary-pushforward]
+
+names:
+  - BSU
+  - H_*(BSU)
+  - Homology of BSU
+  - BSU homology
+  - Homology of the special unitary classifying space

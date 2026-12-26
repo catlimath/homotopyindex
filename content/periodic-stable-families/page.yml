@@ -1,0 +1,18 @@
+title: Periodic families in $\pi_* \mathbb{S}$
+description: The height-one summands, the Greek letter families, and examples of 144- and 192-periodic families.
+area: groups
+browseOrder: 84
+aliases:
+  - Image of $J$ in $\pi_{4k-1}S^0$; $\beta_1$ and $d_{2p-1}(\beta_{p/p})$ at odd $p$
+  - Periodic families in the stable homotopy groups of spheres
+sectionOrder:
+  - image-j-bernoulli
+  - image-j-two
+  - beta-pp-differential
+  - families-144
+  - families-192
+names:
+  - periodic families in the stable stems
+  - the beta family and the image of J
+introduction: 'Many elements of the stable stems occur in infinite families. One way to construct such a family is to factor a map between spheres through a finite spectrum and insert successive powers of a periodic self-map. We describe several families obtained in this way, beginning with the $\alpha$-family at odd primes.'
+collection: true

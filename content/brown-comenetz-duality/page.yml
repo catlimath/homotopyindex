@@ -1,0 +1,11 @@
+title: 'Brown–Comenetz duality'
+collection: true
+description: 'Characters on homotopy groups, duals of maps and of $X/p$, double duals, Steenrod operations, and Morava $K$-theory.'
+introduction: 'If $IX$ is the Brown–Comenetz dual of a spectrum $X$, then $\pi_{-q}IX$ is the group of $\mathbb Q/\mathbb Z$-valued characters of $\pi_q X$. Intuitively, this is the analogue in spectra of the duality between a finite abelian group $A$ and its character group $\operatorname{Hom}(A,\mathbb Q/\mathbb Z)$. On this page we discuss how to compute the Brown–Comenetz dual of a spectrum or map.'
+area: functors
+browseOrder: 31
+sectionOrder: [brown-comenetz-characters, brown-comenetz-bidual, brown-comenetz-mod-p, brown-comenetz-steenrod, brown-comenetz-kn]
+subsections: [brown-comenetz-bidual]
+names:
+  - Brown Comenetz duality
+  - Ordinary Brown Comenetz dual of a spectrum

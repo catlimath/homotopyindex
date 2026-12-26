@@ -1,0 +1,21 @@
+title: 'Mod-$\ell$ cohomology of $B\mathrm{GL}_d(\mathbb F_q)$ and $B\mathrm{GL}(\mathbb F_q)$ for $\ell\nmid q$'
+description: 'These are cup products in ordinary cohomology with trivial field coefficients. At $\ell=2$ the squares of the odd generators depend on $q$ modulo $4$.'
+area: homology
+browseOrder: 280
+aliases:
+  - 'Mod-$\ell$ cohomology of $B\mathrm{GL}(\mathbb F_q)$ and $B\mathrm{GL}_d(\mathbb F_q)$ for $\ell\nmid q$'
+  - 'Ordinary cohomology of $B\mathrm{GL}(\mathbb F_q)$ and $B\mathrm{GL}_d(\mathbb F_q)$'
+  - 'Ordinary cohomology of $B\mathrm{GL}_d(\mathbb F_q)$'
+  - 'Quillen cohomology finite general linear groups'
+  - 'mod ell cohomology of BGL over finite fields'
+  - 'Mod-$\ell$ cohomology of $B\mathrm{GL}_d(\mathbb F_q)$ for $\ell\nmid q$'
+sectionOrder:
+  - finite-gl-mod-ell-ring
+  - finite-gl-diagonal-restriction
+  - finite-gl-scalar-restriction
+  - finite-gl-field-extension
+  - finite-gl-block-sum
+  - finite-gl-stable-cohomology
+names:
+  - cohomology of BGL over a finite field
+  - ordinary cohomology of finite general linear groups

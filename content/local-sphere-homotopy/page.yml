@@ -1,0 +1,40 @@
+title: Homotopy groups of $L_{E(n)}\mathbb{S}$ and $L_{K(n)}\mathbb{S}$
+description: All stems at height one and, for $p\ge5$, at height two. Rational homotopy at every height.
+area: groups
+browseOrder: 82
+aliases:
+  - Local sphere homotopy at heights one and two; rational homotopy at all heights
+  - $\pi_*L_{K(1)}S^0$ and $\pi_*L_1S^0$ at every prime, and $\pi_*(L_{K(n)}S^0)\otimes\mathbb Q$
+  - $\pi_*L_{K(1)}S^0$ at every prime and $\pi_*(L_{K(n)}S^0)\otimes\mathbb Q$
+  - Homotopy groups of the $K(n)$-local sphere
+  - K(1)-local sphere
+  - K(n)-local sphere
+  - K1 local sphere homotopy groups
+  - E(1)-local sphere
+  - rational homotopy of local spheres
+sectionOrder:
+  - k1-sphere-odd
+  - e1-local-sphere
+  - k2-sphere-large
+  - e2-sphere-large
+  - kn-rational-sphere
+names:
+  - K(2)-local sphere
+  - E(2)-local sphere
+  - L_E(1)S^0
+  - L_E(1)𝕊
+  - L_E(2)S^0
+  - L_E(2)𝕊
+  - L_E(n)S^0
+  - L_E(n)𝕊
+  - L_K(1)S^0
+  - L_K(1)𝕊
+  - L_K(2)S^0
+  - L_K(2)𝕊
+  - L_K(n)S^0
+  - L_K(n)𝕊
+  - Homotopy groups of local spheres
+  - Homotopy of the E(n)-local sphere
+  - Homotopy of the K(n)-local sphere
+introduction: 'On this page we collect some calculations of the homotopy groups of the $E(n)$-local and $K(n)$-local spheres. We concentrate on heights one and two, where we can compare the two localizations explicitly. We also give the rational homotopy groups at arbitrary height.'
+collection: true

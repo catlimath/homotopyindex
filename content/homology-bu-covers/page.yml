@@ -1,0 +1,18 @@
+title: Homology of the connected covers $BU\langle 2k\rangle$
+description: The $K(n)$-homology of the tower, the universal cocycles through $BU\langle 6\rangle$, and ordinary Pontryagin rings.
+area: homology
+browseOrder: 64
+sectionOrder:
+  - bu-cover-morava-homology
+  - bu-cover-oriented-homology
+  - bu-cover-primitives
+  - bu-cover-dual
+names:
+  - homology of BU<2k>
+  - H_*(BU<8>)
+  - homology of BU<10>
+  - homology of higher connective covers of BU
+aliases:
+  - Homology of $BU\langle2k\rangle$
+introduction: 'We describe the homology of the connected covers of $BU$ and the maps between them. Each time we pass to the next cover, the fiber is an Eilenberg–MacLane space. In Morava $K$-theory of fixed height these fibers eventually have trivial reduced homology, so we only have to compute finitely many stages.'
+collection: true

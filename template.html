@@ -1,0 +1,464 @@
+<!doctype html>
+<!-- Offline site shell. The build inlines the catalog, styles, math and search code. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Homotopy Index</title><link rel="icon" type="image/svg+xml" href="__HI_ICON__">
+<style>
+:root {
+  --ink:#171f29;
+  --muted:#586373;
+  --accent:#185d89;
+  --rule:#d5dce3;
+  --soft:#f4f7fa;
+  --focus:#196cb3;
+  color-scheme:light;
+  font:16px/1.53 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  background:white;
+  color:var(--ink);
+}
+* { box-sizing:border-box; }
+body { margin:0; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; }
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible {
+  outline:2px solid var(--focus);
+  outline-offset:3px;
+}
+header { display:flex; align-items:center; gap:30px; border-bottom:1px solid var(--rule); padding:11px clamp(14px,4vw,64px); min-height:54px; }
+.brand {
+  display:inline-flex;
+  align-items:center;
+  gap:.6rem;
+  color:var(--ink);
+  font:500 clamp(1.25rem,1.1rem + .4vw,1.45rem)/1.15 Georgia,'Times New Roman',serif;
+  letter-spacing:-.025em;
+}
+.brand img { display:block; flex:none; }
+.brand:hover { text-decoration:none; }
+.brand:hover span { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.15em; }
+nav { display:flex; gap:18px; }
+nav a { font-size:13px; color:var(--muted); }
+nav a[aria-current] { color:var(--accent); text-decoration:underline; text-underline-offset:5px; }
+.wrap { width:min(100%,1070px); margin:0 auto; padding:22px clamp(16px,4vw,50px) 52px; }
+.search-box {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  width:100%;
+  max-width:760px;
+  height:45px;
+  padding:0 13px;
+  background:white;
+  border:1px solid #a8b4c1;
+  border-radius:5px;
+}
+.search-box:focus-within { outline:2px solid var(--focus); outline-offset:1px; }
+.search-box svg { color:var(--accent); flex:none; }
+.search-box input { border:none; outline:none; background:transparent; width:100%; height:100%; font:inherit; letter-spacing:0; }
+.search-box input:focus-visible { outline:none; }
+kbd { padding:0 6px; font:13px/20px ui-monospace,monospace; border:1px solid var(--rule); border-radius:3px; color:var(--muted); }
+body:not(.home) .home-heading,body:not(.home) #random-computation { display:none; }
+.home #random-computation {
+  display:block;
+  max-width:100%;
+  margin:16px auto 0;
+  padding:9px 16px;
+  min-height:44px;
+  border:1px solid #a8b4c1;
+  border-radius:5px;
+  background:#fff;
+  color:var(--accent);
+  font-family:inherit;
+  font-size:.9375rem;
+  font-weight:600;
+  line-height:1.4;
+  cursor:pointer;
+}
+#random-computation:hover { background:var(--soft); border-color:var(--accent); }
+.wrap main { margin-top:26px; }
+.home main { margin:0; }
+.crumb,.meta,.count,.hint { font-size:13px; color:var(--muted); }
+.crumb { display:inline-block; margin-bottom:9px; }
+.heading { font-size:clamp(25px,3.1vw,33px); line-height:1.22; font-weight:590; margin:0 0 10px; }
+.heading .katex { font-size:1.06em; }
+.meta { display:flex; align-items:center; flex-wrap:wrap; gap:5px 12px; }
+.scope { font-size:15px; margin:8px 0 14px; color:#404e5d; }
+.article { max-width:840px; }
+.article h2 { font-size:18px; font-weight:640; line-height:1.35; margin:20px 0 7px; }
+.section { border-top:1px solid var(--rule); padding:0 0 12px; }
+.section p,.aside p { margin:5px 0; color:#2c3540; }
+.formula .katex,.formula math { font-size:1.2em; }
+.sources { margin:14px 0 0; border-top:1px solid var(--rule); padding-top:12px; }
+:is(.sources,.explanation)>summary { width:fit-content; max-width:100%; padding:2px 0; cursor:pointer; color:var(--accent); font-size:14px; }
+:is(.sources,.explanation)>summary:hover { text-decoration:underline; }
+.sources ol { margin:5px 0; padding-left:23px; font-size:14px; }
+.sources li { padding:3px 0; }
+.detail { color:var(--muted); }
+button,select { font:inherit; }
+button.copy { border:0; background:none; color:var(--accent); font-size:12px; cursor:pointer; padding:0 6px; }
+.toolbar {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid var(--rule);
+  margin-top:14px;
+  padding-bottom:7px;
+}
+.toolbar select,.groups { font-size:13px; border:1px solid var(--rule); border-radius:4px; padding:5px; color:var(--ink); background:white; }
+.row { display:block; padding:12px 0; border-bottom:1px solid var(--rule); color:var(--ink); }
+.row:hover,.p-title:hover { color:var(--accent); text-decoration:none; background:var(--soft); }
+.row strong { color:var(--accent); font-size:17px; font-weight:590; }
+.row .answer { font-size:14px; color:#3d4754; margin-top:2px; }
+.row .kind { float:right; margin-left:10px; color:var(--muted); font-size:12px; }
+.object-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr)); gap:0 20px; }
+.obj { display:flex; flex-direction:column; padding:8px 4px; border-bottom:1px solid var(--rule); font-size:14px; }
+.obj b { font-size:18px; color:var(--accent); }
+.obj span,.obj small { color:var(--muted); }
+.query-notice,.degree-answer { margin:12px 0; font-size:15px; color:var(--ink); }
+.crosslinks { padding-top:5px; border-top:1px solid var(--rule); margin-top:16px; }
+.crosslinks h2,.results-heading { font-size:16px; margin:11px 0 4px; }
+.crosslinks a { display:block; margin:4px 0; }
+.group-status { display:block; color:var(--muted); font-size:11px; }
+.topic-body { max-width:840px; }
+.topic-body .source-list { margin-top:10px; }
+.empty { border:1px dashed var(--rule); padding:13px; color:var(--muted); margin:14px 0; }
+.group { margin:18px 0 23px; }
+.group h2,main>h2,.suggested summary { font-size:17px; line-height:1.35; font-weight:610; }
+.p-title { display:block; padding:6px 3px; border-bottom:1px solid #ecf0f3; }
+.group-list { columns:2; column-gap:32px; }
+.group-list .p-title { break-inside:avoid; }
+.suggested { margin-top:22px; }
+.suggested summary { cursor:pointer; color:var(--muted); }
+.skip { position:absolute; left:-9999px; }
+.skip:focus { left:4px; top:4px; z-index:2; background:white; }
+.only-sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+@media(max-width:680px){
+  header { gap:12px; flex-wrap:wrap; }
+  nav { gap:12px; }
+  .group-list { columns:1; }
+  .row .kind { float:none; display:block; margin:0; }
+  .formula { font-size:15px; }
+  kbd { display:none; }
+}
+@media print{
+  header,.search-box,.home #random-computation,.meta button,.copy,nav { display:none; }
+  .wrap { padding:0; }
+  .section-title,.group-title,.block-title { break-after:avoid; }
+}
+/* Keep the centered field in place as results make the page start or stop scrolling. */
+@media screen{:root{scrollbar-gutter:stable}}
+.search-box{position:relative}.search-box input{min-width:0}
+/* Overlay the example hint; showing it must not resize the input. */
+.search-box input:placeholder-shown{padding-inline-end:3rem}
+.search-box #example-key{position:absolute;inset-inline-end:5px;display:grid;place-items:center;width:46px;height:44px;padding:0;border:0;background:transparent;cursor:pointer}
+#example-key kbd{display:block;font-size:12px;color:var(--accent);background:var(--soft)}
+#example-key:is(:hover,:focus-visible) kbd{border-color:var(--accent)}
+.search-box input:not(:placeholder-shown)+#example-key{display:none}
+@media(max-width:375px){
+  .search-box svg{display:none}
+  .search-box input:placeholder-shown{padding-inline-end:40px}
+}
+</style></head><body><a class="skip" href="#contents" id="skip">Skip to content</a>
+<header><a class="brand" href="#home"><img alt="" width="32" height="32" src="__HI_ICON__"><span>The Homotopy Index</span></a>
+<nav aria-label="Site"><a href="#home" id="nav-search">Search</a><a href="#browse" id="nav-browse">Browse</a>
+<a href="#contribute" id="nav-contribute">Contribute</a><a href="#about" id="nav-about">About</a></nav></header>
+<div class="wrap"><h1 class="home-heading only-sr">Search The Homotopy Index</h1><div class="search-box" role="search"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg><input id="search" type="search" aria-label="Search computations" aria-describedby="search-help" placeholder="Search computations" spellcheck="false" autocomplete="off" enterkeyhint="search"><button id="example-key" type="button" title="Use search example" aria-label="Use search example"><kbd>Tab</kbd></button><span id="search-help" class="only-sr"></span></div><button id="random-computation" type="button">Take me to a random computation</button><main id="contents" tabindex="-1"></main></div>
+<template id="about-page"><article class="about-page" aria-labelledby="about-heading">
+<h1 class="heading" id="about-heading">About this website</h1>
+<p>This website is an index of computations related to chromatic homotopy theory. It has two purposes. The first is to provide a collection of explicit formulas with conventions and references, where the statement of each computation is self-contained and the notation in each formula is easy to parse. The second is to present concrete examples and calculations of abstract constructions in homotopy theory, with the aim of giving some heuristic understanding of how these constructions behave in practice.</p>
+<section aria-labelledby="maintainer-heading">
+<h2 id="maintainer-heading">A little background</h2>
+<p>Hello! I'm <a href="https://catlimath.github.io/">Catherine Li</a>, a graduate student in mathematics at the University of Chicago and the creator and maintainer of this website.</p>
+<p>My motivation for making this website was as follows: in the past, I've often wanted to understand how something works by testing out a super concrete example, and I ended up needing to find a clear generators-and-relations description of some algebra (or something like that). Similarly, after encountering some abstract construction for the first time, I've often wanted to see explicit examples of it in familiar settings, along with some intuition of the form “here's how to think about this thing, and here's roughly how you should expect it to behave.”</p>
+<p>In those moments, I've wished there were a simple and clear database containing all this stuff, where I could look up a computation and immediately find what I wanted (as opposed to hunting through a paper myself, or asking ChatGPT to figure out what I'm looking for and then verify or rewrite it for me). I hope this website is useful to those who've felt the same.</p>
+<p>This website, including the mathematical content, was largely written by an LLM under my supervision. <span data-skills></span>I've imposed many of my own style preferences on it, but some of it might still be AI slop, and I don't know enough about the content to fix everything myself. So, if you see something that should be changed, please let me know via the <a href="#contribute">Contribute tab</a>.</p>
+</section>
+</article></template>
+<script type="application/json" id="catalog">__CATALOG_JSON__</script><script>
+'use strict';
+const siteName = document.title;
+const catalog = JSON.parse(document.querySelector('#catalog').textContent);
+const objects = new Map(catalog.objects.map(o => [o.id,o]));
+const entries = new Map(catalog.entries.map(e => [e.id,e]));
+const proposals = new Map(catalog.proposals.map(p => [p.id,p]));
+const kinds = [...new Set([...catalog.entries,...catalog.proposals].map(e => e.kind).filter(Boolean))];
+const main = document.querySelector('main'), input = document.querySelector('#search');
+function tag(name, cls='', text='') {const el=document.createElement(name); if(cls)el.className=cls; if(text)el.textContent=text; return el;}
+function link(href, cls='', text='') {const el=tag('a',cls,text); el.href=href; return el;}
+function typeset(el,text) {
+  for(const part of text.split(/(\$\$[\s\S]*?\$\$|\$[^$]+?\$)/g)) {
+    if(!part)continue;
+    if(!part.startsWith('$')) {el.append(document.createTextNode(part));continue;}
+    const block=part.startsWith('$$'), pad=block?2:1, formula=part.slice(pad,-pad).trim();
+    const markup=catalog.math[formula]?.[block?'display':'inline'];
+    if(!markup)throw new Error('Missing typesetting: '+formula);
+    appendMath(el, formula, block, markup);
+  }
+  return el;
+}
+function appendMath(el, formula, block, markup) {
+  const box = tag(block ? 'div' : 'span', block ? 'formula' : 'math-inline');
+  const aligned = /^\\begin\{(?:aligned|gathered|alignedat)\}/.test(formula);
+  if (block && aligned && /\\(?:longmapsto|mapsto|to|longrightarrow|rightarrow|xrightarrow)\b/.test(formula)) box.classList.add('map-display');
+  const template = document.createElement('template');
+  template.innerHTML = markup.replace(/[\uE800-\uF7FF]/g, c => catalog.mathTags[c] ?? c);
+  const nativeMath = template.content.querySelector('math'); if (nativeMath) nativeMath.setAttribute('display',block ? 'block' : 'inline');
+  box.append(template.content); el.append(box);
+}
+function rich(name,cls,text){return typeset(tag(name,cls),text);}
+// Result bodies are Markdown (markdown-view.js); other authored fields stay plain text with TeX.
+function paragraphs(el,text){markdown(el,text);}
+function uri(type,id){return '#'+type+'/'+encodeURIComponent(id);}
+function searchURL(q,kind=''){const p=new URLSearchParams();if(q)p.set('q',q);if(kind)p.set('kind',kind);return q.trim()?'#search?'+p:'#home';}
+function route(){const [path,raw='']=location.hash.slice(1).split('?'),[type,id='']=path.split('/');let decoded='';try{decoded=decodeURIComponent(id);}catch{}const p=new URLSearchParams(raw);return {type:type||'home',id:decoded,q:p.get('q')||'',kind:p.get('kind')||'',group:p.get('group')||'',params:p};}
+function objectName(o){return o.display||o.symbol;}
+const allResults = [...catalog.entries, ...catalog.proposals];
+function forObject(o){return allResults.filter(e=>e.objects?.includes(o.id));}
+function objectGrid(items){const el=tag('div','object-list');for(const o of items){const a=link(uri('object',o.id),'obj');a.append(rich('b','',objectName(o)),tag('span','',o.name));if(!forObject(o).length)a.append(tag('small','','No entry yet'));el.append(a);}return el;}
+function objectLinks(parent,ids){if(!ids?.length)return;const meta=tag('p','meta');meta.append(document.createTextNode('Objects: '));for(const id of ids){const o=objects.get(id);meta.append(typeset(link(uri('object',id)),objectName(o)));}parent.append(meta);}
+function heading(text){return rich('h1','heading',text);}
+function selectControl(values,current,label,first,onChange){const select=tag('select','groups');select.setAttribute('aria-label',label);for(const v of ['',...values]){const opt=tag('option','',v||first);opt.value=v;select.append(opt);}select.value=current;select.onchange=()=>onChange(select.value);return select;}
+function citationDateSuffix(source) {
+  // A new work may supply its own date directly in the author/title label.
+  if (/ \((?:[12]\d{3}|preprint, [12]\d{3}|[12]\d{3} edition|c\. [12]\d{3}|n\.d\.)\)$/.test(source.label)) return '';
+  const date = catalog.referenceDates[source.url];
+  // Keep e.g. 'Talbot 2024' as a single date, not 'Talbot 2024 … (2024)'.
+  if (/^\d{4}$/.test(date) && new RegExp('\\b'+date+'\\b').test(source.label)) return '';
+  return ' ('+date+')';
+}
+function sourceList(sources) {
+  const section=tag('details','sources'), list=tag('ol');
+  section.append(tag('summary','','References ('+sources.length+')'));
+  for (const s of sources) {
+    const li=tag('li'), a=typeset(link(s.url,''),s.label);
+    a.target='_blank'; a.rel='noopener noreferrer';
+    const suffix=citationDateSuffix(s), title=s.label+suffix;
+    const copy=tag('button','copy','Copy'); copy.type='button';
+    copy.setAttribute('aria-label','Copy citation: '+title);
+    copy.onclick=async()=>{
+      const citation=title+'. '+s.detail+' '+s.url;
+      try {await navigator.clipboard.writeText(citation); copy.textContent='Copied';}
+      catch {const t=tag('input'); t.value=citation; t.setAttribute('aria-label','Citation'); copy.replaceWith(t); t.select();}
+    };
+    li.append(a,document.createTextNode(suffix+' · '),rich('span','detail',s.detail),copy);
+    list.append(li);
+  }
+  section.append(list); return section;
+}
+// Print explanations and references in full, then restore the reader's disclosure state.
+let openedForPrint=[];
+window.addEventListener('beforeprint',()=>{for(const el of main.querySelectorAll('details:is(.sources,.explanation,.phone-section):not([open])')){openedForPrint.push(el);el.open=true;}});
+window.addEventListener('afterprint',()=>{for(const el of openedForPrint)el.open=false;openedForPrint=[];});
+__VIEWS__
+// The example changes on a new visit to Search, never on a timer or mid-query.
+let exampleIndex=Math.floor(Math.random()*catalog.searchExamples.length), wasHome;
+const compactSearch=matchMedia('(max-width: 520px)');
+const exampleButton=document.getElementById('example-key');
+function showExample(){
+  const hint=catalog.searchExamples[exampleIndex];
+  input.placeholder=typeof hint==='string'?hint:compactSearch.matches?hint.compact:hint.query;
+  exampleButton.setAttribute('aria-label','Use search example: '+input.placeholder);
+  document.getElementById('search-help').textContent='Example query: '+input.placeholder
+    + '. Tap the Tab button or press Tab or Right Arrow in the empty field to try it.';
+}
+compactSearch.addEventListener('change',showExample);
+function fillExample(){
+  if(input.value!=='')return;
+  input.focus({preventScroll:true});
+  input.value=input.placeholder;
+  input.setSelectionRange(input.value.length,input.value.length);
+  searchInput();
+}
+exampleButton.addEventListener('click',fillExample);
+function render(scroll=false){
+  let r=route();
+  if(r.type==='browse' && r.params.get('area')==='picard'){
+    r.params.set('area','functors');
+    history.replaceState(history.state,'','#browse?'+r.params);
+    r=route();
+  }
+  if(r.type==='reference' && r.id==='chromatic-localization'){
+    const params=r.params, view=params.get('view');
+    const page=subjectByRecord.get(params.get('at'));
+    const views=new Map([['kn','kn-localization'],['ln','ln-localization'],['finite','lnf-and-tn-localization'],['telescopic','lnf-and-tn-localization']]);
+    const to=page?.id || views.get(view);
+    params.delete('view');
+    if(!page && view==='telescopic'){
+      params.set('at','telescopic-localization');
+      params.set('part','group');
+    }
+    if(params.get('part')==='group' && (to==='kn-localization'||to==='ln-localization')){
+      params.delete('part');
+      params.delete('at');
+    }
+    const url=to ? uri('reference',to)+(params.size?'?'+params:'') : browseURL('functors');
+    history.replaceState(history.state,'',url);
+    r=route();
+  }
+  // Merged examples keep their incoming links, but have only one authored home.
+  const old=r.type==='reference'?r.params.get('at'):['calculation','proposal'].includes(r.type)?r.id:null;
+  if(old&&Object.hasOwn(catalog.mergedResults,old)){
+    const id=catalog.mergedResults[old];r.params.set('at',id);
+    if(old==='ku-connective-coefficients' && r.params.has('degree'))r.params.set('theory','ku');
+    if(old==='mstring-low-coefficients' && r.params.has('row'))r.params.set('column','2');
+    // A former section may now be a paragraph within the surviving result.
+    const heading = new Map([
+      ['k1-sphere-two', 'At $p=2$'],
+      ['k1-sphere-two-products', 'Products at $p=2$'],
+      ['k1-sphere-adams-fibers', 'Generators'],
+      ['johnson-wilson-completion', 'Reduction and completion'],
+      ['er-two-coefficients', 'Example. Height two'],
+      ['er-one-coefficients', 'Example. Complexification'],
+      ['real-johnson-wilson', 'Coefficient Bocksteins'],
+      ['bp-quillen-projective-spaces', 'Example. Projective spaces'],
+      ['tmf-tate-curve', 'The $q$-expansion map'],
+      ['tmf1-3-k1-localization', 'The ordinary locus at $p=2$'],
+      ['lubin-tate-p-series', 'Generators in the $p$-series'],
+      ['thh-fp-frobenius-tate', 'Cyclotomic Frobenius'],
+      ['thh-zp-mod-p', 'Mod $p$ homotopy'],
+      ['thh-zp-to-relative-uniformizer', 'From relative to absolute homotopy'],
+      ['thh-fp-polynomial-to-hochschild', 'Comparison with Hochschild homology'],
+      ['thh-ell-v1', '$V(1)$-homotopy'],
+      ['thh-ell-mod-p-homotopy', 'Coefficients in $k(1)$'],
+    ]).get(old);
+    if (heading && !r.params.has('heading')) r.params.set('heading', heading);
+    history.replaceState(null,'',subjectURL(subjectByRecord.get(id))+'?'+r.params);r=route();
+  }
+  if((r.type==='proposal'&&proposals.has(r.id))||(r.type==='calculation'&&entries.has(r.id))){
+    history.replaceState(null,'',recordURL(recordById.get(r.id)));r=route();
+  }
+  if(r.type==='reference' && Object.hasOwn(catalog.retiredMapPages,r.id)){
+    const members=catalog.retiredMapPages[r.id], at=r.params.get('at')||members[0];
+    const page=subjectByRecord.get(members.includes(at)?at:members[0]);
+    r.params.set('at',at);history.replaceState(null,'',subjectURL(page)+'?'+r.params);r=route();
+  }
+  if(r.type==='reference' && followSubsection(r.params)) r=route();
+  // Bookmarks from before the BSU presentations became separate records.
+  if(r.type==='reference' && r.params.get('at')==='bsu-homology'){
+    const moved=new Map([
+      ['The cocycle presentation','bsu-cocycle'],
+      ['Coproduct','bsu-cocycle'],
+      ['Generators in characteristic $p$','bsu-polynomial-generators'],
+      ['Example. Changing generators in degrees four, six, and eight','bsu-polynomial-generators'],
+      ['Example. $\\mathrm{KU}_0(BSU)$','bsu-ku-example']
+    ]);
+    const heading=r.params.get('heading'), target=moved.get(heading);
+    if(target){
+      r.params.set('at',target);
+      if(heading==='The cocycle presentation'||target==='bsu-ku-example')r.params.delete('heading');
+      history.replaceState(history.state,'',subjectURL(subjectByRecord.get(target))+'?'+r.params);
+      r=route();
+    }
+  }
+  // Result IDs are permanent even if a contributor later moves a result to another page.
+  if(r.type==='reference' && r.params.has('at')){
+    const owner=subjectByRecord.get(r.params.get('at'));
+    if(owner && owner.id!==r.id){history.replaceState(null,'',subjectURL(owner)+'?'+r.params);r=route();}
+  }
+  // Historical links to a surviving section have already followed its owner above.
+  if((r.type==='guide' && r.id==='thh') || (r.type==='reference' && r.id==='thh-foundations') || (['proposal','calculation'].includes(r.type) && r.id==='thh-relative-cyclic-bar')){
+    history.replaceState(null,'',browseURL('trace'));r=route();
+  }
+  if(r.type==='objects'||r.type==='proposals'){
+    history.replaceState(null,'',browseURL(oldBrowseGroups[r.group]));r=route();
+  }
+  const home=r.type==='home'||(r.type==='search'&&!r.q.trim());
+  if(wasHome===undefined || (home && !wasHome)){
+    if(wasHome!==undefined)exampleIndex=(exampleIndex+1)%catalog.searchExamples.length;
+    showExample();
+  }
+  wasHome=home;
+  if (home || r.type !== 'search') searchStatus.textContent = '';
+  document.body.classList.toggle('home',home);main.replaceChildren();
+  const next=r.type==='search'?r.q:'';if(input.value!==next)input.value=next;
+  for(const [id,on] of [['nav-search',home||r.type==='search'],['nav-browse',['browse','object','reference'].includes(r.type)],['nav-contribute',r.type==='contribute'],['nav-about',r.type==='about']]){
+    const el=document.getElementById(id);if(on)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');
+  }
+  if(scroll)scrollTo(0,0);
+  if(home){}else if(r.type==='search'){
+    referenceListing(r);
+  }
+  else if(r.type==='contribute')contributePage(r.params);
+  else if(r.type==='about'){
+    const about=document.getElementById('about-page').content.cloneNode(true);
+    if(catalog.repository.url){
+      const branch=catalog.repository.branch.split('/').map(encodeURIComponent).join('/');
+      about.querySelector('[data-skills]').replaceWith('The ',githubLink('/blob/'+branch+'/editorial/README.md','skills I used'),' are available on GitHub. ');
+    }
+    main.append(about);
+  }
+  else if(r.type==='browse')browsePage(r.params);
+  else if(r.type==='object'&&objects.has(r.id))objectPage(objects.get(r.id),r.params);
+  else if(r.type==='reference'&&r.id==='spheres')spherePage(r.params);
+  else if(r.type==='reference'&&subjects.has(r.id))referencePage(subjects.get(r.id),r.params);
+  else if((r.type==='reference' && r.id==='ku-bu-power-operations') ||
+          (r.type==='calculation' && r.id==='ku-bu-power')){
+    main.append(tag('h1','heading','Power operations on KU[BU]'),
+      tag('p','','This entry has been withdrawn for revision.'),
+      link('#browse?area=operations','','Browse operations'));
+  }
+  else main.append(tag('p','empty','Page not found.'),link('#home','','Return to search'));
+  const title=main.querySelector('h1')?.cloneNode(true);title?.querySelectorAll('.katex-mathml').forEach(el=>el.remove());
+  document.title=home?siteName:(title?.textContent||(r.type==='about'?'About':'Search'))+' · '+siteName;
+}
+// Draw individual computations without replacement. Back returns to Search;
+// the destination itself is an ordinary permalink, including for sphere notes.
+let remainingComputations=[];
+document.querySelector('#random-computation').addEventListener('click',()=>{
+  if(!remainingComputations.length)remainingComputations=allResults.slice();
+  if(!remainingComputations.length)return;
+  const i=Math.floor(Math.random()*remainingComputations.length);
+  const [record]=remainingComputations.splice(i,1);
+  location.hash=recordURL(record);
+});
+// A visit owns its reading position, even when two visits have identical URLs.
+// Snapshot the outgoing DOM before render replaces it. Search typing replaces
+// one visit, so only the first keystroke needs to save the preceding page.
+history.scrollRestoration='manual';
+const readings=new Map();
+let visit;
+function saveReading(){
+  if(!visit)return;
+  readings.set(visit,{x:scrollX,y:scrollY,open:Array.from(main.querySelectorAll('details:not(.phone-section)'),el=>el.open),
+    folds:Array.from(main.querySelectorAll('.phone-section'),el=>el.open)});
+}
+function enterVisit(){
+  visit=history.state?.visit;
+  if(!visit){
+    visit=Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-');
+    history.replaceState({visit},'');
+  }
+  const reading=readings.get(visit);
+  if(!reading)return;
+  main.querySelectorAll('details:not(.phone-section)').forEach((el,i)=>{if(i<reading.open.length)el.open=reading.open[i];});
+  main.querySelectorAll('.phone-section').forEach((el,i)=>{if(i<reading.folds.length)el.open=reading.folds[i];});
+  const phone=main.querySelector('.phone-layout');
+  if(phone && reading.y)reserveReadingPosition(phone,reading.y);
+  // Section links schedule their initial jump during render. Restore afterwards.
+  requestAnimationFrame(()=>{if(readings.get(visit)===reading)scrollTo(reading.x,reading.y);});
+}
+function navigate(){
+  // Browsers can dispatch both events for the same history traversal.
+  if(history.state?.visit===visit)return;
+  saveReading();
+  render(true);
+  enterVisit();
+}
+window.addEventListener('popstate',navigate);
+window.addEventListener('hashchange',navigate);
+function searchInput() {
+  const r = route(), hash = searchURL(input.value, r.type === 'search' ? r.kind : '');
+  if (r.type === 'search') history.replaceState(history.state, '', hash);
+  else {saveReading();history.pushState(null, '', hash);}
+  render();
+  if(r.type!=='search')enterVisit();
+}
+input.addEventListener('input',searchInput);
+input.addEventListener('keydown',ev=>{
+  if(ev.isComposing||ev.altKey||ev.ctrlKey||ev.metaKey||ev.shiftKey)return;
+  if (ev.key === 'Enter') { ev.preventDefault(); return; }
+  if(input.value===''&&['Tab','ArrowRight'].includes(ev.key)){
+    ev.preventDefault();fillExample();
+    return;
+  }
+});
+document.addEventListener('keydown',ev=>{if(ev.key==='/'&&!ev.ctrlKey&&!ev.metaKey&&!ev.altKey&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName)){ev.preventDefault();input.focus();input.select();}else if(ev.key==='Escape'&&document.activeElement===input)input.blur();});document.querySelector('#skip').onclick=ev=>{ev.preventDefault();if(document.body.classList.contains('home'))input.focus();else main.focus();};render();enterVisit();
+</script></body></html>

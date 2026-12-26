@@ -1,0 +1,18 @@
+title: 'Steenrod operations on cohomology classes'
+description: 'The action of squares, reduced powers, and the Bockstein on the mod-$p$ cohomology of spaces.'
+area: operations
+browseOrder: 30
+aliases:
+  - 'The Steenrod operations $\mathrm{Sq}^i$ and $P^i$'
+  - 'Steenrod algebra action on spaces'
+  - 'Steenrod operations'
+  - 'Steenrod squares and reduced powers'
+  - 'Steenrod squares and reduced powers: Adem relations and the action on real and complex projective spaces'
+sectionOrder:
+  - 'steenrod-action-projective-spaces'
+  - 'steenrod-chern-classes'
+  - 'steenrod-squares-adem'
+  - 'steenrod-reduced-powers-adem'
+names:
+  - Steenrod operations
+  - Steenrod squares and reduced powers

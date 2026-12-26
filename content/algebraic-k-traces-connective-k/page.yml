@@ -1,0 +1,19 @@
+title: Algebraic $K$-theory and TC of $\ell$, $ku$, and $ko$
+description: The cyclotomic trace for $\ell$ and $ku$ in $V(1)$-homotopy, the higher Bott element, and the trace for $ko$ in $A(1)$-homotopy at $p=2$.
+area: trace
+browseOrder: 140
+aliases:
+  - Algebraic $K$-theory and trace methods for connective $K$-theories
+  - $V(1)$-homotopy of $\mathrm{TC}(\ell)$, $K(\ell/p)$ and $K(ku_p^\wedge)$ at $p\ge5$; the motivic associated graded of $A(1)_*\mathrm{TC}(ko)$ at $2$
+  - Algebraic $K$-theory and TC of $\ell$, $ku$ and $ko$
+sectionOrder:
+  - cyclotomic-trace-ell-ku
+  - tc-ell-v1
+  - k-ku-higher-bott
+  - tc-ell-ku-small-primes
+  - tc-ko-a1-graded
+  - k-connective-rational
+names:
+  - algebraic K theory and TC of connective K theory spectra
+  - redshift calculations for connective ku ko and the Adams summand
+collection: true

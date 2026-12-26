@@ -1,0 +1,15 @@
+title: The $\mathrm{tmf}$-Hurewicz image
+description: The image of the unit on homotopy groups, with the orders of the periodic summands at $p=2$ and Greek-letter representatives at $p=3$.
+area: maps
+browseOrder: 40
+aliases:
+  - Image of pi_* S to pi_* tmf at 2 through degree 48; alpha_1, beta_1^j at 3
+  - The $\mathrm{tmf}$-Hurewicz homomorphism
+  - The $\mathrm{tmf}$-Hurewicz image at $2$ through degree $48$ and at $3$
+sectionOrder:
+  - tmf-unit-image
+  - tmf-hurewicz-two
+  - tmf-alpha-beta-three
+names:
+  - Hurewicz image of the sphere in connective topological modular forms
+  - tmf Hurewicz map

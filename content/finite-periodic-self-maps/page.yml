@@ -1,0 +1,15 @@
+title: $v_n$-self-maps of finite spectra
+description: Powers and suspension degrees on Moore and Smith–Toda spectra, periodic families, and telescopes.
+area: maps
+browseOrder: 20
+aliases:
+  - $v_1$-self-maps of $S/p$, $v_2$-self-maps of $V(1)$ and $A_1$, and $\mathrm{BP}_*V(2)$
+  - Periodic self-maps of finite spectra and their cofibers
+sectionOrder:
+  - periodicity-theorem
+  - moore-v1-two
+  - periodic-self-map-telescope
+names:
+  - Smith Toda self maps
+  - periodic self maps of finite spectra
+  - v_n self maps

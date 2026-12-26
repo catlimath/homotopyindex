@@ -1,0 +1,17 @@
+title: 'Cohomology of $\mathrm{BP}\langle n\rangle$'
+description: 'The Steenrod module at $p$ and the ordinary cohomology groups with $\mathbb Z_{(p)}$, $\mathbb Z$, and $\mathbb Q$ coefficients, for $n\ge0$.'
+area: homology
+browseOrder: 140
+aliases:
+  - 'Mod-p cohomology of BP<n>'
+  - 'cohomology of truncated Brown–Peterson spectra'
+  - 'H^*(BP<n>)'
+  - 'A//E(n)'
+  - 'integral cohomology of BP<n>'
+sectionOrder:
+  - 'bp-truncated-cohomology-module'
+  - 'bp-truncated-integral-cohomology'
+  - 'bp-truncated-unlocalized-cohomology'
+names:
+  - H^*(BP⟨n⟩)
+  - cohomology of truncated Brown Peterson spectra

@@ -1,0 +1,15 @@
+title: THH and TC of $\mathrm{BP}\langle2\rangle$
+description: The $V(2)$-homotopy of $\mathrm{THH}$ and $\mathrm{TC}$, the cyclotomic Frobenius, and the $v_3$-periodic families.
+area: trace
+browseOrder: 150
+aliases:
+  - Topological Hochschild and cyclic homology of $\mathrm{BP}\langle2\rangle$
+  - $V(2)$-homotopy of THH and TC of $\mathrm{BP}\langle2\rangle$ at $p\ge7$
+sectionOrder:
+  - thh-bp2-v2
+  - tc-bp2-v2
+names:
+  - V(2)-homotopy of THH and TC of BP<2>
+  - traces of height two truncated Brown–Peterson with V(2) coefficients
+introduction: 'We describe the topological Hochschild homology and topological cyclic homology of $\mathrm{BP}\langle2\rangle$ with coefficients in $V(2)$. Comparing the two calculations, we can see the $v_3$-periodicity in $\mathrm{TC}$ that disappears when we map to $\mathrm{THH}$.'
+collection: true

@@ -1,0 +1,24 @@
+title: $\mathrm{THH}(k)$ and $\mathrm{TC}(k)$ for perfect fields of characteristic $p$
+description: Bökstedt periodicity, the two maps from $\mathrm{TC}^-$ to $\mathrm{TP}$, and the Witt vector calculation of $\mathrm{TC}$.
+area: trace
+collection: true
+browseOrder: 10
+aliases:
+  - Bökstedt periodicity
+  - THH of finite fields
+  - THH of perfect fields
+  - THH(F_p)
+  - THH(HF_p)
+  - THH of $\mathbb F_p$ and of perfect fields of characteristic $p$
+  - $\mathrm{THH}(k)$ for perfect fields of characteristic $p$
+  - $\mathrm{TC}(k)$ for perfect fields of characteristic $p$
+  - Topological cyclic homology of perfect fields
+  - $p$-complete TC, $\mathrm{TC}^-$ and TP of perfect fields of characteristic $p$
+sectionOrder:
+  - thh-bokstedt-perfect-fields
+  - tc-minus-tp-perfect-fields
+  - tc-perfect-fields-groups
+names:
+  - THH and TC of finite fields
+  - topological Hochschild and cyclic homology of perfect fields
+introduction: 'On this page we compute the topological Hochschild homology and topological cyclic homology of a perfect field $k$ of characteristic $p$. In passing from $\mathrm{THH}$ to $\mathrm{TC}$ we will see how the ring of Witt vectors of $k$ arises from the circle action on $\mathrm{THH}(k)$.'

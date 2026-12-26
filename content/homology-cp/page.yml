@@ -1,0 +1,20 @@
+title: 'Homology of $\mathbb{CP}^\infty$'
+description: 'Tensor product of lines gives $\mathbb{CP}^\infty\simeq BU(1)$ its multiplication. We use unreduced homology unless a tilde is displayed.'
+area: homology
+browseOrder: 20
+aliases:
+  - 'Homology of $\mathbb{CP}^\infty$ in complex-oriented theories and real $K$-theory'
+  - 'Homology of $\mathbb{CP}^\infty$: the dual basis $\beta_i$, its Pontryagin product, and the line map to $BU$'
+  - 'Homology of $\mathbb{CP}^n$ and $\mathbb{CP}^\infty$'
+  - 'E[CP infinity]'
+  - 'E_*(CP infinity)'
+  - 'homology of BU(1)'
+sectionOrder: [cp-general-homology, cp-tensor-power-homology, cp-bu-line, cp-real-k-homology]
+
+names:
+  - H_*(CP^∞)
+  - Homology of CP
+  - Homology of CP infinity
+  - Homology of CP^n
+  - Homology of CP^∞
+  - Homology of complex projective space

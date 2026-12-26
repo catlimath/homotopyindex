@@ -1,0 +1,14 @@
+title: 'Homotopy orbits and homotopy fixed points'
+collection: true
+description: 'Coinvariants and invariants, the norm, free actions, representation spheres, and complex conjugation on $\mathrm{KU}$.'
+introduction: 'Let $G$ be a finite group acting on a spectrum $X$. The homotopy orbits $X_{hG}$ and homotopy fixed points $X^{hG}$ are analogues in spectra of the coinvariants and invariants of a $G$-module. On this page we discuss how to compute both and how to tell which classes in $\pi_*X$ survive in homotopy orbits or lift to homotopy fixed points.'
+area: equivariant
+browseOrder: 15
+sectionOrder: [norm-modules, orbits-induced, orbits-circle, orbits-representation-spheres, conjugation-homotopy-fixed]
+subsections: [orbits-circle]
+names:
+  - Homotopy orbits
+  - Homotopy fixed points
+  - Norm from homotopy orbits to homotopy fixed points
+  - Homotopy fixed points of spectra
+  - Borel homology and cohomology

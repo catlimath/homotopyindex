@@ -1,0 +1,12 @@
+title: 'Mod-$p$ cohomology of finite abelian groups'
+description: 'Cyclic factors, Bocksteins, and the general linear group action for elementary abelian groups.'
+area: homology
+browseOrder: 248
+aliases:
+  - cohomology of finite abelian groups
+  - cohomology of elementary abelian groups
+  - H^*(B(Z/p)^n;F_p)
+sectionOrder: [finite-abelian-mod-p-cohomology, elementary-abelian-gl-action]
+names:
+  - cohomology of finite abelian groups
+  - elementary abelian group cohomology

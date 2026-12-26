@@ -1,0 +1,15 @@
+title: Special unitary bordism $\mathrm{MSU}_*$
+description: The groups $\pi_*MSU$, polynomial generators away from $2$, and the integral image in $MU_*$, with the action of $\eta$.
+area: groups
+browseOrder: 110
+aliases:
+  - Special unitary bordism
+  - $\mathrm{MSU}_*$ through degree 18, generators of $\mathrm{MSU}_*[1/2]$ and the map to $\mathrm{MU}_*$
+sectionOrder:
+  - msu-low-coefficients
+  - msu-invert-two
+  - msu-mu-forgetful
+names:
+  - MSU
+  - SU bordism
+  - special unitary cobordism

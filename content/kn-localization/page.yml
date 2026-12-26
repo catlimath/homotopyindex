@@ -1,0 +1,15 @@
+title: '$K(n)$-localization'
+collection: true
+description: 'Detecting height $n$ data and computing $K(n)$-localizations of $\mathrm{MU}$-modules.'
+introduction: 'On this page we discuss a collection of results, calculations, and examples concerning $K(n)$-localization. Intuitively, the $K(n)$-localization of a spectrum $X$ is meant to capture its “height $n$ data.” We will see that in sufficiently nice cases, $K(n)$-localization on homotopy groups amounts to inverting $v_n$ in $\pi_*X$ and completing at $(p,v_1,\ldots,v_{n-1})$.'
+area: functors
+browseOrder: 20
+sectionOrder: [chromatic-vanishing, bp-module-localization, flat-en-localization, kn-ku-example, en-change-height, bp-truncation]
+subsections: [kn-ku-example, en-change-height, bp-truncation]
+names:
+  - K(n) localization
+  - Kn localization
+  - Morava K-theory localization
+  - Chromatic localization at K(n)
+  - Chromatic localization of spectra at K(n)
+  - Localization of spectra at K(n)

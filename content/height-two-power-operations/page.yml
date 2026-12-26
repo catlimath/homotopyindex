@@ -1,0 +1,30 @@
+title: 'Power operations in $E_2$-cohomology'
+description: 'The additive operations are the coefficients of the power operation modulo transfers. At $p=2$, the Lubin–Tate parameter $a$ and the coordinate $u=X/Y$ have different images.'
+area: operations
+browseOrder: 110
+aliases:
+  - 'Power operations in Morava $E_2$-theory'
+  - 'Power operations in height-two Morava $E$-theory'
+  - 'Height-two total power operations at $p=2$ (Rezk) and $p=3$ (Zhu)'
+  - 'Height-two power operations at 2 and 3 in the coordinates of Rezk and Zhu'
+sectionOrder:
+  - 'e2-p2-power'
+  - 'e2-p2-coordinate'
+  - 'e2-p2-adem'
+  - 'e2-p2-trace-norm'
+  - 'e2-p3-power'
+  - 'e2-p3-adem'
+  - 'e2-p3-k1-local-power'
+  - 'e2-total-power'
+collection: true
+sectionGroups:
+  'Rezk’s operations at $p=2$': [e2-p2-power, e2-p2-coordinate, e2-p2-adem, e2-p2-trace-norm]
+  'Zhu’s operations at $p=3$': [e2-p3-power, e2-p3-adem, e2-p3-k1-local-power]
+  'Before quotienting by transfers': [e2-total-power]
+names:
+  - E_2 power operations
+  - power operations in height two Morava E theory
+  - E2 power operations
+  - height 2 power operations
+  - power operations on E2
+introduction: 'We describe power operations in Morava $E$-theory at height two and the primes $2$ and $3$. We begin by working modulo transfers, where the power operation is additive, and explain how to recover the total power operation.'

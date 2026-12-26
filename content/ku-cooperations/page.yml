@@ -1,0 +1,19 @@
+title: Complex $K$-theory cooperations $\mathrm{KU}_*\mathrm{KU}$
+description: Stably numerical polynomials, the two Bott classes, and evaluation by Adams operations.
+area: operations
+browseOrder: 70
+aliases:
+  - Cooperations in periodic complex $K$-theory
+  - KU cooperations
+  - Complex K-theory cooperations
+  - integral and completed K-theory cooperations
+  - The cooperations $\mathrm{KU}_*\mathrm{KU}$
+sectionOrder:
+  - ku-integral-cooperations
+  - ku-cooperation-structure
+  - ku-cooperation-adams
+  - ku-completed-cooperations
+names:
+  - Complex K-theory cooperations
+  - KU cooperations
+  - KU_*KU

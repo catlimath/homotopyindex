@@ -1,0 +1,293 @@
+.result-group { border-bottom:1px solid var(--rule); padding:9px 0 }
+.result-group .row { border:0; padding:2px 0 }
+.match-scope { display:block; font-weight:400; font-size:13px; line-height:1.45; color:var(--muted); margin:2px 0 3px }
+.query-hint { font-size:14px; margin:9px 0; color:var(--muted) }
+.related-fold { margin:12px 0; }
+.numerical-answer { overflow-wrap:anywhere; }
+.about-page,.contributor-guide {max-width:710px}
+.about-page h2 {font-size:19px;font-weight:550;line-height:1.35;margin:24px 0 12px}
+.contributor-guide h2 {font-size:19px;margin:0 0 10px;line-height:1.35}
+.feedback-panel {margin:22px 0;padding:18px 20px;background:var(--soft);border:1px solid var(--rule);border-radius:6px}
+.feedback-panel p {margin:10px 0;overflow-wrap:anywhere}
+.feedback-kinds,.feedback-actions {display:flex;gap:8px 12px;flex-wrap:wrap}
+.feedback-kinds {gap:0 18px;border-bottom:1px solid var(--rule);margin:10px 0 14px}
+.feedback-kinds a {padding:5px 0;color:var(--muted)}
+.feedback-kinds a[aria-current] {color:var(--ink);font-weight:600;border-bottom:2px solid var(--accent);text-decoration:none}
+.feedback-actions {margin:15px 0 10px;align-items:center}
+.feedback-actions a,.feedback-actions button {font-family:inherit;font-size:14px;font-weight:600;line-height:1.4;border-radius:4px;border:1px solid var(--accent);padding:7px 13px}
+.feedback-actions .feedback-email {background:var(--accent);color:white}
+.feedback-actions button:disabled {background:transparent;color:#5c6671;border-color:#aeb8c1;cursor:not-allowed}
+.feedback-panel .feedback-note,.feedback-context,.contributor-resources,.contribute-search-note {font-size:14px;color:var(--muted)}
+.feedback-panel .feedback-note {margin:4px 0}
+.contributor-instructions p {margin:6px 0}.contributor-instructions ol {padding-left:22px;margin:8px 0 12px}.contributor-instructions li {margin:5px 0}
+.contributor-guide code {overflow-wrap:anywhere;font-size:.9em}
+.contribute-search-note {border-top:1px solid var(--rule);padding-top:12px}
+@media(max-width:460px){.feedback-panel {padding:14px}.feedback-kinds {gap:0 12px}}
+@media print{.feedback-actions,.contribute-search-note,.contribute-new,.contribute-table,.contribute-correction{display:none}}
+.related-fold > summary { cursor:pointer; color:var(--accent); font-size:14px; }
+.result-group .row .within { font-size:14px; font-weight:560; margin-top:3px }
+.more-matches { display:grid; gap:3px; margin:6px 0 2px 12px; border-left:2px solid var(--rule); padding-left:10px; font-size:14px }
+.ref-layout { display:flex; align-items:flex-start; gap:28px }
+.ref-body { min-width:0; flex:1; max-width:850px }
+.contents-nav { display:flex; flex-direction:column; align-items:stretch; flex:none; width:180px; gap:0; position:sticky; top:10px; max-height:90vh; overflow:auto; padding:9px 12px 10px 0; border-top:1px solid var(--rule); font-size:13px }
+.contents-list { min-width:0; width:100% }
+.contents-list > summary { cursor:pointer; font-weight:600; color:var(--muted); padding:3px 0 }
+.contents-list[open] > summary { margin-bottom:6px }
+.contents-list:has(.contents-child) .contents-group { margin:9px 0 2px }
+.contents-nav a { display:block; padding:5px 0; line-height:1.4; font-weight:600; overflow-wrap:anywhere }
+.contents-nav a.contents-group { font-size:inherit; color:var(--ink); line-height:1.3 }
+.contents-nav a.contents-child { padding-inline-start:1em; font-weight:400 }
+.contents-nav a.contents-grandchild { padding-inline-start:2em }
+.contents-nav a[aria-current] { color:var(--ink); font-weight:600; text-decoration:underline; text-underline-offset:3px }
+/* Hierarchy belongs to the article, not to disclosure controls. */
+.ref-section,.ref-group { border-top:1px solid var(--rule); padding-top:20px; scroll-margin:12px }
+.page-lead { border:0; padding-top:0 }
+/* Article titles, sections, subsections, then body-size run-in labels.
+   Keep this order at narrow widths too, without shrinking the body text. */
+.ref-body {
+  --section-size:clamp(1.4375rem,1.25rem + .6vw,1.625rem);
+  --subsection-size:clamp(1.3125rem,1.2rem + .35vw,1.4375rem);
+  --detail-size:clamp(1.1875rem,1.125rem + .25vw,1.3125rem);
+}
+.section-title,.group-title { font-size:var(--section-size,1.5rem); line-height:1.25; font-weight:700; margin:0 0 .65rem }
+.group-title,.ref-body > .ref-section > .section-title { margin-bottom:.9rem }
+.heading-link { color:inherit; text-underline-offset:.15em }
+.ref-group > .ref-section { border:0; padding-top:5px }
+.ref-group .section-title { font-size:var(--subsection-size); font-weight:700 }
+.section-prefix { font-weight:inherit }
+.block-title { margin:0 0 .5rem; font-size:var(--detail-size,1.25rem); line-height:1.3; font-weight:700; color:var(--ink) }
+.page-lead .block-title { font-size:var(--subsection-size) }
+.ref-body :is(.section-title,.group-title,.block-title) .katex { font-size:1.04em }
+.record > :is(.section,.aside) { margin:1.5rem 0 .9rem; border:0; padding:0 }
+.alternate-presentations > p > strong:first-child:not(.example-label) { font-weight:600 }
+.record > .continuation { margin:6px 0 9px }
+.reference :is(.scope,.section,.aside,.section-title,.group-title,.block-title,.section-prefix), .record :is(.section,.aside) p { color:var(--ink) }
+.record .scope { font-size:inherit }
+.record .theorem-head,.example-record-title .theorem-head { font-weight:400 }
+.record .example-label,.example-record-title .example-label { font-weight:700 }
+.example-record-title.section-title { font-size:1rem }
+.record .paragraph-label { font-weight:700 }
+.record .paragraph-label .katex .mathrm { font-weight:700 }
+.record p:has(>.paragraph-label:first-child),.record p:has(>.theorem-head:first-child),.record p:has(>strong.example-label:first-child) { margin-top:14px }
+.note-label { font-style:italic }
+.explanation { margin:9px 0 }
+:is(.sources,.explanation) > summary { font-weight:550 }
+:is(.sources,.explanation) > summary::marker { font-size:.9em }
+.related-links { margin:4px 0; padding-inline-start:1.25em; font-size:14px }
+.related-links a { display:inline }
+.related-links .math-inline { display:inline-block; max-width:100% }
+.record { padding:0 0 16px; scroll-margin:14px }
+.compact-examples .compact-section,.compact-examples .record { padding:0 }
+.compact-examples .result-statement { margin:12px 0 }
+.compact-examples .compact-section .record .result-statement > .formula { border:0; background:none; padding:2px; margin:5px 0 }
+.compact-examples .sources { margin:12px 0 18px; padding:0; border:0 }
+.compact-meta { padding-top:5px }
+.compact-meta > span:first-child { font-weight:600 }
+:where(.record:not(.authored-displays)) .result-statement > .formula:not(.formula ~ .formula) { padding:9px 12px; border-left:3px solid #b1cadd; background:#f6f9fb; margin:8px 0 12px; }
+.search-presentation .formula {margin:5px 0;padding:3px 0;max-width:100%;overflow-x:auto}.search-presentation .katex,.search-presentation math {font-size:1.03em}
+.record:where(:not(.authored-displays)) :is(.section, .result-statement) > .formula.map-display,
+.record .formula.computation { padding:8px 10px; margin:6px 0 10px; border-left:3px solid #b1cadd; background:#f6f9fb; }
+@media(max-width:580px){.record:where(:not(.authored-displays)) :is(.section, .result-statement) > .formula.map-display,
+.record .formula.computation {padding:6px 5px}
+.record.authored-displays .formula {font-size:clamp(13px,3.6vw,15px)}
+}
+/* Suppress both inferred and explicitly styled highlights inside examples. */
+.ref-section .record.example-block .formula, .ref-section .record .example-block .formula {
+  border-left:0; background:none; padding:2px; margin:5px 0;
+}
+.record-name { font-size:var(--subsection-size,1.375rem); margin:0 0 .5rem; line-height:1.3 }
+.record .section { border:0 }
+.record .sources { margin:9px 0; border:0; padding-top:0 }
+.record p { margin:6px 0 9px }
+.record-meta { display:flex; align-items:baseline; flex-wrap:wrap; gap:6px 20px; font-size:13px }
+.record-meta .meta { margin:0 }
+.table-scroll { position:relative; overflow:auto; max-width:100%; margin:12px 0 }
+.group-table { margin-inline:auto; border-collapse:collapse; text-align:center; min-width:min(100%,480px) }
+.group-table :is(td,th) { text-align:center; padding:5px 12px; border-bottom:1px solid var(--rule) }
+.group-table caption { text-align:left; color:var(--muted); font-size:14px; padding-bottom:5px }
+.group-table .current-degree { background:#e9f3fa; box-shadow:inset 3px 0 var(--accent) }
+.mobile-subject { display:none }
+@media(max-width:760px) { .mobile-subject { display:block; font-size:12px; margin-bottom:6px } }
+/* Don't squeeze the equations beside a navigation column in a narrow window. */
+@media(max-width:1023px) { .ref-layout { display:block } .contents-nav { display:flex; flex-direction:row; flex-wrap:wrap; width:100%; max-height:none; position:static; gap:2px 10px; margin-bottom:12px; padding:7px 0; border-bottom:1px solid var(--rule) } .contents-nav a { font-size:12px; padding:2px 0 } }
+.md-list { margin:5px 0 9px; padding-left:23px }
+.md-list li { margin:2px 0 }
+.md-list li > p { margin:3px 0 }
+.md-code { font:.9em ui-monospace,SFMono-Regular,Menlo,monospace; background:var(--soft); border-radius:3px; padding:0 3px }
+
+/* On a small screen, keep the conditions in view without spending the top third on navigation. */
+@media(max-width:580px){
+  .wrap {padding-top:12px}
+  body:not(.home) .wrap main {margin-top:16px}
+  .contents-nav {margin-bottom:8px; padding:4px 0}
+}
+
+/* For preview only. Same reading column and body size in every style. */
+html .ref-body {
+  --section-size:clamp(1.5rem, 1.36rem + .5vw, 1.7rem);
+  --subsection-size:clamp(1.19rem,1.11rem + .3vw,1.3125rem);
+  --detail-size:clamp(1.0625rem,1rem + .2vw,1.125rem);
+}
+html .ref-body > :is(.ref-section,.ref-group) {
+  border-top:0; padding-top:0; margin-top:1.05rem;
+}
+html .ref-body > :is(.ref-section,.ref-group):first-child {margin-top:0}
+html .ref-body h2:is(.section-title,.group-title,.block-title):not(.example-record-title) {
+  font-size:var(--section-size); line-height:1.24; font-weight:650;
+  border-bottom:1px solid #aebbc7; padding-bottom:.25rem;
+  margin:0 0 .75rem; text-wrap:pretty;
+}
+html .ref-body h2:is(.section-title,.group-title,.block-title):not(.example-record-title) {
+  font-family:Georgia, 'Times New Roman', serif; font-weight:400;
+}
+html .ref-body h3:is(.section-title,.block-title,.record-name):not(.example-record-title) {
+  font-weight:650; font-size:var(--subsection-size); line-height:1.3;
+  margin:0 0 .46rem; text-wrap:pretty;
+}
+html .ref-body h4:is(.section-title,.block-title):not(.example-record-title) {
+  font-weight:600; font-size:var(--detail-size); margin:0 0 .4rem;
+}
+html .ref-group > .ref-section {padding-top:.25rem}
+html .ref-body .ref-group > .group-title + .ref-section {padding-top:0}
+html .ref-body :is(.group-title,.section-title,.block-title) .heading-link:hover {
+  text-decoration-thickness:1px;
+}
+
+.page-intro {max-width:810px;margin:0 0 1.4rem}
+.page-intro .formula {padding:0}
+
+.contents-bar,.contents-head,.contents-fold {display:none}
+.contents-row,.contents-children {display:contents}
+@media screen and (max-width:1023px) {
+  .ref-layout > .contents-nav,.ref-layout .mobile-subject {display:none}
+  html:has(.contents-bar) {scroll-padding-top:48px}
+  /* Let the article use its full width. Only the title makes room for the button. */
+  .contents-bar {
+    --gutter:clamp(16px,4vw,50px);
+    display:flex;align-items:center;gap:6px;position:sticky;top:0;
+    margin:0 calc(-1 * var(--gutter)) -46px;height:46px;
+    padding-inline:calc(var(--gutter) - 6px) var(--gutter);
+    z-index:4;pointer-events:none;
+  }
+  .contents-bar + .heading {padding-inline-start:44px;min-height:46px;padding-top:6px}
+  .contents-bar button {padding:0;border:0;color:var(--ink);background:transparent;cursor:pointer;border-radius:3px}
+  .contents-bar .contents-toggle {
+    display:grid;place-items:center;flex:none;pointer-events:auto;
+    width:44px;height:44px;color:var(--accent);
+  }
+  .contents-toggle[aria-expanded=true] {background:#edf2f6}
+  .contents-caption {display:none}
+  .contents-bar.is-pinned {background:white;box-shadow:0 1px 0 var(--rule);pointer-events:auto}
+  .contents-bar.is-pinned .contents-caption {
+    display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+    font-size:16px;line-height:1.6;font-weight:600;
+  }
+  .contents-bar > .contents-nav {
+    display:block;position:absolute;inset:100% auto auto calc(var(--gutter) - 6px);pointer-events:auto;
+    width:min(17.5rem,calc(100vw - 32px));max-height:75vh;
+    max-height:min(75dvh,calc(var(--contents-space,100dvh) - 12px));
+    padding:7px 11px 10px;margin:0;overflow:auto;overscroll-behavior:contain;
+    background:
+      linear-gradient(white 40%,transparent) top / 100% 18px no-repeat local,
+      linear-gradient(transparent,white 60%) bottom / 100% 18px no-repeat local,
+      linear-gradient(#132b4112,transparent) top / 100% 7px no-repeat scroll,
+      linear-gradient(transparent,#132b4112) bottom / 100% 7px no-repeat scroll white;
+    border:1px solid #dce2e8;border-radius:4px;
+    box-shadow:0 2px 8px #15273b1a,0 1px 2px #15273b0c;
+    font-size:.84375rem;line-height:1.35;
+  }
+  .contents-bar.opens-above > .contents-nav {top:auto;bottom:100%}
+  .contents-head {display:flex;align-items:center;justify-content:space-between;margin-bottom:4px;border-bottom:1px solid var(--rule)}
+  .contents-head button {color:var(--accent);padding:5px 2px 5px 10px}
+  .contents-bar .contents-list > summary {display:none}
+  .contents-bar .contents-list a {display:block;font-size:inherit;line-height:1.34;padding:5.5px 0;color:var(--accent);font-weight:400}
+  .contents-bar .contents-list:has(.contents-child) .contents-group {margin:0;font-weight:600;color:var(--ink)}
+  .contents-bar .contents-list .contents-child {padding-inline-start:1em}
+  .contents-bar .contents-list .contents-grandchild {padding-inline-start:2em}
+  .contents-bar .contents-list a[aria-current] {color:var(--ink);font-weight:650;text-decoration:none}
+  .contents-bar .contents-list:has(.contents-row) > .contents-group {padding-inline-start:14px}
+  .contents-bar .contents-row {display:grid;grid-template-columns:24px minmax(0,1fr);align-items:start;margin-left:-10px}
+  .contents-bar .contents-row .contents-children {display:block;grid-column:2}
+  .contents-bar .contents-row .contents-child {padding-inline-start:.75em}
+  .contents-bar .contents-row .contents-grandchild {padding-inline-start:1.75em}
+  .contents-bar .contents-fold {display:grid;width:24px;height:30px;place-items:center}
+  .contents-fold::before {content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+  .contents-fold[aria-expanded=false]::before {transform:rotate(-45deg)}
+  .contents-bar .contents-fold[aria-expanded=false] ~ .contents-children {display:none}
+  @media (hover:hover) {
+    .contents-bar .contents-toggle:hover,.contents-fold:hover {background:#edf2f6}
+    .contents-head button:hover,.contents-bar .contents-list a:hover {text-decoration:underline;text-underline-offset:2px}
+  }
+}
+@media screen and (max-width:430px) {
+  .contents-bar + .heading {font-size:clamp(1.4rem,5.95vw,1.5625rem)}
+}
+
+.phone-return {display:none}
+/* Phone navigation lives in the headings, without a floating table of contents. */
+@media screen {
+  html:has(.phone-layout) {scroll-padding-top:0}
+  .phone-layout .contents-bar, .phone-layout .ref-layout > .contents-nav {display:none}
+  .phone-layout .contents-bar + .heading {
+    min-height:0;padding:0;font-size:clamp(25px,3.1vw,33px);
+  }
+  .phone-layout .page-intro {margin-bottom:1rem}
+  /* Keep a following period or comma on the same line as an inline formula. */
+  .phone-layout .math-end {display:inline-block;white-space:nowrap}
+  .phone-section {margin:0;scroll-margin-block-start:10px}
+  .phone-section > summary {
+    display:block;list-style:none;cursor:pointer;
+    border-bottom:1px solid #c4cdd5;
+    -webkit-tap-highlight-color:rgba(24,93,137,.08);
+  }
+  .phone-section > summary::-webkit-details-marker {display:none}
+  html .phone-layout .ref-body .phone-section > summary > h2 {
+    display:grid;grid-template-columns:1.1rem minmax(0,1fr);
+    align-items:baseline;gap:.55rem;margin:0;border:0;
+    padding:.73rem 0 .64rem;font:400 clamp(1.385rem,4.8vw,1.55rem)/1.24 Georgia,'Times New Roman',serif;
+    color:var(--ink);overflow-wrap:anywhere;text-wrap:pretty;
+  }
+  .phone-section > summary > h2::before {
+    content:"";align-self:start;margin:.36em 0 0 .22rem;
+    width:.36em;height:.36em;
+    border:solid #455869;border-width:0 1.8px 1.8px 0;
+    transform:rotate(45deg);
+  }
+  .phone-section[open] > summary > h2::before {transform:translateY(.18em) rotate(225deg)}
+  .phone-section > summary .heading-link {cursor:pointer;text-decoration:none}
+  .phone-section[open] > summary {margin-bottom:.8rem}
+  .phone-section[open] {padding-bottom:.3rem}
+  .phone-section > :is(.ref-section,.ref-group,.section,.related-pages) {
+    border:0;padding:0;margin:0;
+  }
+  .phone-section > .ref-section + .ref-section:not(.coefficient-formula) {margin-top:.85rem}
+  .phone-section > .ref-group > .group-intro {margin-top:0}
+  .phone-section .related-links {margin-block:0 1rem}
+  .phone-layout {min-height:var(--reading-height,0px);overflow-anchor:none}
+  .phone-layout > .query-hint {
+    display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .65rem;
+    margin:1.25rem 0 0;border-top:1px solid var(--rule);padding:.5rem 0 1.5rem;
+    font-size:.9rem;
+  }
+  .phone-layout > .query-hint .phone-return {
+    display:block;margin-inline-start:auto;color:var(--accent);font:inherit;
+    border:0;padding:.75rem 0;background:none;cursor:pointer;
+  }
+  .phone-section:not([open]) > :not(summary) {display:none}
+  .phone-layout .phone-return:hover {text-decoration:underline}
+}
+@media print {
+  .phone-section > summary {display:block;list-style:none}
+  .phone-section > :is(.ref-section,.ref-group) {border:0;padding-top:0}
+}
+
+/* Keep the two diagrams together where they fit. Break only at the marked boundaries. */
+@media screen and (max-width:580px) {
+  .record[data-record="ku-localizations"] .formula:has(.allowbreak) > .katex-display {width:100%}
+  .record[data-record="ku-localizations"] .formula:has(.allowbreak) > .katex-display > .katex > .katex-html {
+    display:flex; flex-direction:column; align-items:center; gap:.45em;
+  }
+  .record[data-record="ku-localizations"] .result-statement > .formula:nth-of-type(2),
+  .record[data-record="units-twists"] .result-statement > .formula,
+  .record[data-record="units-homotopy"] .section > .formula {font-size:clamp(13px,3.48vw,15px)}
+}

@@ -1,0 +1,13 @@
+title: 'Dyer–Lashof operations on $H_*(\mathrm{MU};\mathbb F_p)$'
+description: 'Priddy’s series at $p=2$, Kochman’s formulas at odd primes, and comparison with the dual Steenrod algebra.'
+area: operations
+browseOrder: 130
+aliases:
+  - 'Dyer–Lashof operations on the mod-$2$ homology of $\mathrm{MU}$'
+  - 'Dyer–Lashof operations on MU'
+  - 'power operations in mod 2 homology of MU'
+sectionOrder: [mu-dyer-lashof, mu-dyer-odd, mu-dyer-orientation]
+names:
+  - Dyer–Lashof operations on MU
+  - mod 2 homology operations on complex bordism
+collection: true

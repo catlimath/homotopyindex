@@ -1,0 +1,25 @@
+title: THH of the connective Adams summand $\ell$
+description: Residue field coefficients, cyclotomic Frobenius, mod-$p$ homology, and the integral $\ell_*$-module.
+area: trace
+browseOrder: 130
+aliases:
+  - Topological Hochschild homology of the connective Adams summand $\ell$
+  - THH(ell)
+  - THH(l)
+  - THH of the Adams summand
+  - topological Hochschild homology of ell
+  - THH(ku_(2))
+  - 2-local THH(ku)
+  - THH(BP<1>)
+  - 'THH of $\ell$: $p$-local homotopy, mod-$p$ homology, and reductions by $p$ and $v_1$'
+sectionOrder:
+  - thh-ell-hfp-coefficients
+  - thh-ell-mod-p-homology
+  - thh-ell-p-local-homotopy
+  - thh-ell-torsion
+  - thh-ell-hz-coefficients
+names:
+  - THH of the Adams summand
+  - THH(ℓ)
+  - topological Hochschild homology of the connective Adams summand
+collection: true

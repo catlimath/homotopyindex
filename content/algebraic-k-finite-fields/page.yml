@@ -1,0 +1,17 @@
+title: 'Algebraic $K$-theory of $\mathbb F_q$'
+
+description: 'Let $q=p^r$ with $p$ prime and $r\ge1$. We use integral connective algebraic $K$-theory.'
+area: trace
+browseOrder: 20
+aliases:
+  - 'Algebraic $K$-theory of finite fields'
+  - '$K_i(\mathbb F_q)$ and the $p$-complete cyclotomic trace for $q=p^f$'
+  - '$K_i(\mathbb F_q)$, field extensions and the cyclotomic trace'
+sectionOrder:
+  - 'finite-field-algebraic-k'
+  - 'finite-field-subfield-maps'
+names:
+  - K theory of finite fields
+  - K(F_q)
+  - K(F_p)
+  - algebraic K theory of finite fields

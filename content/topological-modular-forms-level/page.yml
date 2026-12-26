@@ -1,0 +1,16 @@
+title: TMF with level $\Gamma_0(3)$ or $\Gamma_1(3)$ structure
+description: The coefficients of $\mathrm{tmf}_1(3)$, $\mathrm{Tmf}_1(3)$, and $\mathrm{TMF}_1(3)$, and the $48$-periodic ring $\pi_*\mathrm{TMF}_0(3)$.
+area: groups
+browseOrder: 102
+aliases:
+  - Topological modular forms with level structure
+  - 'TMF at levels $\Gamma_1(3)$, $\Gamma_0(3)$ and $\Gamma_0(2)$: coefficient rings, isogenies and the cusp map'
+  - TMF with level $\Gamma_0(2)$, $\Gamma_0(3)$ or $\Gamma_1(3)$ structure
+sectionOrder:
+  - tmf1-3-compactified-periodic
+  - tmf0-3-invert-six
+names:
+  - TMF with Gamma0(3) structure
+  - TMF with Gamma1(3) structure
+  - topological modular forms with level three structure
+collection: true

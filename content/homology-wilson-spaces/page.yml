@@ -1,0 +1,16 @@
+title: Homology of Wilson spaces
+description: Pontryagin algebras of the even spaces of $\mathrm{MU}$, $\mathrm{BP}$, and $\mathrm{BP}\langle h\rangle$, and powers of the bottom class.
+area: homology
+browseOrder: 65
+sectionOrder:
+  - wilson-mu
+  - wilson-atomic
+  - wilson-hopf-ring
+  - wilson-bottom
+names:
+  - Wilson spaces
+  - homology of Wilson spaces
+  - Wilson spaces W_h
+  - Wilson space homology
+introduction: 'On this page we describe the complex-oriented homology of Wilson spaces, beginning with the spaces representing complex bordism in positive even degrees. In this case we get a polynomial algebra with respect to the Pontryagin product. We also discuss the range of degrees in which a similar description holds for truncated Brown–Peterson theory.'
+collection: true

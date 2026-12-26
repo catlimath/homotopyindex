@@ -1,0 +1,11 @@
+title: 'Monochromatic layers'
+collection: true
+description: 'The fibers of the chromatic tower for $\mathrm{MU}$-modules, including $\mathrm{KU}$, $\mathrm{BP}$, $E(h)$, and Morava $E$-theory.'
+introduction: 'Fix a prime $p$. The $n$th monochromatic layer $M_nX$ measures the difference between two successive stages $L_nX$ and $L_{n-1}X$ of the chromatic tower of $X$. On this page we discuss how to compute these layers and how they differ from $K(n)$-localization.'
+area: functors
+browseOrder: 23
+sectionOrder: [monochromatic-fiber, monochromatic-mu, monochromatic-bp, monochromatic-en]
+names:
+  - Monochromatic layers
+  - Monochromatic functor
+  - Fiber of the chromatic tower

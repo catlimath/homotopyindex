@@ -1,0 +1,14 @@
+title: 'The Goodwillie tower of $S^{2m+1}$'
+collection: true
+description: 'Stabilization, homology of the layers, and the calculation of periodic homotopy for odd spheres.'
+introduction: 'The first stage of the Goodwillie tower of the identity on a space $X$ is $QX=\Omega^\infty\Sigma^\infty X$. The subsequent stages approximate $X$ more closely, so that one can study which stable classes come from $X$ by lifting them up the tower. For an odd sphere, only finitely many stages are needed to compute $v_h$-periodic homotopy.'
+area: homology
+browseOrder: 400
+aliases:
+  - 'The Goodwillie layers and periodic homotopy of odd spheres'
+  - 'Goodwillie tower of odd spheres'
+  - 'Unstable chromatic homotopy of odd spheres'
+sectionOrder: [goodwillie-odd-stages, goodwillie-sphere-odd-layers, goodwillie-odd-periodic, v1-odd-spheres-odd]
+names:
+  - Goodwillie tower of odd spheres
+  - Goodwillie tower of the identity on an odd sphere

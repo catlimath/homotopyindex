@@ -1,0 +1,17 @@
+title: Morava $E$-theory $E_n$
+description: The Lubin–Tate ring, the graded residue field, and the images of the Hazewinkel generators.
+area: groups
+browseOrder: 70
+aliases:
+  - 'Morava $E$-theory: coefficients, completed cooperations and stable operations'
+  - 'Morava $E$-theory: coefficients and completed cooperations'
+sectionOrder:
+  - morava-e-coefficients
+  - bp-to-en
+names:
+  - E_n
+  - Lubin–Tate
+  - Lubin–Tate ring
+  - Lubin–Tate spectrum
+  - Lubin–Tate theory
+  - Morava E-theory

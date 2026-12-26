@@ -1,0 +1,6 @@
+$n$,$p$,$\operatorname{Pic}_n$,$\operatorname{Pic}_n^{\mathrm{alg}}$,$\kappa_n$,Realizations
+$1$,${>2}$,${\mathbb Z_p\times\mathbb Z/(2p-2)}$,${\mathbb Z_p\times\mathbb Z/(2p-2)}$,$0$,$1$
+$1$,$2$,${\mathbb Z_2\times\mathbb Z/2\times\mathbb Z/4}$,${\mathbb Z_2\times(\mathbb Z/2)^2}$,$\mathbb Z/2$,$2$
+$2$,${\ge5}$,${\mathbb Z_p^2\times\mathbb Z/(2p^2-2)}$,${\mathbb Z_p^2\times\mathbb Z/(2p^2-2)}$,$0$,$1$
+$2$,$3$,${\mathbb Z_3^2\times\mathbb Z/16\times(\mathbb Z/3)^2}$,${\mathbb Z_3^2\times\mathbb Z/16}$,$(\mathbb Z/3)^2$,$9$
+$2$,$2$,Extension below,${\mathbb Z_2^2\times\mathbb Z/3\times(\mathbb Z/2)^3}$,${(\mathbb Z/8)^2\times(\mathbb Z/2)^3}$,$512$

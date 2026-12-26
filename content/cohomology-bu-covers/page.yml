@@ -1,0 +1,18 @@
+title: Cohomology of the connected covers $BU\langle 2k\rangle$
+description: Chern classes and their divisibility, Morava $K$-theory, and the mod-$p$ Hopf algebras.
+area: homology
+browseOrder: 63
+sectionOrder:
+  - bu-cover-morava-cohomology
+  - bu-cover-oriented-cohomology
+  - bu-cover-divisibility
+  - bu-cover-mod-p
+names:
+  - cohomology of BU<2k>
+  - H^*(BU<8>)
+  - cohomology of BU<10>
+  - cohomology of higher connective covers of BU
+aliases:
+  - Cohomology of $BU\langle2k\rangle$
+introduction: 'We describe the cohomology rings of the connected covers of $BU$. In Morava $K$-theory we can give the answer for the entire tower. For more general complex-oriented cohomology theories we discuss the first three stages, $BU$, $BSU$, and $BU\langle 6\rangle$.'
+collection: true

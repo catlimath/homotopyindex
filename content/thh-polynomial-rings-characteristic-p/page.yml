@@ -1,0 +1,17 @@
+title: $\mathrm{THH}$ of $k[t_1,\ldots,t_d]$ in characteristic $p$
+description: The graded ring, its comparison with Hochschild homology, and the circle operator on polynomial differential forms.
+area: trace
+browseOrder: 90
+aliases:
+  - THH of polynomial rings
+  - THH(F_p[t])
+  - THH(F_p[t_1,...,t_d])
+  - THH of polynomial algebras over F_p
+  - THH of polynomial rings over $\mathbb F_p$ and over perfect fields of characteristic $p$
+  - THH of $k[t_1,\ldots,t_d]$ in characteristic $p$
+sectionOrder:
+  - thh-fp-polynomial
+  - thh-polynomial-circle
+names:
+  - THH of polynomial rings over F_p
+  - topological Hochschild homology of polynomial rings over a perfect field of characteristic p

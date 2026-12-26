@@ -1,0 +1,20 @@
+title: TMF with level $\Gamma_1(5)$ or $\Gamma_0(5)$ structure
+description: The coefficients at $\Gamma_1(5)$, the image of restriction from $\mathrm{TMF}_0(5)$, and its $32$-periodic torsion.
+area: groups
+browseOrder: 103
+aliases:
+  - Topological modular forms of level five
+  - TMF1(5) and TMF0(5)
+  - Q(5) isogenies
+  - 'Periodic TMF at levels $\Gamma_1(5)$ and $\Gamma_0(5)$: coefficients, diamond operators and $5$-isogenies'
+sectionOrder:
+  - tmf1-5-periodic-coefficients
+  - tmf0-5-isogenies
+  - tmf0-5-invert-two
+  - tmf0-5-fricke
+names:
+  - TMF with Gamma0(5) structure
+  - TMF with Gamma1(5) structure
+  - topological modular forms with level five structure
+introduction: 'We describe the homotopy groups of $\mathrm{TMF}_1(5)$ and $\mathrm{TMF}_0(5)$. In the first case we have an elliptic curve with a chosen point of order five. To remember only the subgroup it generates, we take homotopy fixed points for the action of $(\mathbb Z/5)^\times$ by change of generator.'
+collection: true

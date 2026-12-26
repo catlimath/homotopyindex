@@ -1,0 +1,25 @@
+title: $RO(C_2)$-graded ordinary cohomology of a point
+description: The integral and mod-two coefficient rings, reduction, the Bockstein, and the maps between orbits.
+area: equivariant
+browseOrder: 10
+aliases:
+  - $RO(C_2)$-graded coefficients of $H\underline{\mathbb Z}$ and $H\underline{\mathbb F}_2$
+  - Coefficients of ordinary $C_2$-equivariant cohomology
+  - RO(C2)-graded cohomology of a point
+  - RO(C_2)-graded Bredon cohomology of a point
+  - Bredon cohomology of a point
+  - C2-equivariant Eilenberg-MacLane spectrum coefficients
+  - genuine C2 HF2 coefficients
+  - H^{*,*}(pt)
+  - $RO(C_2)$-graded coefficients of $H\underline{\mathbb F}_2$ and $H\underline{\mathbb Z}$
+  - $RO(C_2)$-graded cohomology of a point
+sectionOrder:
+  - c2-mod-two-coefficients
+  - c2-integral-coefficients
+  - c2-integral-bockstein
+  - c2-orbit-maps
+  - c2-borel-geometric
+names:
+  - C2 equivariant ordinary cohomology of a point
+  - RO(C2) graded Bredon cohomology of a point
+collection: true

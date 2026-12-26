@@ -1,0 +1,16 @@
+title: 'Adams operations in $\mathrm{KU}$ and $\mathrm{KO}$'
+collection: true
+description: 'Adams operations on real and complex vector bundles, Bott powers, and the cofiber of $\eta$.'
+introduction: 'On a line bundle, the Adams operation $\psi^k$ is given by taking the $k$th tensor power. On this page we discuss how to compute $\psi^k$ on more general classes in real and complex $K$-theory, and when it extends to a stable operation. The distinction is particularly important at height one, where both $\psi^p$ and the action of $\mathbb Z_p^\times$ occur.'
+area: operations
+browseOrder: 90
+aliases:
+  - 'Operations in $\mathrm{KU}$ and $\mathrm{KO}$'
+  - 'Adams operations in real and complex K-theory'
+  - 'Adams operations on Bott powers'
+  - 'Adams operations on the Bott powers and on $\mathrm{KU}^*(C\eta)$; the $K(1)$-local logarithm'
+sectionOrder: [ku-adams-bundles, ku-p-adams-bott, hopf-cofiber-ku-adams, ko-psi-three]
+names:
+  - Adams operations
+  - Adams operations in topological K-theory
+  - KU and KO operations

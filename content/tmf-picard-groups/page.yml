@@ -1,0 +1,20 @@
+title: 'Picard groups of ring spectra'
+collection: true
+description: 'Invertible modules over connective and periodic rings, including real and complex $K$-theory, Morava $E$-theory, and topological modular forms.'
+introduction: 'The suspensions of a commutative ring spectrum $R$ are all invertible as $R$-modules. In computing the Picard group of $R$ we would like to know when two of these suspensions are equivalent and whether they account for every invertible module. We discuss both questions for a number of familiar ring spectra.'
+area: functors
+browseOrder: 42
+aliases:
+  - 'Picard groups of $\mathrm{TMF}$ and $\mathrm{Tmf}$'
+  - '$\operatorname{Pic}(\mathrm{TMF})\cong\mathbb Z/576$ and $\operatorname{Pic}(\mathrm{Tmf})\cong\mathbb Z\oplus\mathbb Z/24$'
+  - 'Picard groups of topological modular forms'
+sectionOrder: [ring-picard-table, ring-picard-coefficients, ring-picard-complexification, ring-picard-higher-real, e2-c4-picard-mackey, tmf-periodic-picard, tmf-compactified-picard, ring-picard-level-three]
+sectionGroups:
+  'Higher real $K$-theories': [ring-picard-higher-real, e2-c4-picard-mackey]
+  '$\mathrm{tmf}$, $\mathrm{Tmf}$, and $\mathrm{TMF}$': [tmf-periodic-picard, tmf-compactified-picard]
+sectionIntroductions:
+  '$\mathrm{tmf}$, $\mathrm{Tmf}$, and $\mathrm{TMF}$': 'Consider the maps $\mathrm{tmf}\to\mathrm{Tmf}\to\mathrm{TMF}$ from the connective cover to the compactified theory and then to the periodic theory. Only the middle ring has invertible modules that are not suspensions.'
+names:
+  - Picard groups of topological modular forms
+  - invertible modules over topological modular forms
+  - Picard group of a ring spectrum

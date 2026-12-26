@@ -1,0 +1,19 @@
+title: The Morava stabilizer action on $\pi_*E_n$
+description: The cocycle $t_0$, the action of scalar subgroups, invariant ideals, the action modulo powers of the maximal ideal, and the elliptic $G_{24}$ action at $p=2$.
+area: stabilizers
+browseOrder: 20
+aliases:
+  - 'Actions on $\pi_*E_n$: central units, Teichmüller units, Frobenius and $G_{24}$ at $2$ and $3$'
+  - Morava stabilizer actions on $\pi_*E_n$
+  - Morava stabilizer group action on E-theory coefficients
+  - Lubin-Tate action formulas
+  - The Morava stabilizer action on $\pi_* E_n$
+sectionOrder:
+  - en-stabilizer-cocycle
+  - en-teichmuller-action
+  - en-invariant-ideals
+  - en-stabilizer-linear
+  - e2-q8-action-two
+names:
+  - Morava stabilizer action on Morava E-theory
+  - action of the stabilizer group on Lubin–Tate coefficients

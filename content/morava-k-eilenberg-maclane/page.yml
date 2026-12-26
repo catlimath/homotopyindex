@@ -1,0 +1,60 @@
+title: $K(n)$-homology of Eilenberg–MacLane spaces
+description: Let $p$ be a prime and $n,q\ge 1$. We use unreduced $K(n)$-homology of $K(A,q)$ for finitely generated abelian $A$, with $|v_n|=2(p^n-1)$.
+area: homology
+browseOrder: 180
+aliases:
+  - '$K(n)$-homology of Eilenberg–Mac Lane spaces'
+  - Morava $K$-homology of $K(\mathbb Z/p^j,q)$ at odd primes
+  - '$K(n)_*K(\mathbb Z/p^j,q)$ at odd primes: Hopf algebras and Hopf ring'
+  - Morava $K$-homology of Eilenberg–Mac Lane spaces
+  - $K(n)$-homology of $K(\mathbb Z/p^j,q)$ at odd primes
+  - $K(n)$-homology of $K(\mathbb Z/2^r,q)$
+  - Morava $K$-homology of $K(\mathbb Z/2^r,q)$
+  - 2-primary Morava K-homology of Eilenberg Mac Lane spaces
+  - Morava $K$-homology of $K(\mathbb Z,q)$
+  - Morava K-homology of K(Z,q) at odd primes
+  - Morava K homology of integral Eilenberg–Mac Lane spaces
+  - Morava K-homology of K(Z,n+1) at height n and odd primes
+  - $K(n)$-homology of $K(A,q)$ for finite abelian $A$
+  - $K(n)$-homology of $K(\mathbb Z,q)$
+sectionOrder:
+  - kn-finite-abelian-pontryagin
+  - kn-eilenberg-maclane-below-height
+  - kn-eilenberg-maclane-prime-powers
+  - kn-two-middle-pontryagin
+  - kn-two-top-pontryagin
+  - kn-integral-eilenberg-maclane-middle-homology
+  - kn-integral-eilenberg-maclane-top-homology
+  - kn-integral-two-top-homology
+  - kn-eilenberg-maclane-hopf-ring
+  - kn-eilenberg-maclane-circle-frobenius
+  - kn-eilenberg-maclane-coefficient-maps
+  - kn-two-top-coefficient-maps
+  - kn-integral-em-p-pushforward
+  - kn-integral-eilenberg-maclane-bockstein-homology
+sectionGroups:
+  Cyclic groups at odd primes:
+    - kn-eilenberg-maclane-below-height
+    - kn-eilenberg-maclane-prime-powers
+  Cyclic groups at $p=2$:
+    - kn-two-middle-pontryagin
+    - kn-two-top-pontryagin
+  Integral Eilenberg–MacLane spaces:
+    - kn-integral-eilenberg-maclane-middle-homology
+    - kn-integral-eilenberg-maclane-top-homology
+    - kn-integral-two-top-homology
+  Hopf ring at odd primes:
+    - kn-eilenberg-maclane-hopf-ring
+    - kn-eilenberg-maclane-circle-frobenius
+  Changes of coefficients:
+    - kn-eilenberg-maclane-coefficient-maps
+    - kn-two-top-coefficient-maps
+  Maps involving integral spaces:
+    - kn-integral-em-p-pushforward
+    - kn-integral-eilenberg-maclane-bockstein-homology
+names:
+  - K(n)-homology of K(A,q) for finite abelian A
+  - Morava K-homology of Eilenberg Mac Lane spaces of finite abelian groups
+  - Ravenel Wilson Morava K-homology of Eilenberg Mac Lane spaces
+  - Morava K-homology of Eilenberg Mac Lane spaces
+  - K(n)_*K(A,q)

@@ -1,0 +1,10 @@
+title: 'Relationships between $\mathrm{BP}_*$, $\mathrm{BP}\langle n\rangle_*$, $E(n)_*$, $(E_n)_*$, and $K(n)_*$'
+description: 'The maps from Brown–Peterson theory to Johnson–Wilson and Morava theories, including completion, change of periodicity, and reduction to graded fields.'
+area: groups
+browseOrder: 80
+sectionOrder: [chromatic-coefficients, chromatic-scalar-extension, chromatic-residue-fields]
+names:
+  - Comparison of chromatic coefficient rings
+  - Chromatic coefficient rings
+  - Comparison of BP, Johnson–Wilson, and Morava theories
+  - Chromatic coefficient maps

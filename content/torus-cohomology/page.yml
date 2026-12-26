@@ -1,0 +1,14 @@
+title: Cohomology of $T^r$
+description: The exterior cup algebra, the coproduct, and pullbacks along homomorphisms of tori.
+area: homology
+browseOrder: 430
+aliases:
+  - cohomology of the torus
+  - cup product on tori
+  - pullback on cohomology of tori
+sectionOrder:
+  - torus-cup-ring-and-power-maps
+  - torus-cohomology-maps
+names:
+  - E-cohomology of a product of circles
+  - cohomology of the torus

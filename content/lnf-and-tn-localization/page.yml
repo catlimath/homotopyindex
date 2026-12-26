@@ -1,0 +1,22 @@
+title: '$L_n^f$- and $T(n)$‑localization'
+collection: true
+description: 'Periodic self-maps, the $\alpha$-family in the stable stems, and the telescope conjecture.'
+introduction: 'Fix a prime $p$. We discuss two localizations defined using telescopes of periodic self-maps. While $L_n^f$ retains information at heights $0$ through $n$, $T(n)$-localization isolates height $n$.'
+area: functors
+browseOrder: 22
+sectionOrder: [finite-type-localization, telescope-survival, finite-localization, telescope-completion, telescope-covers, telescope-failure, telescopic-localization, telescope-vanishing]
+sectionGroups:
+  '$L_n^f$-localization': [finite-type-localization, telescope-survival, finite-localization]
+  '$T(n)$-localization': [telescope-completion, telescope-covers, telescope-failure, telescopic-localization, telescope-vanishing]
+sectionIntroductions:
+  '$L_n^f$-localization': 'In the definition of $L_n$-localization, replacing each Morava $K$-theory $K(i)$ by the corresponding telescope $T(i)$ gives finite localization $$L_n^f=L_{T(0)\vee\cdots\vee T(n)},\qquad T(0)=\mathbb Q.$$ For $i\ge1$, choose a finite $p$-local spectrum $F_i$ of type $i$ and a $v_i$-self-map $w_i$ of $F_i$. The telescope $T(i)=F_i[w_i^{-1}]$ can depend on $F_i$, but its Bousfield class depends only on $i$.'
+  '$T(n)$-localization': 'For a finite $p$-local spectrum $F$ of type $n\ge1$ with $v_n$-self-map $v$, we have $$L_{T(n)}F\simeq F[v^{-1}].$$ In particular, the classes in $\pi_*F$ with nonzero image in $\pi_*L_{T(n)}F$ are precisely those which survive every iterate of $v$.'
+names:
+  - L_n^f localization
+  - Lnf localization
+  - T(n) localization
+  - telescopic localization
+  - finite localization
+  - Chromatic localization at T(n)
+  - Chromatic localization of spectra at T(n)
+  - Localization of spectra at T(n)

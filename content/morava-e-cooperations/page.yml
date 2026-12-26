@@ -1,0 +1,16 @@
+title: Completed Morava $E$-theory cooperations $\pi_*L_{K(n)}(E_n\otimes E_n)$
+description: Continuous functions on the extended Morava stabilizer group, the two factor actions, and the completed cobar complex.
+area: operations
+browseOrder: 74
+sectionOrder:
+  - en-stable-operations
+  - en-completed-hopf-algebroid
+  - en-stabilizer-actions
+  - en-completed-cobar
+names:
+  - Morava E-theory cooperations
+  - Morava E cooperations
+  - E_n completed cooperations
+  - Lubin–Tate cooperations
+aliases:
+  - The completed cooperations $\pi_*L_{K(n)}(E_n\otimes E_n)$

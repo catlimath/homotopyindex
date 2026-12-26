@@ -1,0 +1,15 @@
+title: 'Transfers on $E_n^0(\mathcal L^h BA)$'
+description: 'The component rings, the transfer from a subgroup on each component, and the rank of the transfer quotient modulo torsion.'
+area: homology
+browseOrder: 260
+aliases:
+  - '$E_n$-cohomology of $\mathcal L^h BA$'
+  - 'Morava $E$-cohomology of $\mathcal L^h BA$'
+  - 'Morava E-theory of free loops on BA'
+  - 'Morava E theory of Map(T^h,BA)'
+  - 'free loop cohomology of finite abelian groups'
+sectionOrder:
+  - 'en-free-loop-transfer'
+names:
+  - E_n-cohomology of iterated free loops on BA
+  - Morava E-cohomology of free loop spaces of BA

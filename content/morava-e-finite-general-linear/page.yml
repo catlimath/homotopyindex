@@ -1,0 +1,17 @@
+title: '$E_n$-cohomology of $B\mathrm{GL}_d(\mathbb F_q)$ and $B\mathrm{GL}(\mathbb F_q)$ for odd $p\mid q-1$'
+description: 'Frobenius relations, restriction, and transfers at odd primes dividing $q-1$.'
+area: homology
+browseOrder: 270
+aliases:
+  - '$E_n$-cohomology of $B\mathrm{GL}_d(\mathbb F_q)$ and $B\mathrm{GL}(\mathbb F_q)$'
+  - '$E_n$-cohomology of $B\mathrm{GL}(\mathbb F_q)$ and $B\mathrm{GL}_d(\mathbb F_q)$'
+  - 'Morava $E$-cohomology of $B\mathrm{GL}(\mathbb F_q)$ and $B\mathrm{GL}_d(\mathbb F_q)$'
+  - 'Morava E-theory of finite general linear groups'
+  - 'E cohomology of BGL over finite fields'
+  - 'Tanabe cohomology'
+  - 'Morava $E$-cohomology of $B\mathrm{GL}_d(\mathbb F_q)$ for $p$ odd and $q\equiv1\pmod p$'
+  - 'Morava $E$-cohomology of $B\mathrm{GL}_d(\mathbb F_q)$'
+sectionOrder: [en-finite-gl-cohomology, en-finite-gl-transfer, en-stable-gl-cohomology]
+names:
+  - E_n-cohomology of BGL_d(F_q)
+  - Morava E-cohomology of finite general linear groups

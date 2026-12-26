@@ -1,0 +1,18 @@
+title: Cyclic subgroup actions on $\pi_*E_n$
+description: Teichmüller weights, a trace-zero orbit at height $p-1$, and signed orbits for cyclic $2$-groups.
+area: stabilizers
+browseOrder: 30
+aliases:
+  - 'Cyclic stabilizer actions on $\pi_*E_n$: $C_p$ at height $p-1$ and group cohomology'
+  - Cyclic subgroups of the Morava stabilizer group
+  - Cyclic Morava stabilizer group actions and cohomology
+  - Morava E-theory as a cyclic group representation
+  - Cyclic subgroup actions on $\pi_* E_n$
+sectionOrder:
+  - en-cyclic-weights
+  - en-cp-action-height-p-minus-one
+  - en-cyclic-two-action
+  - e2-c4-cohomology-two
+names:
+  - cyclic stabilizer actions on Morava E-theory
+  - cyclic subgroup cohomology with Morava E-theory coefficients

@@ -1,0 +1,18 @@
+title: Cohomology of $\mathrm{BP}$
+description: Stable operations, the Steenrod module on the bottom class, and ordinary cohomology.
+area: homology
+browseOrder: 120
+aliases:
+  - Ordinary cohomology of $\mathrm{BP}$
+  - Integral and rational cohomology of the Brown–Peterson spectrum
+  - Ordinary cohomology groups of $\mathrm{BP}$
+sectionOrder:
+  - bp-oriented-cohomology
+  - bp-stable-cohomology-operations
+  - bp-mod-p-cohomology
+  - bp-integral-cohomology
+names:
+  - ordinary cohomology of BP
+  - H^*(BP)
+  - ordinary cohomology of Brown Peterson theory
+  - BP cohomology

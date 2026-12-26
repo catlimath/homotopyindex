@@ -1,0 +1,12 @@
+title: 'Strict units of ring spectra'
+collection: true
+description: 'The map from strict units to ordinary units, with calculations for the sphere, algebraic $K$-theory, $\mathrm{KU}$, and Morava $E$-theory.'
+introduction: 'For a commutative ring $R$, choosing a unit of $R$ is equivalent to giving a ring map $\mathbb Z[t^{\pm1}]\to R$. A strict unit is the analogue in spectra of such a map. On this page we compare strict units with ordinary units of an $\mathbb E_\infty$ ring. We will see that an ordinary unit may have several distinct lifts to a strict unit, or none at all.'
+area: functors
+browseOrder: 40
+sectionOrder: [strict-units-comparison, ku-p-complete-strict-units, ku-strict-units, lubin-tate-strict-units]
+names:
+  - Strict units of ring spectra
+  - Spectrum of strict units
+  - Strict units
+  - G_m R

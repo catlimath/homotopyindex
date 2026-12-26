@@ -1,0 +1,14 @@
+title: 'Rezk’s logarithm'
+collection: true
+description: 'Rezk’s logarithm in $\mathrm{KU}_p^\wedge$, Morava $E$-theory, and $\mathrm{tmf}$, and its effect on homotopy groups in terms of Hecke operators.'
+introduction: 'Rezk’s logarithm takes products of units in cohomology to sums. In complex $K$-theory its formula compares $x^p$ with the Adams operation $\psi^p(x)$. On this page we discuss how this formula generalizes to Morava $E$-theory and how, on homotopy groups in positive degrees, it simplifies to a sum of Hecke operators.'
+area: operations
+browseOrder: 95
+aliases:
+  - 'The logarithmic cohomology operation'
+  - 'Rezk logarithm'
+sectionOrder: [rezk-log-units, k1-rezk-log, rezk-log-morava, rezk-log-e2, rezk-log-tmf]
+names:
+  - Rezk logarithm
+  - K(n) local logarithm
+  - logarithm on units

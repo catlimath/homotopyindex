@@ -1,0 +1,15 @@
+title: 'Gross–Hopkins duality'
+collection: true
+description: 'The Gross–Hopkins dualizing spectrum $I_n$, its determinant twist, and duality for higher real $K$-theories and $K(2)$-local $V(1)$ at $p=3$.'
+introduction: 'Gross–Hopkins duality is a version of Brown–Comenetz duality at a fixed chromatic height. On this page we discuss how to compute the dual of a spectrum and how self-duality up to suspension gives rise to pairings between homotopy groups.'
+area: functors
+browseOrder: 30
+aliases:
+  - 'The Gross–Hopkins dualizing spectrum $I_n$'
+  - 'The Gross–Hopkins dualizing spectrum $I_n$: Morava module and determinant sphere'
+  - 'Gross–Hopkins duality of local spectra'
+sectionOrder: [gross-hopkins-dual, gross-hopkins-dualizing-sphere, gross-hopkins-v1, real-morava-e-picard-duality-two, higher-real-picard-duality-odd, g24-spanier-whitehead]
+sectionGroups:
+  'Higher real $K$-theories': [real-morava-e-picard-duality-two, higher-real-picard-duality-odd, g24-spanier-whitehead]
+names:
+  - Gross Hopkins duality

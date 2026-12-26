@@ -1,0 +1,15 @@
+title: 'Truncated Brown–Peterson spectra $\mathrm{BP}\langle n\rangle$'
+description: 'The truncation map kills the last polynomial generator. The endomorphisms below are module maps over the source of this quotient.'
+area: groups
+browseOrder: 35
+aliases:
+  - 'Truncated Brown Peterson coefficients and quotient operations'
+  - 'Coefficients of $\mathrm{BP}\langle n\rangle$ and endomorphisms of $\mathrm{BP}\langle n-1\rangle$ over it'
+sectionOrder:
+  - 'bp-truncated-coefficients'
+  - 'bp-truncated-quotient-endomorphisms'
+names:
+  - BPn
+  - BP⟨n⟩
+  - truncated BP
+  - truncated Brown Peterson theory

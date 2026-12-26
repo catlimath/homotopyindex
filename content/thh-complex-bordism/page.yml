@@ -1,0 +1,17 @@
+title: THH of $\mathrm{MU}$
+description: The exterior algebra over $\mathrm{MU}_*$, the circle operator on bordism classes, and mod $p$ homology.
+area: trace
+browseOrder: 110
+aliases:
+  - Topological Hochschild homology of complex bordism
+  - THH(MU)
+  - THH of complex bordism
+  - topological Hochschild homology of MU
+  - The integral homotopy ring of $\mathrm{THH}(\mathrm{MU})$, its unit and its augmentation
+sectionOrder:
+  - thh-mu-integral-coefficients
+  - thh-mu-circle
+  - thh-mu-homology
+names:
+  - THH(MU)
+  - topological Hochschild homology of complex bordism

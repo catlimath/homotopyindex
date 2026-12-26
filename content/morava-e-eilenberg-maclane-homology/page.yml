@@ -1,0 +1,18 @@
+title: 'Completed $E_n$-homology of $K(A,q)$'
+description: 'The Pontryagin product, dual bases, and the maps on completed homology induced by cup products and coefficient homomorphisms.'
+area: homology
+browseOrder: 200
+aliases:
+  - 'Completed $E_n$-homology of $K(\mathbb Z/p^r,q)$'
+  - 'Completed Morava $E$-homology of $K(\mathbb Z/p^r,q)$'
+  - 'Lubin Tate completed homology of Eilenberg–Mac Lane spaces'
+sectionOrder:
+  - 'en-eilenberg-maclane-completed-homology'
+  - en-em-integral-homology
+  - en-em-coefficient-homology
+  - en-em-cup-homology
+sectionGroups:
+  'Induced maps': [en-em-coefficient-homology, en-em-cup-homology]
+names:
+  - Completed E_n-homology of K(Z/p^r,q)
+  - Completed Morava E-homology of Eilenberg Mac Lane spaces

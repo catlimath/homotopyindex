@@ -1,0 +1,21 @@
+{
+  "Homology": "homology",
+  "Cohomology": "homology",
+  "Mapping spaces": "maps",
+  "Coefficients": "groups",
+  "Homotopy groups": "groups",
+  "Power operations": "operations",
+  "Multiplicative structures": "maps",
+  "Cooperations": "operations",
+  "Operations": "operations",
+  "Localization": "groups",
+  "Maps": "maps",
+  "Orientation": "maps",
+  "Coefficient map": "maps",
+  "Picard groups": "functors",
+  "Duality": "functors",
+  "Group cohomology": null,
+  "Group actions": null,
+  "Hopf rings": "operations",
+  "Character maps": null
+}

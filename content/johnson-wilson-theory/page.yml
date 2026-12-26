@@ -1,0 +1,15 @@
+title: Johnson–Wilson theory $E(n)$
+description: The coefficients and periodicity of $E(n)$ and the calculation of $E(n)$-homology from $\mathrm{BP}$-homology.
+area: groups
+browseOrder: 78
+aliases:
+  - $E(n)_*$, $E(n)_*E(n)$ and the Bockstein spectral sequence for $ER(2)$
+  - Johnson–Wilson theory and Real Johnson–Wilson theory
+sectionOrder:
+  - johnson-wilson-coefficients
+  - johnson-wilson-homology
+names:
+  - Johnson–Wilson cohomology
+  - E(n)
+  - Johnson–Wilson spectrum
+  - Johnson–Wilson theory

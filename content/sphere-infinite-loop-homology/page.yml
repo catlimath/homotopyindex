@@ -1,0 +1,17 @@
+title: Homology of $QS^n$
+description: Mod $p$ Pontryagin algebras, Dyer–Lashof generators, components of $QS^0$, and homology suspension.
+area: homology
+browseOrder: 390
+aliases:
+  - Dyer–Lashof generators of $H_*(Q_0S^0;\mathbb F_2)$ and $H_*(QS^n;\mathbb F_2)$ for $n\ge1$
+  - Mod 2 homology of $QS^0$, $Q_0S^0$ and $QS^n$ in Dyer–Lashof generators
+  - homology of QS^0
+  - homology of infinite loop spaces of spheres
+  - Dyer-Lashof homology of QX
+sectionOrder:
+  - qsn-mod2-homology
+  - qs0-mod2-homology
+names:
+  - homology of QS^n
+  - homology of infinite loop spaces of spheres
+collection: true

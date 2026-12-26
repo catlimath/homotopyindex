@@ -1,0 +1,12 @@
+title: 'Extended powers'
+collection: true
+description: 'Extended powers of spheres and classifying spaces, the Snaith splitting, and the homology and cohomology of the extended square.'
+introduction: 'On this page we discuss extended powers of spheres and classifying spaces and their relation to power operations. As an application, we use the Snaith splitting to express $E^0(QS^2)$ in terms of the rings $E^0(B\Sigma_m)$, where $E$ is Morava $E$-theory.'
+area: operations
+browseOrder: 120
+sectionOrder: [extended-power-snaith, extended-power-spheres, extended-square-projective, extended-square-steenrod, extended-square-dyer-lashof, extended-power-wreath]
+subsections: [extended-square-steenrod, extended-square-dyer-lashof]
+names:
+  - Extended powers
+  - Extended powers of spectra
+  - Symmetric powers of spectra

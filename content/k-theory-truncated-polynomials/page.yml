@@ -1,0 +1,18 @@
+title: Relative $K$-theory of $k[x]/(x^e)$
+description: Integral relative $K$-groups over a perfect field of positive characteristic, in big and $p$-typical Witt vectors.
+area: trace
+browseOrder: 100
+aliases:
+  - K-theory of truncated polynomial algebras
+  - K(k[x]/(x^e))
+  - K-theory of dual numbers
+  - relative K-theory and THH of k[x]/(x^e)
+  - $K\bigl(k[x]/(x^e),(x)\bigr)$ and weight summands of $\mathrm{THH}$ and $\mathrm{TC}$ over perfect fields of characteristic $p$
+sectionOrder:
+  - k-truncated-polynomial-witt
+  - k-truncated-polynomial-finite-fields
+names:
+  - Algebraic K-theory of dual numbers relative to the nilpotent ideal
+  - Relative algebraic K-theory of truncated polynomial rings
+introduction: 'Adjoining a polynomial variable to a field leaves its algebraic $K$-theory unchanged. If we require the variable to be nilpotent, however, new classes can appear in arbitrarily high degrees. Here we describe these relative groups for a perfect field of positive characteristic.'
+collection: true

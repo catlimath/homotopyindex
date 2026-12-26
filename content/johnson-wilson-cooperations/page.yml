@@ -1,0 +1,12 @@
+title: Johnson–Wilson cooperations $E(n)_*E(n)$
+description: The two-sided change of coefficients from Brown–Peterson cooperations and the reduction to the Morava stabilizer algebra.
+area: operations
+browseOrder: 76
+sectionOrder:
+  - johnson-wilson-cooperations
+  - johnson-wilson-reduction
+names:
+  - Johnson–Wilson Hopf algebroid
+  - Johnson–Wilson theory cooperations
+aliases:
+  - The cooperations $E(n)_*E(n)$

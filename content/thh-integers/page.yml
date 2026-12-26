@@ -1,0 +1,17 @@
+title: THH of $\mathbb Z$ and $\mathbb Z_{(p)}$
+description: Integral and $p$-local homotopy groups, mod $p$ generators, Bocksteins, and reduction to $\mathbb F_p$.
+area: trace
+browseOrder: 60
+aliases:
+  - THH of the integers
+  - THH(Z)
+  - THH(HZ)
+  - Bokstedt THH of the integers
+  - THH of the p-local integers
+  - THH of $\mathbb Z$ and of the $p$-local integers $\mathbb Z_{(p)}$
+sectionOrder:
+  - thh-bokstedt-integers
+  - thh-z-to-fp
+names:
+  - THH of the integers and the p-local integers
+  - topological Hochschild homology of the integers

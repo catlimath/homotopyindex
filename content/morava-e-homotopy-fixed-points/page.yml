@@ -1,0 +1,19 @@
+title: Homotopy fixed points $E_n^{hG}$ of Morava $E$-theory for finite subgroups
+description: Descent, differentials, surviving classes, and periods for finite subgroups of the Morava stabilizer group.
+area: stabilizers
+browseOrder: 40
+aliases:
+  - 'Morava $E$-theory homotopy fixed points: $C_2$ and $C_4$ at $2$, $G_{24}$ and $SD_{16}$ at $3$, and $C_p$ at height $p-1$'
+  - Homotopy fixed points of Morava $E$-theory and their duals
+  - 'Morava $E$-theory homotopy fixed points: $G_{24}$ and $SD_{16}$ at $3$, $C_p$ at height $p-1$, and inversion at $2$'
+  - Homotopy fixed points $E_n^{hG}$ of Morava $E$-theory
+sectionOrder:
+  - sd16-invariants-three
+  - e3-c2-differentials
+  - e4-c5-periodicity
+  - g24-homotopy-three
+  - finite-fixed-point-periods
+names:
+  - E_n^{hG}
+  - Homotopy fixed points of Morava E-theory
+  - Morava E homotopy fixed point spectral sequence

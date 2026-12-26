@@ -1,0 +1,18 @@
+title: 'HKR and transchromatic characters in $E_n$-cohomology'
+collection: true
+description: 'Characters of finite groups in Morava $E$-theory, with calculations for cyclic groups, transfers, and the centralizers in $\Sigma_p$ and $\Sigma_4$.'
+introduction: 'For a finite group $G$, Hopkins–Kuhn–Ravenel (HKR) character theory is an analogue in Morava $E$-theory of the character theory of representations. It associates to each class in $E_n^0(BG)$ a class function on commuting $n$-tuples of elements of $p$-power order. A transchromatic character evaluates on a shorter tuple and takes values in the cohomology of its centralizer. We compare the two character maps on transfers.'
+area: maps
+browseOrder: 10
+aliases:
+  - 'Character maps in $E_n$-cohomology'
+  - 'HKR characters in $E_n$-cohomology'
+  - 'Character maps in Morava $E_n$-theory'
+  - 'Character maps in Morava $E$-theory'
+  - 'Hopkins–Kuhn–Ravenel characters and the height-two to height-one character of $B\Sigma_p$'
+  - 'Morava $E$-theory characters of Euler classes and transfers'
+sectionOrder: [hkr-general, hkr-cyclic, hkr-finite-abelian, hkr-induction, transchromatic-symmetric]
+names:
+  - HKR character map
+  - Hopkins–Kuhn–Ravenel characters
+  - Morava E character theory

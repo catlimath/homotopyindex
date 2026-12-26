@@ -1,0 +1,10 @@
+title: 'The Dyer–Lashof algebra and its action on homology'
+description: 'Upper-indexed operations on the mod-$p$ homology of $E_\infty$ spaces.'
+area: operations
+browseOrder: 129
+names:
+  - Dyer–Lashof
+  - Dyer–Lashof algebra
+  - Dyer–Lashof operations
+sectionOrder: [dyer-lashof-adem, dyer-lashof-basis, dyer-lashof-operations, nishida-relations]
+collection: true

@@ -1,0 +1,20 @@
+title: Chromatic splitting of $L_{K(2)}\mathbb{S}$
+description: The summands of $L_1L_{K(2)}\mathbb S$, the unit map in the fracture square, and the two extra Moore summands at $p=2$.
+area: groups
+browseOrder: 83
+aliases:
+  - 'Chromatic splitting at height two: $L_{K(1)}L_{K(2)}S^0$ at $p=2,3$'
+  - L_{K(1)}L_{K(2)}S^0 at p=2,3 and the fracture-square map at 3
+  - Chromatic splitting of the height-two local sphere
+  - chromatic splitting
+  - chromatic fracture square
+  - K1 localization of the K2-local sphere
+sectionOrder:
+  - k1-k2-sphere-three
+  - k1-k2-sphere-two
+names:
+  - K(1) localization of the K(2) local sphere
+  - chromatic splitting
+  - height two chromatic splitting
+introduction: 'To recover the $E(2)$-local sphere by chromatic fracture, we need to know what happens when we localize the $K(2)$-local sphere at $E(1)$. Here we describe the splitting of this spectrum into simpler summands and how the answer depends on the prime.'
+collection: true

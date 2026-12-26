@@ -1,0 +1,21 @@
+title: $\mathrm{BP}$- and $K(n)$-cohomology of $BO$, $BO(q)$, and $MO(q)$
+description: Conjugation relations on Chern classes, the Thom ideal, and a symmetric function basis at $p=2$.
+area: homology
+browseOrder: 310
+aliases:
+  - $\mathrm{BP}$- and Morava $K$-cohomology of $BO$, $BO(q)$ and $MO(q)$
+  - $\mathrm{BP}$- and Morava $K$-cohomology of $BO(q)$ and $MO(q)$
+  - Morava K cohomology of orthogonal classifying spaces
+  - Brown Peterson cohomology of real bundles
+  - Morava K cohomology of real Thom spaces
+  - Cohomology of $BO(q)$ in $\mathrm{BP}$ and $K(n)$, and of $MO(q)$ in $K(n)$, at $2$
+  - $\mathrm{BP}$- and $K(n)$-cohomology of $BO$, $BO(q)$ and $MO(q)$
+sectionOrder:
+  - boq-kn-cohomology
+  - moq-kn-cohomology
+  - boq-kn-symmetric-functions
+names:
+  - BP and K(n)-cohomology of universal real Thom spaces
+  - Brown–Peterson and Morava K-cohomology of orthogonal classifying spaces
+introduction: 'On this page we compute the cohomology of $BO(q)$ in Brown–Peterson theory and Morava $K$-theory. To get characteristic classes of a real bundle in either theory, we can complexify it and take Chern classes. The relations among these classes come from the fact that the complexified bundle is isomorphic to its dual.'
+collection: true

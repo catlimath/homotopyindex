@@ -1,0 +1,16 @@
+title: Cohomology of $\mathbb{HP}^m$ and $\mathbb{HP}^\infty$
+description: Cohomology rings, restriction to complex projective space, and Steenrod operations.
+area: homology
+browseOrder: 350
+aliases:
+  - 'Cohomology of $\mathbb{HP}^m$ and $\mathbb{HP}^\infty$: the quaternionic line class $q_1=-c_2^E$'
+  - Cohomology of quaternionic projective spaces
+sectionOrder:
+  - hp-general-cohomology
+  - cp-hp-span-cohomology
+  - hp-steenrod-cohomology
+names:
+  - cohomology of quaternion projective space
+  - cohomology of HP
+  - cohomology of HP∞
+  - cohomology of quaternionic projective space

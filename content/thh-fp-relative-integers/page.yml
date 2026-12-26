@@ -1,0 +1,17 @@
+title: Relative THH of $\mathbb F_p$ over $\mathbb Z$
+description: The divided power algebra, its degree-two generator, and the comparison from absolute $\mathrm{THH}$.
+area: trace
+browseOrder: 40
+aliases:
+  - THH(F_p/Z)
+  - THH(Fp/HZ)
+  - HH(F_p/Z)
+  - derived Hochschild homology of F_p over Z
+  - Shukla homology of F_p
+  - 'THH of $\mathbb F_p$ relative to $\mathbb Z$: the divided power algebra $\mathrm{HH}_*(\mathbb F_p/\mathbb Z)$'
+sectionOrder:
+  - thh-fp-relative-z-coefficients
+  - thh-fp-relative-z
+names:
+  - THH(F_p/Z)
+  - topological Hochschild homology of F_p relative to Z

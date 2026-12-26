@@ -1,0 +1,16 @@
+title: The Morava stabilizer groups $\mathbb S_n$ and $\mathbb G_n$
+description: Honda automorphisms, the strict subgroup, the determinant, and elements of $p$-power order.
+area: stabilizers
+browseOrder: 10
+aliases:
+  - 'Morava stabilizer groups: Honda units, height-two subgroups and continuous cohomology'
+  - Morava stabilizer groups
+  - Honda stabilizer units, height-two finite subgroups and cohomology at heights 2 and 3
+sectionOrder:
+  - honda-stabilizer-units
+  - honda-stabilizer-filtration
+  - stabilizer-determinant
+  - g2-finite-subgroups-three
+names:
+  - Morava stabilizer group
+  - extended Morava stabilizer group

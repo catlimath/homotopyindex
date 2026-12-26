@@ -1,0 +1,28 @@
+title: $K(n)$-cohomology of Eilenberg–MacLane spaces
+description: The cohomology rings of $K(A,q)$ for finitely generated abelian $A$, the integral Bockstein, and the associated $p$-divisible groups.
+area: homology
+browseOrder: 170
+aliases:
+  - $K(n)$-cohomology of Eilenberg–Mac Lane spaces
+  - Morava $K$-cohomology of $K(A,q)$ for finite abelian $A$
+  - Morava $K$-cohomology of finite abelian Eilenberg–Mac Lane spaces
+  - Morava K cohomology of finite cyclic Eilenberg–Mac Lane spaces
+  - Morava K-cohomology of K(Z/p^r,q)
+  - Morava K-cohomology of K(Z/p^r,q) at odd primes
+  - Morava $K$-cohomology of $K(\mathbb Z,q)$
+  - Morava K cohomology of integral Eilenberg–Mac Lane spaces
+  - $K(n)$-cohomology of $K(A,q)$ for finite abelian $A$
+  - $K(n)$-cohomology of $K(\mathbb Z,q)$
+sectionOrder:
+  - kn-finite-abelian-eilenberg-maclane
+  - kn-integral-eilenberg-maclane-cohomology
+  - kn-integral-eilenberg-maclane-bockstein-cohomology
+  - kn-eilenberg-maclane-torsion
+  - kn-integral-eilenberg-maclane-multiplication
+names:
+  - K(n)-cohomology of K(A,q) for finite abelian A
+  - Morava K-cohomology of Eilenberg Mac Lane spaces of finite abelian groups
+  - Morava K-cohomology of Eilenberg Mac Lane spaces
+  - K(n)^*K(A,q)
+introduction: 'On this page we describe the Morava $K$-theory of Eilenberg–MacLane spaces. One feature of the calculation is that, for fixed height $n$, the reduced cohomology of $K(A,q)$ vanishes for sufficiently large $q$. For example, the last nontrivial case for $A=\mathbb Z/p$ is $q=n$, while for $A=\mathbb Z$ it is $q=n+1$.'
+collection: true

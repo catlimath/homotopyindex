@@ -1,0 +1,12 @@
+title: Syntomic cohomology of $k(2)$
+description: A bigraded basis modulo $(p,v_1,v_2,v_3)$ for connective Morava $K$-theory, reduction to $\mathbb F_p$, and the $v_3$-Bockstein.
+area: trace
+browseOrder: 160
+aliases:
+  - Syntomic cohomology of connective Morava $K$-theory
+  - 'Syntomic cohomology of $k(2)$ at $p=2$ modulo $(2,v_1,v_2,v_3)$: dimension and basis bidegrees'
+sectionOrder:
+  - k2-syntomic-two
+names:
+  - syntomic cohomology of connective Morava K-theory at height two
+  - syntomic cohomology of k(2)

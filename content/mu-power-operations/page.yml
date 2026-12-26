@@ -1,0 +1,23 @@
+title: The total cyclic power operation on $\mathrm{MU}$
+description: The cyclic power of the universal coordinate, Quillen’s formula, and powers of complex bordism classes.
+area: operations
+browseOrder: 100
+aliases:
+  - Cyclic powers in $\mathrm{MU}$-cohomology
+  - Power operations on $\mathrm{MU}$
+  - MU power operations
+  - complex bordism power operations
+  - total power operation on complex cobordism
+  - tom Dieck–Quillen power operation
+sectionOrder:
+  - mu-cyclic-power
+  - mu-cyclic-power-thom-classes
+  - mu-cyclic-power-finite-complexes
+  - mu-power-sums
+  - mu-power-coefficients
+  - mp-periodic-power-example
+names:
+  - MU power operations
+  - cyclic power operations in complex cobordism
+introduction: 'On this page we discuss how to compute cyclic power operations in complex bordism. We start with the first Chern class of a line bundle, where we can write down the answer using the formal group law. The splitting principle then allows us to compute the operation on Thom classes of bundles of arbitrary rank.'
+collection: true

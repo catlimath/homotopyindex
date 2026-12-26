@@ -1,0 +1,16 @@
+title: Morava $K$-theory $K(n)$
+description: The graded fields $K(n)_*$ and $K_{n*}$ and their periodicity generators.
+area: groups
+browseOrder: 60
+aliases:
+  - $K(n)_*$ and the cooperation algebra $K(n)_*K(n)$
+  - 'Morava $K$-theory: coefficients and cooperations'
+sectionOrder:
+  - morava-k-coefficients
+  - kn-two-periodic
+names:
+  - K(n)
+  - Morava K
+  - Morava K-theory
+introduction: 'There are two versions of Morava $K$-theory in common use. We describe the coefficients of the classical theory $K(n)$ and of the two-periodic theory $K_n$ obtained from Morava $E$-theory by reduction modulo its maximal ideal. In both cases the coefficient ring is a graded field.'
+collection: true

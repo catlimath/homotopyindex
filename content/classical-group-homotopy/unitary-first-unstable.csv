@@ -1,0 +1,7 @@
+$n$,$\pi_{2n}U(n)$,$\pi_{2n+1}U(n)$,$\pi_{2n+2}U(n)$
+$1$,$0$,$0$,$0$
+$2$,$\mathbb Z/2$,$\mathbb Z/2$,$\mathbb Z/12$
+$3$,$\mathbb Z/6$,$0$,$\mathbb Z/12$
+$4$,$\mathbb Z/24$,$\mathbb Z/2$,$\mathbb Z/2\oplus\mathbb Z/120$
+$5$,$\mathbb Z/120$,$0$,$\mathbb Z/360$
+$6$,$\mathbb Z/720$,$\mathbb Z/2$,$\mathbb Z/2\oplus\mathbb Z/5040$

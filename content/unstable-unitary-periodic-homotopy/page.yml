@@ -1,0 +1,17 @@
+title: 'The Bousfield–Kuhn functor'
+collection: true
+description: 'Unstable $v_n$-periodic homotopy of infinite loop spaces, odd spheres, $SU$, and $SU(3)$.'
+introduction: 'Fix a prime $p$ and let $n\ge 1$. The Bousfield–Kuhn functor $\Phi_n$ associates to a pointed space $X$ a spectrum which records the $v_n$-periodic homotopy of $X$. On infinite loop spaces $\Phi_n$ is given by $T(n)$-localization. The calculations for odd spheres and the unitary groups illustrate how $v_n$-periodic homotopy can change under stabilization.'
+area: groups
+browseOrder: 220
+aliases:
+  - '$v_1$-periodic homotopy of $SU(3)$'
+  - 'The $2$-primary $v_1$-periodic homotopy groups $v_1^{-1}\pi_*SU(3)$'
+  - 'The $v_1$-periodic homotopy groups of $SU(3)$'
+  - '$v_1$-periodic homotopy of $SU(3)$ and $SU$'
+sectionOrder: [bk-periodic, bk-infinite-loops, bk-odd-spheres, v1-stable-su, v1-su3-two]
+names:
+  - unstable periodic homotopy of special unitary groups
+  - v1-periodic homotopy of SU(3) and the stable special unitary group
+  - Bousfield Kuhn functor
+  - Unstable chromatic homotopy

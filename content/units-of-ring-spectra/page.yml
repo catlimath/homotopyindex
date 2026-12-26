@@ -1,0 +1,12 @@
+title: 'Units of ring spectra'
+collection: true
+description: 'Homotopy groups of $\mathrm{gl}_1 R$, the action of the Hopf maps, twists of $K$-theory and the logarithm.'
+introduction: 'On this page we discuss the spectrum of units $\mathrm{gl}_1 R$ of an $\mathbb E_\infty$ ring $R$. Although $R$ and $\mathrm{gl}_1 R$ have naturally isomorphic homotopy groups in positive degree, these isomorphisms need not respect the action of $\pi_*\mathbb S$. We also discuss the role of units in describing twists of real and complex $K$-theory.'
+area: functors
+browseOrder: 39
+sectionOrder: [units-homotopy, units-hopf-action, units-k-theory, units-twists, units-localization]
+subsections: [units-twists]
+names:
+  - Units of ring spectra
+  - Spectrum of units
+  - gl1 R

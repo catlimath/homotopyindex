@@ -1,0 +1,112 @@
+[
+  {
+    "id": "groups",
+    "label": "Homotopy groups and coefficient rings",
+    "previews": [
+      "spheres",
+      "complex-bordism",
+      "morava-e-theory"
+    ],
+    "description": "Homotopy groups degree by degree, coefficient rings by generators and relations, and periodic families in the stable stems.",
+    "headings": {
+      "complex-bordism": "Basic chromatic objects",
+      "spheres": "Spheres and periodic families",
+      "topological-modular-forms": "Topological modular forms",
+      "special-unitary-bordism": "Other bordism theories",
+      "classical-group-homotopy": "Unstable homotopy"
+    }
+  },
+  {
+    "id": "homology",
+    "label": "Homology and cohomology",
+    "previews": [
+      "homology-bu",
+      "cohomology-bcp",
+      "morava-k-eilenberg-maclane"
+    ],
+    "description": "Additive groups, ring presentations and changes of generators, for a given space or spectrum and coefficient theory.",
+    "headings": {
+      "cohomology-cp": "$\\mathbb{CP}^\\infty$, connective covers of $BU$, and Wilson spaces",
+      "cohomology-bcp": "Cyclic groups and symmetric groups",
+      "brown-peterson-cohomology": "Spectra",
+      "morava-k-finite-eilenberg-maclane-cohomology": "Eilenberg–MacLane spaces",
+      "k-theory-finite-abelian-groups": "Other finite groups",
+      "orthogonal-classifying-spaces": "Orthogonal and symplectic groups",
+      "sphere-infinite-loop-homology": "Loop spaces and the Goodwillie tower",
+      "torus-cohomology": "Lie groups and homogeneous spaces",
+      "lens-projective-cohomology": "Lens spaces and real projective spaces"
+    }
+  },
+  {
+    "id": "operations",
+    "label": "Operations and cooperations",
+    "description": "Operations, Hopf rings and Hopf algebroids, with generators, products, coproducts and relations.",
+    "previews": [
+      "steenrod-algebra",
+      "brown-peterson-cooperations",
+      "mu-power-operations"
+    ],
+    "headings": {
+      "steenrod-algebra": "Steenrod operations and comodules",
+      "brown-peterson-cooperations": "Cooperations",
+      "k-theory-adams-operations": "Power operations and related calculations",
+      "bordism-hopf-rings": "Hopf rings"
+    }
+  },
+  {
+    "id": "trace",
+    "label": "Algebraic $K$-theory and trace methods",
+    "previews": [
+      "topological-hochschild-homology-discrete-rings",
+      "algebraic-k-finite-fields",
+      "thh-spherical-polynomial-rings"
+    ],
+    "description": "Algebraic $K$-groups, topological Hochschild and cyclic homology, and syntomic cohomology.",
+    "headings": {
+      "topological-hochschild-homology-discrete-rings": "Perfect fields and finite fields",
+      "topological-cyclic-homology-sphere": "The sphere, integers, and polynomial rings",
+      "thh-complex-bordism": "Ring spectra and syntomic cohomology"
+    }
+  },
+  {
+    "id": "functors",
+    "label": "Localization, duality, and invertible spectra",
+    "previews": [
+      "kn-localization",
+      "gross-hopkins-duality",
+      "local-picard-groups"
+    ],
+    "description": "Localization and completion, duality, units of ring spectra, and Picard groups.",
+    "headings": {
+      "localization-completion": "Localization and completion",
+      "gross-hopkins-duality": "Duality",
+      "units-of-ring-spectra": "Units and Picard groups"
+    }
+  },
+  {
+    "id": "maps",
+    "label": "Maps and orientations",
+    "previews": [
+      "spin-string-orientations",
+      "finite-periodic-self-maps",
+      "morava-e-characters"
+    ],
+    "description": "Orientations, periodic self-maps, character maps and mapping spaces. A map induced on homology or cohomology is filed with the homology or cohomology of one of its endpoints."
+  },
+  {
+    "id": "stabilizers",
+    "label": "Morava stabilizer groups and their actions",
+    "previews": [
+      "morava-stabilizer-groups",
+      "morava-stabilizer-actions",
+      "morava-e-homotopy-fixed-points"
+    ],
+    "description": "Morava stabilizer groups, their actions on coefficients, and homotopy fixed points of Morava $E$-theory."
+  },
+  {
+    "id": "equivariant",
+    "label": "Equivariant homotopy theory",
+    "previews": ["homotopy-orbits-fixed-points", "chromatic-tate-fixed-points", "geometric-fixed-points"],
+    "description": "$RO(C_2)$-graded coefficients, homotopy orbits and fixed points, the Tate construction, and geometric fixed points."
+  }
+]

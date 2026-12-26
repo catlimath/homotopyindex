@@ -1,0 +1,104 @@
+query	slice	targets	intent
+homology of bu	basic	homology-bu:bu-general-homology	The stable classifying space, not connective K-theory.
+Lubin–Tate spectrum	basic	morava-e-theory:morava-e-coefficients	The Morava E-theory overview/coefficient ring.
+lubin tate ring	basic	morava-e-theory:morava-e-coefficients	The deformation ring, not a stabilizer action.
+lubin tate	basic	morava-e-theory:morava-e-coefficients	The short version of the same common name.
+morava k theory	basic	morava-k-theory:morava-k-coefficients	The theory itself, not its value on one space.
+complex cobordism	basic	complex-bordism:mu-coefficients	The coefficient ring of MU.
+topological cyclic homology	ambiguous	topological-cyclic-homology-sphere:*|topological-hochschild-homology-discrete-rings:tc-perfect-fields-groups	No general TC page. Prefer a TC landing; either sphere or field is sensible.
+truncated Brown Peterson spectra	basic	bp-truncated-coefficients:bp-truncated-coefficients	Overview, not the ordinary homology computation.
+Steenrod algebra	basic	steenrod-algebra:*	The algebra itself, not its dual or a module over it.
+topological modular forms	basic	topological-modular-forms:*	The tmf/TMF overview, not a level structure.
+Johnson Wilson theory	basic	johnson-wilson-theory:johnson-wilson-coefficients	The E(n) coefficients; not Morava E_n.
+Gross Hopkins dualizing sphere	basic	gross-hopkins-duality:gross-hopkins-dualizing-sphere	The K(n)-local dualizing object.
+Lazard ring	basic	complex-bordism:mu-coefficients	The universal formal group law coefficient ring.
+third stable stem	basic	spheres:sphere-third-stem	The third stable stem of the sphere.
+ko	case	connective-topological-k-theory:ko-connective-coefficients	Connective real K-theory.
+KO	case	periodic-topological-k-theory:ku-ko-coefficients	Periodic real K-theory.
+ku coefficients	case	connective-topological-k-theory:ku-connective-coefficients	Connective complex coefficients including vanishing in negative degrees.
+KU coefficients	case	periodic-topological-k-theory:ku-ko-coefficients	Periodic complex coefficients.
+cohomology of BSU	variance	cohomology-bsu:bsu-general-cohomology	Cohomology on Chern classes with determinant relation.
+homology of BSU	variance	homology-bsu:bsu-homology	Homology, not cohomology.
+cohomology of BCp	variance	cohomology-bcp:bcp-general-cohomology	Unspecified cohomology theory: the general cyclic computation.
+homology of BCp	variance	homology-bcp:bcp-general-homology	Unspecified homology theory: the general cyclic computation.
+homology of CPinf	notation	homology-cp:cp-general-homology	Complex projective space at infinity, ASCII shorthand.
+homology of CP^∞	notation	homology-cp:cp-general-homology	Same space in mixed ASCII/Unicode.
+E_*(\mathbb{CP}^\infty)	notation	homology-cp:cp-general-homology	Same computation in TeX.
+E^*(ℂP∞)	notation	cohomology-cp:cp-general-cohomology	Cohomology, blackboard-bold Unicode C.
+BP<n>	notation	bp-truncated-coefficients:bp-truncated-coefficients	Bare ASCII truncation brackets prefer the overview.
+\mathrm{BP}\langle n\rangle	notation	bp-truncated-coefficients:bp-truncated-coefficients	TeX commands and spacing for the same spectrum.
+𝑀𝑈∗	notation	complex-bordism:mu-coefficients	Mathematical italic letters and the star.
+H^*(BQ8; F2)	notation	cohomology-finite-groups:quaternion-mod-two-cohomology	Quaternion group, ordinary mod-2 cohomology.
+K(n)^*(BQ_8)	notation	cohomology-finite-groups:morava-k-dihedral-quaternion-eight	Same group, different coefficient theory.
+K(n)_*(BO(q))	notation	morava-k-orthogonal-homology:boq-kn-homology	Homological Morava K-theory of BO(q).
+K(n)^*(BO(q))	notation	orthogonal-complex-oriented-cohomology:boq-kn-cohomology	Superscript instead gives cohomology.
+H_*(ΩSU(n);ℤ)	notation	loop-space-homology:loop-su-homology	Based loops on SU(n), integral homology.
+π₃(S⁰)	notation	spheres:sphere-third-stem	Third stable stem in sub/superscript form on this stable index.
+Morvaa K theory	typo	morava-k-theory:morava-k-coefficients	Adjacent letter transposition in the surname.
+Lubni Tate ring	typo	morava-e-theory:morava-e-coefficients	Transposition in Lubin, unchanged Tate.
+complex cobordisn	typo	complex-bordism:mu-coefficients	One adjacent-key substitution at the end.
+Steeenrod algebra	typo	steenrod-algebra:*	One duplicate letter.
+homolgy of BU	typo	homology-bu:bu-general-homology	Omitted middle letter, exact space symbol.
+topological modular froms	typo	topological-modular-forms:*	One transposition in the final word.
+Andersn dual of KO	typo	periodic-topological-k-theory:ko-anderson	One missing letter in a computation name.
+quaternon group mod 2 cohomology	typo	cohomology-finite-groups:quaternion-mod-two-cohomology	A deletion in the group name; coefficients are exact.
+cohomology of the real projective spaces mod 2	words	lens-projective-cohomology:rp-ordinary-cohomology	The ordinary cup product on RP^n.
+integral homology of a lens space	words	homology-lens-projective:lens-integral-homology	Ordinary integral groups, not K-homology.
+quaternionic projective space homology	words	homology-hp:hp-general-homology	Dual basis of HP infinity.
+real K theory of finite complex projective space	words	cohomology-cp:cp-finite-ko	KO-cohomology of CP^n, not RP^n.
+complex K theory of a finite abelian group classifying space	words	k-theory-finite-abelian-groups:ku-b-finite-abelian|k-theory-finite-abelian-groups:ku-bg-finite-completion	Power-series or character-ring presentation.
+mod two cohomology of BSpin	words	cohomology-bspin:bspin-mod-two-cohomology	Stable mod-2 BSpin, not finite Spin(n).
+ordinary cohomology of the unitary group	words	ordinary-classical-groups:unitary-group-cohomology	The group U(n), not its classifying space.
+complex cobordism cooperations	words	complex-bordism-cooperations:mu-mu-hopf-algebroid	MU_*MU, not MU coefficients or operations.
+Adams operations on the cofiber of eta	section	k-theory-adams-operations:hopf-cofiber-ku-adams	Adams operations on KU of the Hopf cofiber.
+Bott inverted suspension spectrum of CP infinity	section	periodic-topological-k-theory:ku-snaith-bott-inversion	Snaith's identification of KU.
+realification on homotopy groups of KU	section	periodic-topological-k-theory:ku-ko-coefficients	Periodic KU to KO, not a connective Wood sequence.
+strict units of p-completed KU	section	group-ring-mapping-space:ku-p-complete-strict-units	Completed target, not integral strict units.
+strict units of Lubin Tate theory	section	group-ring-mapping-space:lubin-tate-strict-units	An operation on this theory, not the theory overview.
+Milnor primitives in the Steenrod algebra	section	steenrod-algebra:steenrod-algebra-milnor	The Milnor basis and Q_k.
+finite Steenrod subalgebras A(n)	section	steenrod-algebra:steenrod-finite-subalgebras	Finite subalgebras, not the whole mod-2 Steenrod algebra.
+dual Steenrod algebra coproduct	section	dual-steenrod-algebra:hf-dual-steenrod-algebra	Milnor's dual Hopf algebra.
+Steenrod squares of Thom classes	section	thom-class-operations:steenrod-thom	Operations on Thom classes, not their general Adem relations.
+Dyer Lashof on MU mod 2 homology	section	mu-homology-operations:mu-dyer-lashof	An operation on homology, not the power operation on MU itself.
+Hazewinkel right unit v2	section	brown-peterson-cooperations:bp-right-unit	The right-unit formula, not the coproduct of t2.
+Brown Peterson coproduct on t2	section	brown-peterson-cooperations:bp-coproduct	The BP cooperation coproduct.
+Quillen idempotent on complex bordism	section	complex-bordism:mu-bp-quillen	The map to BP, not simply MU_*.
+Landweber Novikov operations on projective spaces	section	complex-bordism-cooperations:mu-landweber-novikov-operations	Operations, not the Landweber ideals.
+image of BU(n) in stable BU homology	section	homology-bu:bu-finite-rank-homology	Finite-rank image in stable homology.
+BSU -> BU on homology	map	homology-bsu:bsu-bu-homology|homology-bu:bsu-bu-homology-image	Pushforward, with formula or image description.
+BSU -> BU on cohomology	map	cohomology-bsu:bsu-bu-cohomology	The pullback of Chern classes.
+determinant BU -> CPinf in homology	map	homology-bu:bu-det	The determinant pushforward, not the section or its pullback.
+line minus one CP∞ -> BU in homology	map	homology-cp:cp-bu-line	The opposite map, still homology.
+transfer ideal in Morava E theory of symmetric groups	section	morava-e-finite-subgroups:en-sigma-transfer	Quotient by Young subgroup transfers, not the full ring.
+HKR characters and induction	section	morava-e-characters:hkr-induction	The transfer/induction formula for Hopkins-Kuhn-Ravenel characters.
+mod two Moore spectrum v1 self map	parameter	finite-periodic-self-maps:moore-v1-two	Minimal periodic self-map of S/2.
+v2 self map of V(1) at p=3	parameter	finite-periodic-self-maps:v1-v2-three	The 3-primary Smith-Toda self-map.
+K(2)-local V(1) at 3	parameter	height-two-finite-spectra:k2-v1-three	Homotopy groups rather than the self-map itself.
+K(1) local Picard group at 2	parameter	local-picard-groups:k1-picard-two	Height one, prime two.
+exotic Picard group at height two prime three	parameter	local-picard-groups:k2-picard-three	Exotic part, not the full Picard group.
+Rezk Adem relations height 2 prime 2	parameter	height-two-power-operations:e2-p2-adem	The three height-two operations at the prime 2.
+Zhu Adem relations at 3	parameter	height-two-power-operations:e2-p3-adem	Different prime, different operations.
+higher Bott element in K(ku)	section	algebraic-k-traces-connective-k:k-ku-higher-bott	Higher Bott in algebraic K-theory of connective ku.
+third homotopy group of the sphere spectrum	section	spheres:sphere-third-stem	A word-form degree query for the stable third stem.
+K theory of a finite field	section	algebraic-k-finite-fields:finite-field-algebraic-k	Quillen groups, not topological K-theory.
+inclusion of finite fields on K theory	map	algebraic-k-finite-fields:finite-field-subfield-maps	The subfield inclusion, not just the groups.
+TC of a perfect field	section	topological-hochschild-homology-discrete-rings:tc-perfect-fields-groups	Topological cyclic, not Hochschild, homology of the field.
+TC minus and TP of perfect fields	section	topological-hochschild-homology-discrete-rings:tc-minus-tp-perfect-fields	Negative TC, TP and their comparison maps.
+topological cyclic homology of the sphere	section	topological-cyclic-homology-sphere:tc-sphere-splitting	The main splitting of TC(S).
+THH of the p-adic integers mod p	section	thh-p-adic-integers:thh-zp-mod-p	Mod-p reduction, not p-completion or uncompleted THH.
+THH of Z to THH of Fp	map	thh-integers:thh-z-to-fp	Map induced by reduction of the coefficients.
+THH of the spherical Laurent ring	section	thh-spherical-polynomial-rings:thh-spherical-laurent	The integer monoid, not the polynomial ring on N.
+THH of the connective Adams summand	section	thh-adams-summand:thh-ell-p-local-homotopy	Base homotopy computation of THH(ell).
+image of the Witten genus	section	spin-string-orientations:witten-genus-integral-image	The integral image, not just weight 12.
+Picard group of periodic TMF	section	tmf-picard-groups:tmf-periodic-picard	Periodic rather than compactified modular forms.
+Fricke involution on TMF0(5)	parameter	tmf-level-five:tmf0-5-fricke	Level 5, not the dual-isogeny operation at level 2.
+mod 2 homology of tmf as a comodule	section	steenrod-comodule-homology:tmf-steenrod-comodule	The dual Steenrod coaction.
+stable range for U(n)	section	classical-group-homotopy:classical-group-stabilization	Classical stabilization range, not the first unstable group.
+first unstable homotopy of SU(n)	section	classical-group-homotopy:unitary-first-unstable	The first group beyond that range.
+Pieri rule Grassmannian	section	complex-grassmannians-flags:gr-schubert-pieri	Pieri multiplication in the Schubert basis.
+Littlewood Richardson rule Grassmannian	section	complex-grassmannians-flags:gr-littlewood-richardson	General product rule; a different computation on the same page.
+TC(Z_p)	absent	-	P-adic integers: there is THH, but no direct TC computation of this input.
+RO(C3)-graded coefficients of HF2	absent	-	Collection has RO(C2), not the order-three group.
+v1-periodic homotopy of E8 at 7	absent	-	The E8 records concern primes 3 and 5 only.
+Hurewicz image in pi_57 tmf at 2	absent	-	The displayed 2-primary image is limited to degrees 0–48.
+green bicycle wheel	absent	-	Out of domain. No direct mathematical match.

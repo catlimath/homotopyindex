@@ -1,0 +1,19 @@
+title: Cohomology of $U(n)$, $SU(n)$, $\mathrm{Sp}(n)$, and $SO(n)$
+description: Primitive generators, restriction along inclusions, Steenrod operations, and integral products in $SO(n)$.
+area: homology
+browseOrder: 450
+aliases:
+  - 'Cohomology of $U(n)$, $SU(n)$, $Sp(n)$ and $SO(n)$: exterior generators and the $2$-torsion of $SO(n)$'
+  - cohomology of Lie groups
+  - cohomology of classical groups
+  - H^*(U(n))
+  - H^*(SO(n))
+  - Cohomology of $U(n)$, $SU(n)$, $Sp(n)$ and $SO(n)$
+sectionOrder:
+  - unitary-group-cohomology
+  - so-group-mod-two-cohomology
+  - so-group-integral-cohomology
+names:
+  - cohomology of compact classical groups
+  - ordinary cohomology of the unitary symplectic and special orthogonal groups
+collection: true

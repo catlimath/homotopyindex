@@ -1,0 +1,16 @@
+title: Connective real and complex $K$-theory · $\mathrm{ko}$ and $\mathrm{ku}$
+description: The coefficient rings of $\mathrm{ko}$ and $\mathrm{ku}$, the Bott maps, complexification, and realification.
+area: groups
+browseOrder: 50
+aliases:
+  - 'Connective $K$-theory: $ko$ and $ku$'
+  - $\pi_*ko$, $\pi_*ku$, Wood’s cofiber sequence, mod-2 homology
+  - Connective real and complex $K$-theory
+  - 'Connective real and complex $K$-theory: $\mathrm{ko}$ and $\mathrm{ku}$'
+sectionOrder:
+  - ko-connective-coefficients
+  - connective-bott-maps
+  - connective-wood-sequence
+names:
+  - connective K theory
+  - connective topological K theory

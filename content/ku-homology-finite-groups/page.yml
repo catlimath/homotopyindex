@@ -1,0 +1,19 @@
+title: '$\mathrm{KU}$- and $\mathrm{KO}$-homology of $BG$ for finite $G$'
+description: 'Integral, uncompleted periodic homology: the $\mathrm{KU}$-groups for every finite $G$, the $\mathrm{KO}$-groups and coefficient action for elementary abelian $2$-groups, and realification and complexification for finite groups of odd order.'
+area: homology
+browseOrder: 240
+aliases:
+  - '$K$-homology of $BG$ for finite $G$'
+  - '$K$-homology of finite groups: $\mathrm{KU}_*(BG)$ and $\mathrm{KO}_*(B(C_2)^r)$'
+  - 'Integral complex $K$-homology of finite groups'
+  - 'K-homology of classifying spaces of finite groups'
+  - 'KU_*(BA) for finite abelian A'
+sectionOrder:
+  - 'ku-bg-finite-homology'
+  - 'ko-homology-elementary-two'
+  - 'ko-bg-odd-order'
+names:
+  - K-homology of finite group classifying spaces
+  - Topological K-homology of BG
+introduction: 'On this page we describe the $K$-homology of classifying spaces of finite groups. In complex $K$-theory we give the answer for every finite group in terms of its conjugacy classes. In real $K$-theory we consider elementary abelian $2$-groups and groups of odd order.'
+collection: true

@@ -1,0 +1,11 @@
+title: 'Anderson duality'
+collection: true
+description: 'Free and torsion groups, the duals of reduction modulo $p$ and complexification, and negative homotopy groups of compactified topological modular forms.'
+introduction: 'Anderson duality is an integral analogue of Brown–Comenetz duality. When a spectrum is Anderson self-dual up to suspension, we can use its homotopy groups in nonnegative degrees to compute those in sufficiently negative degrees. We illustrate this with compactified topological modular forms.'
+area: functors
+browseOrder: 32
+sectionOrder: [anderson-coefficient-sequence, anderson-k-theory, anderson-complexification, anderson-modular-forms]
+subsections: [anderson-complexification]
+names:
+  - Anderson duality
+  - Integral Anderson duality of spectra
