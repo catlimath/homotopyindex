@@ -1,7 +1,7 @@
 title: 'Cohomology of $BU\langle6\rangle$'
 description: 'The five-connected cover $BU\langle6\rangle$ is the fiber of $c_2\colon BSU\to K(\mathbb Z,4)$. Throughout, $E$ denotes a homotopy-commutative even periodic ring spectrum.'
 area: homology
-browseOrder: 61
+browseOrder: 62
 sectionOrder: [bu-six-cohomology, bu-six-pullback, bu-six-ordinary, bu-six-cohomology-map]
 names:
   - 'cohomology of BU<6>'

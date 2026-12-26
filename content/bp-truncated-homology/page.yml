@@ -1,7 +1,7 @@
 title: 'Homology of $\mathrm{BP}\langle n\rangle$'
 description: 'The mod-$p$ homology ring, integral homology groups, and $\mathrm{BP}$-homology of the truncated spectra, $n\ge0$.'
 area: homology
-browseOrder: 150
+browseOrder: 140
 aliases:
   - 'Mod-p homology of BP<n>'
   - 'The homology of BP<n>: the mod-p algebra and p-local integral groups'

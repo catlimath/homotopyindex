@@ -1,7 +1,7 @@
 title: 'Homology of $BC_{p^r}$'
 description: 'Let $C_{p^r}=\mathbb Z/p^r$ with $p$ prime and $r\ge1$. Homology is unreduced and uncompleted except for the completed Morava $E$-theory calculation. We write $E[BC_{p^r}]=E\otimes\Sigma^\infty_+BC_{p^r}$.'
 area: homology
-browseOrder: 80
+browseOrder: 70
 aliases:
   - 'Homology and Pontryagin products of $BC_p$'
   - 'Homology of $BC_p$'

@@ -1,7 +1,7 @@
 title: Cohomology of $BSU$
 description: 'Let $E$ be a homotopy-commutative ring spectrum with a complex orientation and $\iota\colon BSU\to BU$ the inclusion.'
 area: homology
-browseOrder: 50
+browseOrder: 60
 aliases:
   - 'Cohomology of $BSU$: the quotient $E^*(BU)/(c_1^E(\det))$ and restriction from $BU$'
   - Cohomology of $BSU$ and $BSU(n)$

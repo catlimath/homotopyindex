@@ -1,7 +1,7 @@
 title: '$\mathrm{KU}$- and $\mathrm{KO}$-homology of $BG$ for finite $G$'
 description: 'Integral, uncompleted periodic homology: the $\mathrm{KU}$-groups for every finite $G$, the $\mathrm{KO}$-groups and coefficient action for elementary abelian $2$-groups, and realification and complexification for finite groups of odd order.'
 area: homology
-browseOrder: 240
+browseOrder: 230
 aliases:
   - '$K$-homology of $BG$ for finite $G$'
   - '$K$-homology of finite groups: $\mathrm{KU}_*(BG)$ and $\mathrm{KO}_*(B(C_2)^r)$'

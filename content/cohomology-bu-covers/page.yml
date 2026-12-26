@@ -1,7 +1,7 @@
 title: Cohomology of the connected covers $BU\langle 2k\rangle$
 description: Chern classes and their divisibility, Morava $K$-theory, and the mod-$p$ Hopf algebras.
 area: homology
-browseOrder: 63
+browseOrder: 64
 sectionOrder:
   - bu-cover-morava-cohomology
   - bu-cover-oriented-cohomology

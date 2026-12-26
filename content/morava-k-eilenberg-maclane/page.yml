@@ -1,7 +1,7 @@
 title: $K(n)$-homology of Eilenberg–MacLane spaces
 description: Let $p$ be a prime and $n,q\ge 1$. We use unreduced $K(n)$-homology of $K(A,q)$ for finitely generated abelian $A$, with $|v_n|=2(p^n-1)$.
 area: homology
-browseOrder: 180
+browseOrder: 170
 aliases:
   - '$K(n)$-homology of Eilenberg–Mac Lane spaces'
   - Morava $K$-homology of $K(\mathbb Z/p^j,q)$ at odd primes
@@ -53,6 +53,9 @@ sectionGroups:
     - kn-integral-em-p-pushforward
     - kn-integral-eilenberg-maclane-bockstein-homology
 names:
+  - Morava K-theory of Eilenberg–MacLane spaces
+  - Morava K-theory of Eilenberg–Mac Lane spaces
+  - Morava K-theory of EM spaces
   - K(n)-homology of K(A,q) for finite abelian A
   - Morava K-homology of Eilenberg Mac Lane spaces of finite abelian groups
   - Ravenel Wilson Morava K-homology of Eilenberg Mac Lane spaces
