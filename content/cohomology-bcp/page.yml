@@ -1,7 +1,7 @@
 title: Cohomology of $BC_{p^r}$
 description: 'Let $C_{p^r}=\mathbb Z/p^r$ with $p$ prime and $r\ge1$. Cohomology is unreduced unless indicated.'
 area: homology
-browseOrder: 70
+browseOrder: 80
 aliases:
   - Cohomology of $BC_p$ and the $p$-series
   - Cohomology of cyclic $p$-groups

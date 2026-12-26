@@ -1,7 +1,7 @@
 title: Cohomology of $B\Sigma_m$
 description: The full $E_n$-cohomology ring at $m=p$, the rank at arbitrary $m$, and cup products, transfers, and restriction in ordinary cohomology.
 area: homology
-browseOrder: 90
+browseOrder: 100
 aliases:
   - Cohomology of the finite symmetric groups on fewer than $p^2$ letters
   - ordinary cohomology of symmetric groups

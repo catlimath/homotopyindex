@@ -1,7 +1,7 @@
 title: $K(n)$-cohomology of Eilenberg–MacLane spaces
 description: The cohomology rings of $K(A,q)$ for finitely generated abelian $A$, the integral Bockstein, and the associated $p$-divisible groups.
 area: homology
-browseOrder: 170
+browseOrder: 180
 aliases:
   - $K(n)$-cohomology of Eilenberg–Mac Lane spaces
   - Morava $K$-cohomology of $K(A,q)$ for finite abelian $A$

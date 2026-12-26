@@ -3,7 +3,7 @@ collection: true
 description: 'Pontryagin products, coproducts, and the maps induced by complexification and quaternionification.'
 introduction: 'Loop concatenation and the diagonal give the product and coproduct on the homology of a based loop space. For connected $X$ with free $R$-homology, the homology of $X$ and its diagonal determine both for $\Omega\Sigma X$. We give the resulting Hopf algebras, including those of loop spaces of spheres, and compare them with the homology of $\Omega SU(n)$ and $\Omega Sp(n)$.'
 area: homology
-browseOrder: 420
+browseOrder: 410
 aliases:
   - The Pontryagin rings of $\Omega S^{n+1}$, $\Omega\Sigma X$, $\Omega SU(n)$ and $\Omega Sp(n)$
   - The Pontryagin rings of $\Omega S^{n+1}$, $\Omega\Sigma X$, $\Omega SU(n)$ and $\Omega Sp$

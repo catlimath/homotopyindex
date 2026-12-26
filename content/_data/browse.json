@@ -26,15 +26,15 @@
     ],
     "description": "Additive groups, ring presentations and changes of generators, for a given space or spectrum and coefficient theory.",
     "headings": {
-      "cohomology-cp": "$\\mathbb{CP}^\\infty$, connective covers of $BU$, and Wilson spaces",
-      "cohomology-bcp": "Cyclic groups and symmetric groups",
-      "brown-peterson-cohomology": "Spectra",
-      "morava-k-finite-eilenberg-maclane-cohomology": "Eilenberg–MacLane spaces",
-      "k-theory-finite-abelian-groups": "Other finite groups",
-      "orthogonal-classifying-spaces": "Orthogonal and symplectic groups",
+      "homology-cp": "$\\mathbb{CP}^\\infty$, connective covers of $BU$, and Wilson spaces",
+      "homology-bcp": "Cyclic groups and symmetric groups",
+      "brown-peterson-homology": "Spectra",
+      "morava-k-eilenberg-maclane": "Eilenberg–MacLane spaces",
+      "ku-homology-finite-groups": "Other finite groups",
+      "homology-bo": "Orthogonal and symplectic groups",
       "sphere-infinite-loop-homology": "Loop spaces and the Goodwillie tower",
-      "torus-cohomology": "Lie groups and homogeneous spaces",
-      "lens-projective-cohomology": "Lens spaces and real projective spaces"
+      "torus-homology-cohomology": "Lie groups and homogeneous spaces",
+      "homology-lens-projective": "Lens spaces and real projective spaces"
     }
   },
   {
