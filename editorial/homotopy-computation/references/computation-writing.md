@@ -1,5 +1,9 @@
 Read and internalize these excerpts from an editorial exchange before doing the task. The paper excerpt uses expanded TeX macros and short references here.
 
+> (A note to any human reading this. The exchanges below contain some of my experiments with “rage prompting,” being intentionally vague, and demonstrating by example rather than providing long, carefully written instructions. It turned out that being rude to the LLM was not helpful at all, but being vague (e.g. demanding better writing, or describing the prose as “weirdly spiky” instead of discussing what constitutes good sentence structure) was far more effective than trying to optimize my prompts.)
+
+---
+
 Catherine
 
 this is like such ai slop, please write less terribly
