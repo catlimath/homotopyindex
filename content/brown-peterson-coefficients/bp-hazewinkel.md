@@ -27,6 +27,7 @@ related:
   - mu-cpn-generators
   - mu-bp-quillen
 names:
+  - p-typical FGL of BP
   - Araki generators of BP
   - conversion between Hazewinkel and Araki generators
   - Araki p-series

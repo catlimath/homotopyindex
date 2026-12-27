@@ -17,6 +17,8 @@ aliases:
   - 'a_11 and CP^1'
 related: [mu-coefficients, mu-integral-hurewicz, bp-hazewinkel, mu-landweber-novikov-operations]
 names:
+  - name: universal FGL on the Lazard ring
+    heading: The Lazard ring
   - name: Milnor number
     heading: The Milnor–Novikov criterion
   - name: Milnor number criterion for complex bordism generators

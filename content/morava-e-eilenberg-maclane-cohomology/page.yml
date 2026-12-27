@@ -12,5 +12,6 @@ sectionOrder:
   - en-em-bockstein
   - 'en-finite-abelian-eilenberg-maclane-maps'
 names:
+  - Morava E-cohomology of EM spaces
   - E_n-cohomology of K(A,q)
   - Morava E-cohomology of Eilenberg Mac Lane spaces

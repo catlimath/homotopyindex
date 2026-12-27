@@ -3,6 +3,9 @@ kind: Homotopy groups
 objects:
   - moore
   - kn
+index:
+  - Adams–Novikov spectral sequence
+  - ANSS
 names:
   - K(1) local Moore spectrum at 2
 crossReferenceTitle: $K(1)$-localization of $\mathbb{S}/p$ · At $p=2$

@@ -5,6 +5,7 @@ objects:
   - en
   - kn
 names:
+  - continuous group cochains in the Morava E ASS
   - Morava E cobar complex
   - continuous group cochains in the Morava E Adams spectral sequence
 index:

@@ -134,6 +134,45 @@ for (const [q,page,id,heading] of [
   ['BSU indecomposables','homology-bsu','bsu-bu-homology','Indecomposables'],
   ['H_*(BSU; F_p)','homology-bsu','bsu-polynomial-generators','Generators in characteristic']
 ]) expect(q,r => first(page,id)(r) && (!heading || r.results[0].heading?.startsWith(heading)));
+// The abbreviation should bring up all six Eilenberg–MacLane pages before unrelated spaces.
+const emPages = new Set([
+  'morava-k-eilenberg-maclane', 'morava-k-finite-eilenberg-maclane-cohomology',
+  'morava-e-eilenberg-maclane-homology', 'morava-e-eilenberg-maclane-cohomology',
+  'homology-abelian-eilenberg-maclane', 'ordinary-abelian-eilenberg-maclane-maps'
+]);
+for (const q of ['EM spaces', 'em space', 'EM-spaces']) {
+  assert.deepEqual(new Set(search(q).results.slice(0,emPages.size).map(hit => hit.page)),emPages,q);
+}
+expect('morava k thoery of EM spaces',first('morava-k-eilenberg-maclane'));
+// Expand prose before determining homology versus cohomology. Preserve mathematical atoms.
+for (const [short,full] of [
+  ['htpy gps','homotopy groups'], ['gp grp grps','group group groups'],
+  ['hlgy hmlgy homol','homology homology homology'], ['cohlgy cohmlgy cohom','cohomology cohomology cohomology'],
+  ['spc spcs pt pts','space spaces point points'], ['coeff coeffs','coefficient coefficients'],
+  ['op ops coop coops','operation operations cooperation cooperations'],
+  ['geom cplx rep reps thy pwr','geometric complex representation representations theory power'],
+  ['HFP','homotopy fixed points'], ['Serre SS','Serre spectral sequence'], ['Tate sseq','Tate spectral sequence']
+]) assert.deepEqual(engine.tokens(short),engine.tokens(full),short);
+assert.deepEqual(engine.tokens('HFp'),engine.tokens('HF_p'));
+assert.notDeepEqual(engine.tokens('HFP'),engine.tokens('HFp'));
+assert.deepEqual(engine.tokens('hom coh Sp Ext X^{op}'),['hom','coh','sp','ext','x^op']);
+for (const [q,page] of [
+  ['htpy grps of tmf','topological-modular-forms'], ['stable htpy gps','spheres'],
+  ['hlgy of BU','homology-bu'], ['cohlgy of BU','cohomology-bu'],
+  ['mod p cohlgy of EM spcs','ordinary-abelian-eilenberg-maclane-maps'],
+  ['htpy grps of ku','connective-topological-k-theory'], ['htpy grps of KU','periodic-topological-k-theory'],
+  ['coeff ring of MU','complex-bordism'], ['MU coops','complex-bordism-cooperations'],
+  ['HFP','homotopy-orbits-fixed-points'], ['HFp','steenrod-algebra'],
+  ['geom fixed pts','geometric-fixed-points'], ['Morava stab gp','morava-stabilizer-groups'],
+  ['DL ops','dyer-lashof-algebra'], ['SW classes','orthogonal-classifying-spaces'],
+  ['GH duality','gross-hopkins-duality'], ['BK functor','unstable-unitary-periodic-homotopy'],
+  ['FGL','cohomology-cp'], ['universal FGL','complex-bordism'], ['p-typical FGL of BP','brown-peterson-coefficients'],
+  ['alg K thy of finite fields','algebraic-k-finite-fields'], ['K(n) loc sphere','local-sphere-homotopy'],
+  ['AHSS','finite-periodic-self-maps'], ['Morava E HFPSS','morava-e-homotopy-fixed-points']
+]) expect(q,first(page));
+expect('ASS for BP',r => first('brown-peterson-cohomology','bp-mod-p-cohomology')(r) && r.results[0].heading==='Example. The Adams spectral sequence');
+expect('ANSS beta',first('periodic-stable-families','beta-pp-differential'));
+expect('K(1) loc of ku',first('kn-localization','kn-ku-example'));
 // Bare BU and the different stages of the Whitehead tower must stay distinct.
 for (const [q,page] of [
   ['H^*(BU)','cohomology-bu'], ['H_*(BU)','homology-bu'],

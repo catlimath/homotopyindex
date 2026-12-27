@@ -12,5 +12,7 @@ sectionOrder:
   - stabilizer-determinant
   - g2-finite-subgroups-three
 names:
+  - Morava stab group
+  - extended Morava stab group
   - Morava stabilizer group
   - extended Morava stabilizer group

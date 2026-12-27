@@ -53,6 +53,7 @@ sectionGroups:
     - kn-integral-em-p-pushforward
     - kn-integral-eilenberg-maclane-bockstein-homology
 names:
+  - K(n)-homology of EM spaces
   - Morava K-theory of Eilenberg–MacLane spaces
   - Morava K-theory of Eilenberg–Mac Lane spaces
   - Morava K-theory of EM spaces

@@ -3,6 +3,7 @@ kind: Homotopy groups
 objects: [ku-connective, ku-periodic, kn]
 related: [ku-localizations, adams-summand-bott]
 names:
+  - K(1) loc of ku
   - K(1) localization of ku
   - L_K(1) ku
   - K(1) localization of connective complex K theory

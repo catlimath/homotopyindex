@@ -19,6 +19,7 @@ sectionOrder:
   - e2-sphere-large
   - kn-rational-sphere
 names:
+  - K(n) loc sphere
   - K(2)-local sphere
   - E(2)-local sphere
   - L_E(1)S^0

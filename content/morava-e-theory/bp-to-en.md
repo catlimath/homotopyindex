@@ -11,6 +11,7 @@ related:
   - bp-hazewinkel
   - johnson-wilson-coefficients
 names:
+  - p-typical FGL of Morava E-theory
   - BP to Morava E on Hazewinkel generators
   - BP to E_n
   - Morava E orientation

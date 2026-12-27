@@ -7,6 +7,7 @@ browseOrder: 20
 sectionOrder: [chromatic-vanishing, bp-module-localization, flat-en-localization, kn-ku-example, en-change-height, bp-truncation]
 subsections: [kn-ku-example, en-change-height, bp-truncation]
 names:
+  - K(n) loc
   - K(n) localization
   - Kn localization
   - Morava K-theory localization

@@ -19,5 +19,6 @@ sectionOrder:
   - em-abelian-mod-p-cup
   - kz-cyclic-odd-cohomology-maps
 names:
+  - mod p cohomology of EM spaces
   - mod p cohomology of Eilenberg–Mac Lane spaces
   - ordinary cohomology of K(A,n)

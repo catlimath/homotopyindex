@@ -3,6 +3,8 @@ description: 'Upper-indexed operations on the mod-$p$ homology of $E_\infty$ spa
 area: operations
 browseOrder: 129
 names:
+  - DL operations
+  - DL algebra
   - Dyer–Lashof
   - Dyer–Lashof algebra
   - Dyer–Lashof operations

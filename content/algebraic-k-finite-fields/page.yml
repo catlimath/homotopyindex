@@ -11,6 +11,7 @@ sectionOrder:
   - 'finite-field-algebraic-k'
   - 'finite-field-subfield-maps'
 names:
+  - alg K theory of finite fields
   - K theory of finite fields
   - K(F_q)
   - K(F_p)

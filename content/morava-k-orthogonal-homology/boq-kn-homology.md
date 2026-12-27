@@ -52,6 +52,7 @@ index:
   - term: Whitney sum
     principal: true
   - Atiyah–Hirzebruch spectral sequence
+  - AHSS
   - term: zero section
     principal: true
   - universal real vector bundle

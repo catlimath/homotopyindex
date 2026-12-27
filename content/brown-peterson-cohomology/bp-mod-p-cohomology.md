@@ -4,6 +4,10 @@ objects:
   - bp
   - hf
 names:
+  - name: ASS for BP
+    heading: Example. The Adams spectral sequence
+  - name: Adams spectral sequence for BP
+    heading: Example. The Adams spectral sequence
   - mod 2 cohomology of BP
   - mod 3 cohomology of BP
   - mod p cohomology of BP

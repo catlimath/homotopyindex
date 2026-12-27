@@ -10,6 +10,7 @@ index:
   - Toda differential
   - Greek letter family
   - Adams–Novikov spectral sequence
+  - ANSS
   - connecting homomorphism
 aliases:
   - $d_{2p-1}(\beta_{p/p})$ at odd $p$

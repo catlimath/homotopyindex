@@ -20,6 +20,7 @@ sectionOrder:
   - kn-eilenberg-maclane-torsion
   - kn-integral-eilenberg-maclane-multiplication
 names:
+  - K(n)-cohomology of EM spaces
   - K(n)-cohomology of K(A,q) for finite abelian A
   - Morava K-cohomology of Eilenberg Mac Lane spaces of finite abelian groups
   - Morava K-cohomology of Eilenberg Mac Lane spaces
