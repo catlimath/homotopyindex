@@ -11,7 +11,7 @@ index:
   - divided power algebra
 ---
 
-# The Pontryagin algebra
+# $H_*(BA;\mathbb F_p)$ for finite abelian $A$
 
 ## Result
 
@@ -33,7 +33,7 @@ $$\begin{aligned}
 
 ### Explanation {.explanation}
 
-Both $x_i$ and $z_i$ are primitive under addition on each cyclic factor. Dualizing gives the [cyclic Pontryagin algebras](#reference/homology-bcp?at=bcp-hf-homology), and the Künneth isomorphism gives their graded tensor product.
+Both $x_i$ and $z_i$ are primitive under addition on each cyclic factor. Dualizing gives the [homology rings of the cyclic factors](#reference/homology-bcp?at=bcp-hf-homology), and the Künneth isomorphism gives their graded tensor product.
 
 ### The diagonal
 

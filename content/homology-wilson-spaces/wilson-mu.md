@@ -21,7 +21,7 @@ title: Polynomial generators for the spaces of $\mathrm{MU}$
 
 ## Result
 
-Write $W_{2k}=\Omega^\infty\Sigma^{2k}\mathrm{MU}$. For $k>0$ and $E$ a complex-oriented, homotopy commutative ring spectrum, the Pontryagin algebra of $W_{2k}$ under infinite loop addition is
+Write $W_{2k}=\Omega^\infty\Sigma^{2k}\mathrm{MU}$. For $k>0$ and $E$ a complex-oriented, homotopy commutative ring spectrum, we have
 $$
 E_*(W_{2k})\cong E_*[z_\lambda\mid \lambda\text{ a partition}],
 \qquad |z_\lambda|=2k+2|\lambda|,
@@ -44,7 +44,7 @@ with $|z_\lambda|=2|\lambda|$ and $|t|=0$.
 
 Wilson proved that the integral homology of the identity component is polynomial. To count the generators we can therefore work rationally, where this component splits as a product of Eilenberg–Mac Lane spaces. In degree $2k+2d>0$ we get one generator for each element of a basis of $\pi_{2d}\mathrm{MU}\otimes\mathbb Q$, hence one for each partition of $d$.
 
-Since both the integral homology and $\mathrm{MU}_*$ are concentrated in even degrees, the Atiyah–Hirzebruch spectral sequence for $\mathrm{MU}$-homology collapses. If we lift the integral generators to $\mathrm{MU}$-homology, their Pontryagin monomials form a basis over $\mathrm{MU}_*$ on the associated graded and hence in $\mathrm{MU}$-homology itself. By Ravenel and Wilson we can now extend scalars along the orientation $\mathrm{MU}_*\to E_*$, even when $E_*$ has odd classes.
+Since both the integral homology and $\mathrm{MU}_*$ are concentrated in even degrees, the Atiyah–Hirzebruch spectral sequence for $\mathrm{MU}$-homology collapses. If we lift the integral generators to $\mathrm{MU}$-homology, the monomials in these lifts form a basis over $\mathrm{MU}_*$ on the associated graded and hence in $\mathrm{MU}$-homology itself. By Ravenel and Wilson we can now extend scalars along the orientation $\mathrm{MU}_*\to E_*$, even when $E_*$ has odd classes.
 
 ### Example. The first few degrees of $W_2$
 

@@ -1,6 +1,6 @@
 ---
 title: 'E_*(BU) · Polynomial ring on the line classes b_i'
-display: 'The Pontryagin algebra $E_*(BU)$'
+display: '$E_*(BU)$'
 kind: Homology
 objects: [bu, cp, e-bu, ku-bu, ku-periodic]
 aliases:
@@ -62,7 +62,7 @@ index:
   - Kronecker pairing
 ---
 
-# The Pontryagin algebra $E_*(BU)$
+# $E_*(BU)$
 
 ## Result
 

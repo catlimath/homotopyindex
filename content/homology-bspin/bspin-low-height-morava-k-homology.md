@@ -44,7 +44,7 @@ index:
 
 ## Result
 
-Let $K=K(h)$ at $p=2$ with $h=1$ or $2$. Kitchloo and Laures compute the Pontryagin algebra for Whitney sum as
+Let $K=K(h)$ at $p=2$ with $h=1$ or $2$. Kitchloo and Laures obtain
 
 $$
 \begin{aligned}

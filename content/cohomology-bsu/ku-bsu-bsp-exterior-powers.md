@@ -44,7 +44,7 @@ t_i&\longmapsto\begin{cases}\bar t_i&i<n,\\0&i=n.\end{cases}
 
 ### Explanation {.explanation}
 
-In the [exterior power presentation for $BU(n)$](#reference/cohomology-bu?at=ku-bu-n-representation), $t_n=[\det V]-1$. For the orientation $u c_1^{\mathrm{KU}}(L)=[L]-1$ this is the determinant Euler class times the Bott unit $u$. The Gysin sequence gives the quotient.
+In the [exterior power presentation for $BU(n)$](#reference/cohomology-bu?at=ku-bu-n-representation), $t_n=[\det V]-1$. For the orientation $u c_1^{\mathrm{KU}}(L)=[L]-1$ we have $t_n=u\,c_1^{\mathrm{KU}}(\det V)$. The Gysin sequence gives the quotient.
 
 ## Sources
 

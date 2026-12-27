@@ -88,7 +88,7 @@ Stable cohomology restricts onto the factor $A_n$, so its annihilator in homolog
 
 ### Example. Stabilizing rank eight
 
-In $H_8(B\mathrm{Spin}(8);\mathbb F_2)$ the basis dual to $w_4^2,w_8,z_8$ maps to $x_8,x_4^2,0$, respectively, in the [stable Pontryagin algebra](#reference/homology-bspin?at=bspin-mod-two-homology).
+In $H_8(B\mathrm{Spin}(8);\mathbb F_2)$ the basis dual to $w_4^2,w_8,z_8$ maps to $x_8,x_4^2,0$, respectively, in [$H_*(B\mathrm{Spin};\mathbb F_2)$](#reference/homology-bspin?at=bspin-mod-two-homology).
 
 ### Example. The relation in rank ten
 

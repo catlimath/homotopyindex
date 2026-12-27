@@ -25,7 +25,7 @@ w_j&\longmapsto [m_{1j}]_{\mathbb G}(z_1)+_{\mathbb G}\cdots+_{\mathbb G}[m_{rj}
 
 ### Explanation {.explanation}
 
-The character $\psi_j\circ f$ classifies a tensor product of line bundles. Its Euler class is therefore the indicated sum in $\mathbb G$.
+The character $\psi_j\circ f$ classifies a tensor product of line bundles. Thus $(Bf)^*w_j$ is the indicated sum in $\mathbb G$.
 
 ### From group generators to characters
 
@@ -38,7 +38,7 @@ The image of the $i$th generator in the $j$th factor is killed by $p^{k_i}$, so 
 
 ### Example. Reduction and inclusion
 
-Let $z$ and $w$ be the Euler classes of the standard characters of $C_{p^2}$ and $C_p$, respectively. For reduction modulo $p$ and inclusion by multiplication by $p$, we have
+Write $z$ and $w$ for the restrictions of $t$ to $BC_{p^2}$ and $BC_p$, respectively. For reduction modulo $p$ and inclusion by multiplication by $p$, we have
 $$\begin{aligned}
 q\colon C_{p^2}&\twoheadrightarrow C_p,& (Bq)^*w&=[p]_{\mathbb G}(z),\\
 i\colon C_p&\hookrightarrow C_{p^2},& (Bi)^*z&=w.

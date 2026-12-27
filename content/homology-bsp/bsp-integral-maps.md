@@ -19,7 +19,7 @@ title: Integral and mod-$2$ homology maps from $B\mathrm{Sp}$
 
 ## Result
 
-For the tautological lines $L$ on $\mathbb{CP}^\infty$ and $\mathcal H$ on $\mathbb{HP}^\infty$, put $x=c_1(L)$ and $v=-c_2(\mathcal H)$, regarding $\mathcal H$ as a complex two-plane. Let $b_i$ and $a_i$ be the stabilized images of the classes dual to $x^i$ and $v^i$, respectively, with $b_0=a_0=1$. Quaternionification $h$ induces a surjection of integral Pontryagin rings, and the forgetful map $f$ induces an injection.
+For the tautological lines $L$ on $\mathbb{CP}^\infty$ and $\mathcal H$ on $\mathbb{HP}^\infty$, put $x=c_1(L)$ and $v=-c_2(\mathcal H)$, regarding $\mathcal H$ as a complex two-plane. Let $b_i$ and $a_i$ be the stabilized images of the classes dual to $x^i$ and $v^i$, respectively, with $b_0=a_0=1$. Quaternionification $h$ induces a surjection of integral homology rings, and the forgetful map $f$ induces an injection.
 
 $$
 \begin{aligned}

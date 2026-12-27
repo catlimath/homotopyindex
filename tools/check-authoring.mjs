@@ -3,7 +3,7 @@
 //   node tools/check-authoring.mjs [--keep]      (Node 24, no dependencies)
 //
 // Copies only the build inputs (build.mjs, template.html, root browser *.js/*.css,
-// README.md, examples/, tools/, content/, typography/) into a fresh OS temp directory and builds there.
+// README.md, LICENSE, examples/, tools/, content/, typography/) into a fresh OS temp directory and builds there.
 // Nothing in this checkout is written. Each build runs as a child process under
 // Node's permission model, so it can read and write only inside the copy and
 // cannot start subprocesses or background threads; a preloaded guard makes any network
@@ -45,7 +45,7 @@ function rootInputs(from) {
   return readdirSync(from, { withFileTypes: true })
     .filter((f) => f.isFile() && !junk(f.name))
     .map((f) => f.name)
-    .filter((name) => name === 'build.mjs' || name === 'template.html' || name === 'README.md' || /\.(js|css)$/.test(name))
+    .filter((name) => name === 'build.mjs' || name === 'template.html' || name === 'README.md' || name === 'LICENSE' || /\.(js|css)$/.test(name))
     .sort();
 }
 function copyInputs(from, to) {

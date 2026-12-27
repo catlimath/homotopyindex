@@ -19,7 +19,7 @@ index:
   - Frobenius
 ---
 
-# $K(n)_*K(\mathbb Z/2^r,n)$ · The top Pontryagin algebra
+# $K(n)_*K(\mathbb Z/2^r,n)$ at $p=2$
 
 ## Answer
 
@@ -27,11 +27,11 @@ All generators can be taken in degree zero over the periodic coefficients. For o
 
 ## Scope
 
-Let $X_r=K(\mathbb Z/2^r,n)$ with $n,r\ge1$. Use classical Honda $K$-theory at $p=2$ with $K(n)_*=\mathbb F_2[v_n^{\pm1}]$ and $D=|v_n|=2(2^n-1)$. Addition on $X_r$ induces the Pontryagin product.
+Let $X_r=K(\mathbb Z/2^r,n)$ with $n,r\ge1$. Use classical Honda $K$-theory at $p=2$ with $K(n)_*=\mathbb F_2[v_n^{\pm1}]$ and $D=|v_n|=2(2^n-1)$.
 
 ## Result
 
-The graded Pontryagin algebra is
+As graded $K(n)_*$-algebras we have
 $$\begin{aligned}
 K(n)_*X_r&\cong K(n)_*\otimes_{\mathbb F_2} A_r,\\
 A_r=K(n)_0X_r&\cong\begin{cases}
@@ -51,7 +51,7 @@ with pointwise product. Thus $h$ is $\mathbb F_2$-valued for odd $n$, while $h(-
 
 After two-periodification, the homology scheme at the top is Cartier dual to the $2^r$-torsion of the height-one formal group $H_n=\operatorname{Spf}K^0K(\mathbb Z,n+1)$. Here $K$ is the two-periodic Honda theory over $\mathbb F_2$. Geometrically the dual is the constant group $C_r$. To descend it, use the Dieudonné module of the height-$n$ Honda group over $\mathbb F_2$. The Honda formula $[2](x)=x^{2^n}$ identifies $[2]$ with the $n$th iterate of relative Frobenius. On the rank-$n$ covariant Dieudonné module this says $V^n=2$. Since $T^n-2$ is Eisenstein, it is the characteristic polynomial of $V$ over $\mathbb Q_2$, giving $\det V=2\epsilon$. The module of $H_n$ is the top exterior power, where $V$ acts by this determinant and $F$ by $\epsilon$. Thus the rank-one lattice agrees with that of the multiplicative formal group when $n$ is odd. When $n$ is even it is not isomorphic over $\mathbb F_2$, since Witt Frobenius there is the identity, but becomes isomorphic over $\mathbb F_4$ by rescaling with a unit on which Witt Frobenius acts by $-1$ (take $[a]-[a^2]$ for $a\in\mathbb F_4\setminus\mathbb F_2$). Consequently the character on the étale dual sends arithmetic Frobenius to $\epsilon$: in the nonsplit case it is the unique element of order two in $\mathbb Z_2^\times$. This sign occurs before reduction to level $2^r$, not as a scalar in $\mathbb F_2$.
 
-When $\epsilon=-1$ the fixed labels are $0,2^{r-1}$; each remaining pair $\{a,-a\}$ contributes one $\mathbb F_4$. The reduction and doubling of labels are Cartier dual to the inclusion and doubling on the cohomological torsion subgroups. Finally the classical [top cup ring](#reference/morava-k-finite-eilenberg-maclane-cohomology?at=kn-integral-eilenberg-maclane-bockstein-cohomology) is finite free over $K(n)^*$ on classes whose degrees are multiples of $D$. Duality gives the same support in homology. Adjoining $u$ with $u^{2^n-1}=v_n$, $|u|=2$, therefore does not change the degree-zero homology ring, and $v_n$ supplies every nonzero degree from degree zero.
+When $\epsilon=-1$ the fixed labels are $0,2^{r-1}$; each remaining pair $\{a,-a\}$ contributes one $\mathbb F_4$. The reduction and doubling of labels are Cartier dual to the inclusion and doubling on the cohomological torsion subgroups. Finally the classical [cohomology ring](#reference/morava-k-finite-eilenberg-maclane-cohomology?at=kn-integral-eilenberg-maclane-bockstein-cohomology) is finite free over $K(n)^*$ on classes whose degrees are multiples of $D$. Duality gives the same support in homology. Adjoining $u$ with $u^{2^n-1}=v_n$, $|u|=2$, therefore does not change the degree-zero homology ring, and $v_n$ supplies every nonzero degree from degree zero.
 
 ## Sources
 

@@ -41,7 +41,7 @@ The Pontryagin product of $\phi,\psi\in\operatorname{Hom}_R(A,R)$ is given by
 $$(\phi\psi)(h)=(\phi\otimes\psi)\bigl(h(z_1+_F z_2)\bigr),$$ {.computation}
 where $h\in A$, $z_1=z\otimes1$ and $z_2=1\otimes z$ in $A\otimes_R A$.
 
-For [uncompleted homology](#reference/homology-bcp?at=bcp-general-homology), use the kernel and cokernel of the Euler-class cap product.
+The [Gysin sequence for uncompleted homology](#reference/homology-bcp?at=bcp-general-homology) involves the kernel and cokernel of cap product with $[p^r]_F(t)$.
 
 ## Details
 

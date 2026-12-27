@@ -70,4 +70,4 @@ If $E$ is complex-oriented, the suspended unit on $\mathbb{CP}^1$ extends over $
 
 ## Sources
 
-- [Carlsson, Douglas, and Dundas · Higher topological cyclic homology and the Segal conjecture for tori (2011)](https://arxiv.org/pdf/0803.2745#page=12) — §3.2, p. 12 of the preprint. The cup algebra follows from the stable splitting and the coproduct from Lemma 3.1 by applying $E$-cohomology.
+- [Carlsson, Douglas, and Dundas · Higher topological cyclic homology and the Segal conjecture for tori (2011)](https://arxiv.org/pdf/0803.2745#page=12) — §3.2, p. 12 of the preprint. The cohomology ring follows from the stable splitting and the coproduct from Lemma 3.1 by applying $E$-cohomology.

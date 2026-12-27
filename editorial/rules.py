@@ -36,6 +36,9 @@ NOTATION = {
     'euler-class': (
         r'(?i:\beuler(?:[’\x27]s)?[\s‑–-]+class(?:es)?\b)',
         'For a complex line, give the first Chern class or the coordinate. What requires the Euler class terminology here?'),
+    'pontryagin-algebra': (
+        r'(?i:\bpontr[yji]agin[\s‑–-]+(?:hopf\s+)?(?:algebras?|rings?)\b)',
+        'Is this the usual name in the cited calculation? Prefer standard notation for the homology. Does the reader need to distinguish two products here?'),
     'local-name': (
         r'(?:\$|\\cong\b|\\simeq\b|[,;]|\\quad\b|\\qquad\b)\s*' + _SYMBOL +
         r'\s*(?::=|=|\\coloneqq)\s*(?!S\^0\b|L_0\b)'

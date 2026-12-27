@@ -1,5 +1,5 @@
 ---
-title: H_*(BSpin; F_2) · Polynomial Pontryagin ring
+title: Polynomial generators for $H_*(B\mathrm{Spin};\mathbb F_2)$
 kind: Homology
 browse: homology
 objects:
@@ -36,11 +36,11 @@ index:
   - indecomposables
 ---
 
-# Mod $2$ Pontryagin algebra of $B\mathrm{Spin}$
+# Polynomial generators for $H_*(B\mathrm{Spin};\mathbb F_2)$
 
 ## Result
 
-For the product induced by Whitney sum, the mod $2$ homology of $B\mathrm{Spin}$ is polynomial on classes $x_d$ in the same degrees $d$ as the cohomology generators.
+The polynomial generators $x_d$ have the same degrees as the cohomology generators.
 
 $$
 H_*(B\mathrm{Spin};\mathbb F_2)

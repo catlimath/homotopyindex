@@ -127,7 +127,7 @@ $$ {.primary}
 
 Here $\mathcal P$ and $\mathcal E$ consist of the polynomial and exterior generators described below for each summand. We can omit summands of order prime to $p$.
 
-Evaluating an operation on the universal class identifies it with a class in this algebra. Thus a basis for all operations is given by the ordered monomials in the generators, with each exterior generator occurring at most once. The dual basis describes the [Pontryagin algebra](#reference/homology-abelian-eilenberg-maclane?at=em-abelian-mod-p-dual).
+Evaluating an operation on the universal class identifies it with a class in this algebra. Thus a basis for all operations is given by the ordered monomials in the generators, with each exterior generator occurring at most once. The dual basis describes the [product in homology](#reference/homology-abelian-eilenberg-maclane?at=em-abelian-mod-p-dual).
 
 ## Details
 

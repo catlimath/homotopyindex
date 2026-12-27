@@ -52,7 +52,7 @@ $$K(n)_*K_*\cong\mathrm{FHR}\bigl(K(n)_*K_1\bigr),\qquad a_I=a_{(i_1)}\circ\cdot
 
 In $K(n)_*K_0=K(n)_*[\mathbb Z/p^j]$, $[0]$ is the $*$-unit and $[1]$ the $\circ$-unit.
 
-Let $a_m$ be dual to $z^m$ for the Euler class $z$ on $K_1=BC_{p^j}$. Then
+On $K_1=BC_{p^j}$, let $z$ be the first Chern class of the standard character and $a_m$ the class dual to $z^m$. Then
 $$|a_m|=2m,\qquad \psi(a_m)=\sum_{i=0}^m a_i\otimes a_{m-i},\qquad 0\le m<p^{nj}.$$
 For $a_{(m)}=a_{p^m}$ with $0\le m<nj$ we have
 $$a_{(m)}^{*p}=\begin{cases}0,& m<n-1,\\ v_n^{\,p^{m-n+1}}a_{(m-n+1)},& n-1\le m<nj.\end{cases}$$ {.computation}

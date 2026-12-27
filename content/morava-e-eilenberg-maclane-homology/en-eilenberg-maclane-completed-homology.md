@@ -28,7 +28,7 @@ index:
   - Hopf algebra
 ---
 
-# The Pontryagin algebra of $K(\mathbb Z/p^r,q)$
+# $E^\vee_*K(\mathbb Z/p^r,q)$
 
 ## Result
 
@@ -68,7 +68,7 @@ a_i a_j=\sum_k m_{ij}^k a_k
 
 ### Alternating characters
 
-Let $\mathbb G$ be the formal group of $E=E_n$, and let $D$ denote Cartier duality. For $q,r\ge1$, the Pontryagin algebra is the coordinate ring of the Cartier dual of the [cohomology scheme](#reference/morava-e-eilenberg-maclane-cohomology?at=en-eilenberg-maclane-cohomology),
+Let $\mathbb G$ be the formal group of $E=E_n$, and let $D$ denote Cartier duality. For $q,r\ge1$, $E^\vee_0 K(\mathbb Z/p^r,q)$ is the coordinate ring of the Cartier dual of the [cohomology scheme](#reference/morava-e-eilenberg-maclane-cohomology?at=en-eilenberg-maclane-cohomology),
 $$\operatorname{Spec}E^\vee_0K(\mathbb Z/p^r,q)
 \cong D(H_q[p^r])\cong\operatorname{Alt}^{(q)}_{\mathbb G[p^r]},\qquad H_q=\operatorname{Spf}E^0K(\mathbb Z,q+1).$$ {.computation}
 Here $\operatorname{Alt}^{(q)}_{\mathbb G[p^r]}$ parametrizes maps $a\colon \mathbb G[p^r]^q\to\mathbb G_m$ that are homomorphisms in each variable, with
@@ -83,7 +83,7 @@ with pointwise multiplication. The characteristic function of $j$ is dual to $T_
 
 ### Finite abelian coefficient groups
 
-Let $E=E_n$ at $p$, and let $A$ be finite abelian with $p$-primary subgroup $A_p=\bigoplus_i\mathbb Z/p^{r_i}$. For $q\ge1$, the inclusions $\iota_i\colon\mathbb Z/p^{r_i}\hookrightarrow A$ induce an isomorphism of Pontryagin algebras
+Let $E=E_n$ at $p$, and let $A$ be finite abelian with $p$-primary subgroup $A_p=\bigoplus_i\mathbb Z/p^{r_i}$. For $q\ge1$, the inclusions $\iota_i\colon\mathbb Z/p^{r_i}\hookrightarrow A$ induce an isomorphism of graded $E_*$-algebras
 $$\begin{aligned}
 \bigotimes_i E^\vee_*K(\mathbb Z/p^{r_i},q)&\xrightarrow{\sim} E^\vee_*K(A,q)\\
 \bigotimes_i b_i&\longmapsto\prod_i K(\iota_i,q)_*b_i.

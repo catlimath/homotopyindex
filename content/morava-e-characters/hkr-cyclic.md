@@ -1,5 +1,5 @@
 ---
-title: 'The Hopkins–Kuhn–Ravenel character of the Euler class of a faithful character of $C_p$'
+title: 'The Hopkins–Kuhn–Ravenel character of the coordinate on $BC_p$'
 group: 'Characters, transfers and change of height'
 keywords: HKR generalized character map cyclic group Euler class Morava E theory
 objects: [en, bcp]

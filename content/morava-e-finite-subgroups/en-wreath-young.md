@@ -50,7 +50,7 @@ Schlank–Stapleton identify the quotient with the ring of functions on subgroup
 
 ### Example. One letter
 
-For $m=1$, the subgroup $U$ is trivial and there are no block transfers. The formula reduces to the [Euler class presentation of $E^0(BA)$](#reference/morava-e-abelian?at=en-abelian-ring).
+For $m=1$, the subgroup $U$ is trivial and there are no block transfers. The formula reduces to the [presentation of $E^0(BA)$](#reference/morava-e-abelian?at=en-abelian-ring).
 
 ### Example. The dihedral group of order eight
 

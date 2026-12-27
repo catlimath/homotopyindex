@@ -77,7 +77,7 @@ $$
 H_*(\mathrm{KU};R)\cong
 H_*(\mathbb{CP}^\infty;R)[b_1^{-1}].
 $$
-In the Pontryagin ring $b_1^n=n!\,b_n$. Over the integers, $b_n b_1^{-n}$ therefore inverts $n!$, and every $b_n$ becomes $b_1^n/n!$. Over $\mathbb F_p$, inverting $b_1$ kills the ring since $b_1^p=0$.
+We have $b_1^n=n!\,b_n$. Over the integers, $b_n b_1^{-n}$ therefore inverts $n!$, and every $b_n$ becomes $b_1^n/n!$. Over $\mathbb F_p$, inverting $b_1$ kills the ring since $b_1^p=0$.
 
 ## Sources
 

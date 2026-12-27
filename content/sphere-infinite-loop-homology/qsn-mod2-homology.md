@@ -24,10 +24,10 @@ index:
   - admissible monomials
   - excess
   - instability condition
-title: The Pontryagin algebra for $n>0$
+title: $H_*(QS^n;\mathbb F_p)$ for $n>0$
 ---
 
-# The Pontryagin algebra for $n>0$
+# $H_*(QS^n;\mathbb F_p)$ for $n>0$
 
 ## Result
 

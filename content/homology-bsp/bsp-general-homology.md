@@ -37,7 +37,7 @@ index:
   - Kronecker pairing
 ---
 
-# Pontryagin ring and finite ranks
+# $E_*(B\mathrm{Sp})$ and $E_*(B\mathrm{Sp}(n))$
 
 ## Result
 

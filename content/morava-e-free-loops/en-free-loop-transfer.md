@@ -61,7 +61,7 @@ $$I_h=\sum_{H<A}\operatorname{im}\left(
 E^0(\mathcal L^h BH)\xrightarrow{\operatorname{Tr}_{\mathcal L^h Bi_H}} E^0(\mathcal L^h BA)\right),$$
 where $i_H\colon H\hookrightarrow A$ is the inclusion of a proper subgroup.
 
-Fix a faithful character $\chi\colon C_p\to S^1$ and a degree-zero coordinate on the formal group of $E$. Write $e(\lambda)$ for the Euler class of $\chi\circ\lambda$ and $\langle p\rangle_E(t)=[p]_E(t)/t$. Then
+Fix a faithful character $\chi\colon C_p\to S^1$ and a degree-zero coordinate $t$ on the formal group of $E$. Put $e(\lambda)=(B(\chi\circ\lambda))^*t$ and $\langle p\rangle_E(t)=[p]_E(t)/t$. Then
 $$\begin{aligned}
 E^0(\mathcal L^h BA)/I_h&\cong\prod_{f\in\operatorname{Hom}_{\mathrm{cts}}(\mathbb Z_p^h,A)}Q_f,\\
 Q_f&=\frac{E^0(BA)}{\left(\langle p\rangle_E(e(\lambda))\;\middle|\;
@@ -75,7 +75,7 @@ Transfers compose, so it suffices to consider maximal subgroups $\ker\lambda$. A
 
 ### Example. Cyclic groups
 
-Let $A=C_{p^k}$ with $k\ge1$, and let $z$ be the degree-zero Euler class of a faithful character of $A$. The $p^{kh}$ components of the transfer quotient are
+For $k\ge1$, take $A=C_{p^k}\subset S^1$ and let $z$ be the restriction of $t$ to $BA$. The $p^{kh}$ components of the transfer quotient are
 $$\begin{array}{c|c|c|c}
  f&\text{multiplicity}& Q_f &\operatorname{rank}_{E_0}Q_f\\ \hline
  \operatorname{im} f\subseteq pA&p^{(k-1)h}& E_0[[z]]/(\langle p\rangle_E([p^{k-1}]_E(z)))&p^{n(k-1)}(p^n-1)\\
@@ -130,5 +130,5 @@ Since $[A:H]$ is a unit in $L(E_0)$, the factor indexed by $\alpha$ survives pre
 ## Sources
 
 - [Huan–Stapleton · Level structures on $p$-divisible groups from the Morava $E$-theory of abelian groups (2023)](https://arxiv.org/pdf/2001.10075v2) — Proposition 3.6, p. 7, Definition 4.1, Remark 4.2, pp. 8–9; componentwise transfer and Lemma 4.3, p. 9; Theorem 5.2, pp. 10–11, and the last paragraph of the proof of Theorem 7.1, p. 16. Examples 6.1–6.2 and 6.7, pp. 12–13, give cyclic monodromy; Proposition 6.10, p. 14, gives the component factorization for a chosen direct summand.
-- [Ando–Hopkins–Strickland · The sigma orientation is an $H_\infty$ map](https://arxiv.org/pdf/math/0204053) — (7.1)–(7.2), Proposition 7.3, and the proof of Proposition 7.5, pp. 21–22: degree-zero Euler coordinates and the cyclic transfer at each maximal kernel.
+- [Ando–Hopkins–Strickland · The sigma orientation is an $H_\infty$ map](https://arxiv.org/pdf/math/0204053) — (7.1)–(7.2), Proposition 7.3, and the proof of Proposition 7.5, pp. 21–22: degree-zero coordinates and the cyclic transfer at each maximal kernel.
 - [Hopkins–Kuhn–Ravenel, Generalized group characters and complex oriented cohomology theories](https://www.sas.rochester.edu/mth/sites/doug-ravenel/mypapers/hkr.pdf) — §1.3 and Theorem D, p. 558; proof in §6.5, pp. 586–588.

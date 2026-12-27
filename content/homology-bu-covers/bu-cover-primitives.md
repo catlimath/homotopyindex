@@ -7,7 +7,7 @@ related:
   - bu-cover-divisibility
   - bu-general-homology
   - bu-six-homology
-crossReferenceTitle: The rational Pontryagin algebra of $BU\langle2k\rangle$
+crossReferenceTitle: Rational homology of $BU\langle2k\rangle$
 names:
   - name: image of bottom class of BU<2k> in BU homology
     heading: The bottom integral class at every stage
@@ -27,7 +27,7 @@ title: Integral homology through $BU\langle6\rangle$ and rational homology at ev
 
 ## Result
 
-At each prime $p$ the Pontryagin algebra of the $5$-connected cover is
+For each prime $p$ we have
 
 $$
 \begin{aligned}

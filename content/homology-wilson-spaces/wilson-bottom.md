@@ -24,7 +24,7 @@ $$
 S^{2k}\longrightarrow W_{h,2k}=\Omega^\infty\Sigma^{2k}\mathrm{BP}\langle h\rangle.
 $$
 
-With $n\ge1$ in Morava $K$-theory, the $p$th Pontryagin power satisfies
+For $n\ge1$, the $p$th power of $u$ satisfies
 $$
 \begin{aligned}
 u^{*p}=0\text{ in } K(n)_*(W_{h,2k})

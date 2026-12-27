@@ -60,6 +60,8 @@ Name the theory in compounds by its symbol, e.g. $K(n)$-homology and $\mathrm{KU
 
 Use $E_*(X)$, $E^*(X)$, $E_*=\pi_*E$, and $E_0$. Show the periodicity power when changing degrees. Prefer $E_*\{\beta_0,\beta_1,\ldots\}$ for a basis. Keep established generators, $[\mathbb{CP}^n]$, $BU\times\mathbb Z$, and Eilenberg–MacLane. Avoid aliases for short expressions.
 
+Follow the terminology customary for the particular calculation. If the product is clear from context, leave it implicit. In a Hopf ring calculation, distinguish $*$ from $\circ$ when both occur.
+
 For a complex line bundle, use its first Chern class. If the calculation uses a degree-zero coordinate, name the coordinate and its pullback. In a map of presented rings, a row such as $R_r\to R_s$ still leaves the reader to reconstruct both rings. Show the presentations on that row. If the notation check flags an expression you would keep, explain what the reader gains from it in the page notes.
 
 ## Spectra

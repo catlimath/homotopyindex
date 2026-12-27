@@ -21,7 +21,7 @@ At an odd prime $p$, let $3\le q\le n+1$ and take the homogeneous Ravenel–Wils
 
 ## Result
 
-Let $\langle\delta_I,x^J\rangle=\delta_{IJ}$ for monomials in the completed cup ring. Put $T(S)=(s_2-s_1,\ldots,s_{q-2}-s_1,n-s_1)$. Multiplication by $p$ on the fundamental class induces
+Let $\langle\delta_I,x^J\rangle=\delta_{IJ}$ for monomials in the completed cohomology ring. Put $T(S)=(s_2-s_1,\ldots,s_{q-2}-s_1,n-s_1)$. Multiplication by $p$ on the fundamental class induces
 $$\begin{aligned}
 K(n)_*K(\mathbb Z,q)&\xrightarrow{[p]_*}K(n)_*K(\mathbb Z,q),\\
 \delta_I&\longmapsto\sum_J\left([x^I]\prod_S\left((-1)^q v_n x_{T(S)}^{p^{s_1}}\right)^{J_S}\right)\delta_J.

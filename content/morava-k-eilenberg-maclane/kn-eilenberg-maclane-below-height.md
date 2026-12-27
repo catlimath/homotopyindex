@@ -34,7 +34,7 @@ index:
 
 ## Answer
 
-At odd primes the Pontryagin algebra is truncated polynomial below height $n$, has one primitive generator at $q=n$, and consists only of coefficients above the height.
+At odd primes the algebra is truncated polynomial below height $n$, has one primitive generator at $q=n$, and consists only of coefficients above the height.
 
 ## Scope
 
@@ -42,7 +42,7 @@ Fix an odd prime $p$ and $n,q\ge1$. Use the Ravenel–Wilson orientation, with $
 
 ## Result
 
-For $I=(i_1,\ldots,i_q)$ put $\rho(I)=\min\{s\ge1:n-s\notin I\}$. The Pontryagin algebra is
+For $I=(i_1,\ldots,i_q)$ put $\rho(I)=\min\{s\ge1:n-s\notin I\}$. Then
 $$K(n)_*K(\mathbb Z/p,q)\cong
 \begin{cases}
 \displaystyle\bigotimes_{0<i_1<\cdots<i_q<n}K(n)_*[a_I]/(a_I^{p^{\rho(I)}}),&q<n,\\[6pt]
@@ -52,7 +52,7 @@ K(n)_*,&q>n.
 At $q=n$ the single generator has index $I=(0,1,\ldots,n-1)$ and is primitive. In all cases the tensor products and ranks are over $K(n)_*$.
 $$|a_I|=2\sum_{k=1}^q p^{i_k},\qquad \operatorname{rank}_{K(n)_*}K(n)_*K(\mathbb Z/p,q)=p^{\binom nq}.$$
 
-Let $z$ be the Euler class of the standard character of $C_p$. In [$K(n)_*(BC_p)$](#reference/homology-bcp?at=bcp-kn-homology) let $a_m$ be dual to $z^m$ for $0\le m<p^n$. The ordinary cup product induces the circle pairing, and
+Let $z$ be the first Chern class of the standard character of $C_p$. In [$K(n)_*(BC_p)$](#reference/homology-bcp?at=bcp-kn-homology) let $a_m$ be dual to $z^m$ for $0\le m<p^n$. The ordinary cup product induces the circle pairing, and
 $$a_I=a_{p^{i_1}}\circ\cdots\circ a_{p^{i_q}},\qquad a_{(i)}=a_{p^i},\qquad a_0=1.$$
 
 ## Details
@@ -73,7 +73,7 @@ The sole generator $a_{(1,2)}$ has degree $2(p+p^2)$. Its [$p^2$th power](#refer
 
 ## Coverage
 
-Full Pontryagin algebra and a diagonal coproduct formula in circle products at odd primes. The formula does not expand the coproduct into the polynomial monomial basis.
+Algebra presentation and a diagonal coproduct formula in circle products at odd primes. The formula does not expand the coproduct into the polynomial monomial basis.
 
 ## Sources
 

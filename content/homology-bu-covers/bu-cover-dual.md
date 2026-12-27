@@ -20,7 +20,7 @@ title: The mod-$p$ homology Hopf algebra
 
 ## Result
 
-For the $(2k-1)$-connected cover $s_k:X_k=BU\langle 2k\rangle\to BU$, $k\ge1$, put $I_k=\ker s_k^*$ in mod-$p$ cohomology. Dualizing Singer's decomposition degree by degree gives the Pontryagin Hopf algebra
+For the $(2k-1)$-connected cover $s_k:X_k=BU\langle 2k\rangle\to BU$, $k\ge1$, put $I_k=\ker s_k^*$ in mod-$p$ cohomology. Dualizing Singer's decomposition degree by degree gives the Hopf algebra
 
 $$
 H_*(X_k;\mathbb F_p)
