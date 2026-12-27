@@ -29,7 +29,7 @@ title: The Wilson range for $\mathrm{BP}\langle h\rangle$
 
 ## Result
 
-At a prime $p$, write $W_{h,2k}=\Omega^\infty\Sigma^{2k}\mathrm{BP}\langle h\rangle$ and $\nu(h)=1+p+\cdots+p^h$ for $h\ge0$. For a $p$-local, complex-oriented, homotopy commutative ring spectrum $E$, the Pontryagin algebra under infinite loop addition is
+At a prime $p$, write $W_{h,2k}=\Omega^\infty\Sigma^{2k}\mathrm{BP}\langle h\rangle$ and $\nu(h)=1+p+\cdots+p^h$ for $h\ge0$. For a $p$-local, complex-oriented, homotopy commutative ring spectrum $E$, we have
 $$
 \begin{aligned}
 E_*(W_{h,2k})&\cong E_*[z_R\mid R\in\mathbb Z_{\ge0}^h]
@@ -45,7 +45,7 @@ Thus $z_R$ has the degree of $v_1^{r_1}\cdots v_h^{r_h}$ shifted up by $2k$, wit
 
 ### At $k=\nu(h)$ {.paragraph}
 
-Ordinary $\mathbb Z_{(p)}$-cohomology is still polynomial on generators in the displayed degrees. Its graded dual, ordinary homology, is free and concentrated in even degrees, but the Pontryagin algebra is no longer polynomial. The monomials in the $z_R$ still give the degrees of an $E_*$-basis of $E_*(W_{h,2k})$. The [Hopf ring quotient](#reference/homology-wilson-spaces?at=wilson-hopf-ring) determines the products.
+Ordinary $\mathbb Z_{(p)}$-cohomology is still polynomial on generators in the displayed degrees. Its graded dual, ordinary homology, is free and concentrated in even degrees, but the homology ring is no longer polynomial. The monomials in the $z_R$ still give the degrees of an $E_*$-basis of $E_*(W_{h,2k})$. The [Hopf ring quotient](#reference/homology-wilson-spaces?at=wilson-hopf-ring) determines the products.
 
 Chatham, Hahn, and Yuan write $W_h$ for $W_{h,2\nu(h)}$. In their notation $W_0$ is $\mathbb{CP}^\infty_{(p)}$, whereas in the [calculation for $\mathrm{MU}$](#reference/homology-wilson-spaces?at=wilson-mu) we used $W_0$ for $\Omega^\infty\mathrm{MU}$.
 

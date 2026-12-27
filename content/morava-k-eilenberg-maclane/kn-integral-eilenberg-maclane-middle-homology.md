@@ -1,5 +1,5 @@
 ---
-title: 'Pontryagin algebra of $K(\mathbb Z,q)$ in $K(n)$-homology below the top dimension'
+title: '$K(n)$-homology of $K(\mathbb Z,q)$ for $2\le q\le n$'
 kind: Homology
 objects: [kn, em-spaces]
 aliases:
@@ -27,19 +27,19 @@ index:
 
 ## Answer
 
-At odd primes the Pontryagin algebra is a tensor product of $\binom{n-1}{q-1}$ factors. Each has a class of $p$th power zero and an infinite sequence of successive $p$th roots, up to powers of $v_n$. At $p=2$, the Bocksteins identify the algebra with a direct limit of finite cyclic levels; no root presentation at $p=2$ is asserted here.
+At odd primes the algebra is a tensor product of $\binom{n-1}{q-1}$ factors. Each has a class of $p$th power zero and an infinite sequence of successive $p$th roots, up to powers of $v_n$. At $p=2$, the Bocksteins identify the algebra with a direct limit of finite cyclic levels; no root presentation at $p=2$ is asserted here.
 
 ## Scope
 
-Let $n\ge2$ and $2\le q\le n$. The product is induced by addition on $K(\mathbb Z,q)$. Write $K(n)_*=\mathbb F_p[v_n^{\pm1}]$ with $|v_n|=2(p^n-1)$.
+Let $n\ge2$ and $2\le q\le n$. Write $K(n)_*=\mathbb F_p[v_n^{\pm1}]$ with $|v_n|=2(p^n-1)$.
 
 ## Result
 
 At every prime, including $2$, the integral Bocksteins give
 $$\varinjlim_r K(n)_*K(\mathbb Z/p^r,q-1)\ \xrightarrow{\ \cong\ }\ K(n)_*K(\mathbb Z,q).$$ {.primary}
-The transition on coefficients sends $a\bmod p^r$ to $pa\bmod p^{r+1}$. For the finite levels at $p=2$ see the [two-primary Pontryagin calculation](#reference/morava-k-eilenberg-maclane?at=kn-two-middle-pontryagin). The [integral cup calculation](#reference/morava-k-finite-eilenberg-maclane-cohomology?at=kn-integral-eilenberg-maclane-cohomology) gives the underlying groups in one degree at every prime.
+The transition on coefficients sends $a\bmod p^r$ to $pa\bmod p^{r+1}$. For the finite levels at $p=2$ see the [calculation for $K(\mathbb Z/2^r,q-1)$](#reference/morava-k-eilenberg-maclane?at=kn-two-middle-pontryagin). The [cohomology of $K(\mathbb Z,q)$](#reference/morava-k-finite-eilenberg-maclane-cohomology?at=kn-integral-eilenberg-maclane-cohomology) gives the underlying groups in one degree at every prime.
 
-**Odd primes.** For each $(q-1)$-element subset $S\subseteq\{0,\ldots,n-2\}$ take generators $t_{S,j}$ for $j\ge0$. Write $[a]_n$ for the residue of $a$ in $\{0,\ldots,n-1\}$. The graded Pontryagin algebra satisfies
+**Odd primes.** For each $(q-1)$-element subset $S\subseteq\{0,\ldots,n-2\}$ take generators $t_{S,j}$ for $j\ge0$. Write $[a]_n$ for the residue of $a$ in $\{0,\ldots,n-1\}$. As graded $K(n)_*$-algebras we have
 $$\begin{aligned}
 |t_{S,j}|&=2\sum_{s\in S}p^{[s-j]_n},\\
 K(n)_*K(\mathbb Z,q)&\cong\bigotimes_S K(n)_*[t_{S,0},t_{S,1},\ldots]/\big(t_{S,0}^p,\ t_{S,j}^p-v_n^{\epsilon_{S,j}}t_{S,j-1}:j\ge1\big),\\
@@ -56,7 +56,7 @@ $$t_0^3=0,\qquad t_1^3=v_3t_0,\qquad t_2^3=v_3t_1,\qquad t_3^3=t_2,\qquad |v_3|=
 
 ### Choosing the classes at odd primes {.explanation}
 
-For $S=\{s_1<\cdots<s_{q-1}\}$, the bottom class $t_{S,0}$ is the integral Bockstein image of $a_{(s_1)}\circ\cdots\circ a_{(s_{q-1})}$ from $K(\mathbb Z/p,q-1)$. Here $a_{(s)}\in K(n)_{2p^s}B(\mathbb Z/p)$ is dual to the $p^s$th power of the degree-two Euler class; the circle product is induced by ordinary cup product. With $v_n=1$, choose successive roots $t_{S,j}^p=t_{S,j-1}$ as in Ravenel–Wilson. To restore the integer grading, $p|t_{S,j}|-|t_{S,j-1}|$ is $|v_n|$ if a residue crosses from $n-1$ to $0$, and zero otherwise.
+For $S=\{s_1<\cdots<s_{q-1}\}$, the bottom class $t_{S,0}$ is the integral Bockstein image of $a_{(s_1)}\circ\cdots\circ a_{(s_{q-1})}$ from $K(\mathbb Z/p,q-1)$. Here $a_{(s)}\in K(n)_{2p^s}B(\mathbb Z/p)$ is dual to the $p^s$th power of the first Chern class of the standard character; the circle product is induced by ordinary cup product. With $v_n=1$, choose successive roots $t_{S,j}^p=t_{S,j-1}$ as in Ravenel–Wilson. To restore the integer grading, $p|t_{S,j}|-|t_{S,j-1}|$ is $|v_n|$ if a residue crosses from $n-1$ to $0$, and zero otherwise.
 
 ## Sources
 

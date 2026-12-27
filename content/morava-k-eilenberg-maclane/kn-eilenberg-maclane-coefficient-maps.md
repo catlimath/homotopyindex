@@ -39,7 +39,7 @@ Odd $p$, $1\le n<\infty$, $j\ge1$, $1\le q$; $K(n)_*=\mathbb F_p[v_n^{\pm1}]$, $
 
 Consider the coefficient maps
 $$\mathbb Z/p^{j+1}\xrightarrow{\beta\,=\,\mathrm{red}}\mathbb Z/p^j,\qquad \mathbb Z/p^j\xrightarrow{\alpha\,=\,p}\mathbb Z/p^{j+1}.$$
-At level $r$, let $a_{(i)}$ be dual to the $p^i$th power of the Euler class on $BC_{p^r}$, with $0\le i<nr$. On circle products $a_I=a_{(i_1)}\circ\cdots\circ a_{(i_q)}$ the induced maps are
+At level $r$, let $z\in K(n)^2(BC_{p^r})$ be the first Chern class of the standard character and let $a_{(i)}$ be dual to $z^{p^i}$, with $0\le i<nr$. On circle products $a_I=a_{(i_1)}\circ\cdots\circ a_{(i_q)}$ the induced maps are
 $$\begin{aligned}
 \beta_*\colon K(n)_*K(\mathbb Z/p^{j+1},q)&\longrightarrow K(n)_*K(\mathbb Z/p^{j},q)\\
 a_I&\longmapsto\begin{cases}0,&\text{some } i_k<n,\\ v_n^{\sum_{s=1}^q p^{i_s-n}}\,a_{(i_1-n,\ldots,i_q-n)},&\text{all } i_k\ge n,\end{cases}

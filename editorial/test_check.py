@@ -40,6 +40,9 @@ class Checks(unittest.TestCase):
     def test_notation_decisions(self):
         for route in ('--computation','--construction'):
             for issue,phrase in [
+                    ('pontryagin-algebra','The Pontryagin algebra'),
+                    ('pontryagin-algebra','Pontrjagin rings'),
+                    ('pontryagin-algebra','the Pontryagin Hopf algebra'),
                     ('euler-class','Euler classes of characters'),
                     ('euler-class','the Euler-class relation'),
                     ('local-name',r'$E^*(BC_{p^j})\cong R_j=E^*[[z_j]]/([p^j]_F(z_j))$'),
@@ -61,6 +64,8 @@ class Checks(unittest.TestCase):
         self.rec['sources']=[dict(label='Euler classes of vector bundles')]
         self.rec['aliases']+=['Euler class']
         self.rec['result']=r'Let $E=E_n$. The first Chern class is $z$. $$\begin{aligned}E^0(X)&\to E^0(Y)\\ E_0[[z]]/(f)&\to E_0[[z]]/(g)\\ z&\mapsto z\end{aligned}$$'
+        self.assertEqual(self.build('--strict')[0],0)
+        self.rec['result']='The Pontryagin product, Pontryagin classes and Pontryagin duality.'
         self.assertEqual(self.build('--strict')[0],0)
         for phrase in ('Morava K homology',r'Morava $\mathrm{K}$‑homology',r'Morava $K$-homology'):
             self.rec['result']=phrase

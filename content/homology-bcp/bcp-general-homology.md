@@ -52,7 +52,7 @@ This leaves an extension problem when both ends are nonzero. If cap product with
 
 ### Explanation {.explanation}
 
-The circle bundle of $L^{\otimes p^r}$ over $\mathbb{CP}^\infty$ has total space homotopy equivalent to $BC_{p^r}$. Its Euler class is $[p^r]_F(t)$. The Thom isomorphism gives the Gysin sequence
+The circle bundle of $L^{\otimes p^r}$ over $\mathbb{CP}^\infty$ has total space homotopy equivalent to $BC_{p^r}$. The first Chern class of $L^{\otimes p^r}$ is $[p^r]_F(t)$. The Thom isomorphism gives the Gysin sequence
 $$\small \cdots\to E_{q+1}(\mathbb{CP}^\infty)\xrightarrow{[p^r]_F(t)\frown-}E_{q-1}(\mathbb{CP}^\infty)\to E_q(BC_{p^r})\to E_q(\mathbb{CP}^\infty)\xrightarrow{[p^r]_F(t)\frown-}E_{q-2}(\mathbb{CP}^\infty)\to\cdots .$$
 Capping $\beta_i$ with $t^j$ gives $\beta_{i-j}$ for $j\le i$ and zero otherwise. If $E_*$ is even, then $E_*(\mathbb{CP}^\infty)$ is even, so one end of the short exact sequence vanishes in each degree.
 

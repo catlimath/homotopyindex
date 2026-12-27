@@ -22,7 +22,7 @@ index:
 
 ## Result
 
-Let $X$ be an $E_\infty$ space and $x\in H_d(X;\mathbb F_p)$. For $s\ge0$, the upper-indexed operations satisfy the following formulas, with powers taken in the Pontryagin ring.
+Let $X$ be an $E_\infty$ space and $x\in H_d(X;\mathbb F_p)$. For $s\ge0$, the upper-indexed operations satisfy
 $$\begin{array}{lll}
 p=2&Q^s\colon H_d(X;\mathbb F_2)\longrightarrow H_{d+s}(X;\mathbb F_2)&
 Q^sx=\begin{cases}0&s<d,\\x^2&s=d,\end{cases}\\[6pt]

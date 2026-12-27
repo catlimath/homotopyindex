@@ -34,7 +34,7 @@ title: Pontryagin product and diagonal on a torus
 
 Let $E$ be a homotopy commutative ring spectrum. Orient $S^1$ counterclockwise and let $s\in E_1(S^1)$ be the unique class of augmentation zero mapping to the suspension of $1\in E_0$ in $\widetilde E_1(S^1)$. Write $s_i$ for its image under the $i$th coordinate inclusion in $T^r=(S^1)^r$.
 
-For complex-oriented $E$, as in ordinary homology, the Pontryagin algebra is the exterior algebra
+For complex-oriented $E$, as in ordinary homology, we have
 
 $$
 E_*(T^r)\cong\Lambda_{E_*}(s_1,\ldots,s_r),\qquad |s_i|=1.
@@ -65,7 +65,7 @@ Since $2\eta=0$, we have $\eta_E=0$ whenever $2$ is invertible. For complex-orie
 
 ### Example. A torus action
 
-A left action $\alpha\colon T^r\times X\to X$ makes $E_*(X)$ a module over the Pontryagin algebra. Thus the degree-one operators $D_i(y)=\alpha_*(s_i\otimes y)$ satisfy
+A left action $\alpha\colon T^r\times X\to X$ makes $E_*(X)$ a module over $E_*(T^r)$. Thus the degree-one operators $D_i(y)=\alpha_*(s_i\otimes y)$ satisfy
 
 $$
 D_i^2=\eta_E D_i,\qquad D_iD_j=-D_jD_i\quad(i\ne j).

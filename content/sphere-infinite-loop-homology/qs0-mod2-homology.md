@@ -61,7 +61,7 @@ $$
 
 ### Explanation {.explanation}
 
-Group completion inverts $[1]$ in the Pontryagin algebra, giving the group ring $\mathbb F_p[\mathbb Z]$ in degree zero. Each $Q^s$ multiplies the component index by $p$, while $\beta$ leaves it unchanged.
+Group completion inverts $[1]$ in the homology ring, giving the group ring $\mathbb F_p[\mathbb Z]$ in degree zero. Each $Q^s$ multiplies the component index by $p$, while $\beta$ leaves it unchanged.
 
 At $p=2$ the Cartan formula applied to $\Delta[1]=[1]\otimes[1]$ gives $\Delta Q^s[1]=\sum_{i+j=s} Q^i[1]\otimes Q^j[1]$. Translating both factors by $[-2]$ gives the formula for $\Delta x_s$, since $Q^0[1]=[2]$.
 

@@ -35,5 +35,5 @@ Adding a trivial line sets the last Chern root to zero. Since the transition map
 
 ## Sources
 
-- [Hutchinson–Marsh–Strickland · Chromatic (co)homology of finite general linear groups (2022)](https://arxiv.org/abs/1907.04970v2) — Theorem 1.1: finite-rank cup rings and vanishing in odd degrees; Definitions 5.14 and 5.16, Proposition 5.17, and Remark 11.2: Chern roots and the Frobenius $q$-series.
+- [Hutchinson–Marsh–Strickland · Chromatic (co)homology of finite general linear groups (2022)](https://arxiv.org/abs/1907.04970v2) — Theorem 1.1: cohomology rings in finite rank and vanishing in odd degrees; Definitions 5.14 and 5.16, Proposition 5.17, and Remark 11.2: Chern roots and the Frobenius $q$-series.
 - [Adams · Stable Homotopy and Generalised Homology (1974)](https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/Adams-SHGH-latex2.pdf) — Part III, Proposition 8.1: the Milnor exact sequence, applied to the union of the classifying spaces of the finite-rank groups.

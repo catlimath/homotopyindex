@@ -42,7 +42,7 @@ Let $p$ be odd and $n,j,q\ge1$. Write $K(n)_*=\mathbb F_p[v_n^{\pm1}]$ with $|v_
 
 ## Result
 
-For $0\le i_1<\cdots<i_q<nj$ let $a_{(i)}$ be dual to the $p^i$th power of the Euler class on $BC_{p^j}$. The circle product $a_I=a_{(i_1)}\circ\cdots\circ a_{(i_q)}$ in $K(n)_*K(\mathbb Z/p^j,q)$ has Pontryagin power
+Let $z\in K(n)^2(BC_{p^j})$ be the first Chern class of the standard character and let $a_{(i)}$ be dual to $z^{p^i}$ for $0\le i<nj$. Write $*$ for the product induced by addition. For $0\le i_1<\cdots<i_q<nj$ the circle product $a_I=a_{(i_1)}\circ\cdots\circ a_{(i_q)}$ in $K(n)_*K(\mathbb Z/p^j,q)$ satisfies
 $$a_I^{*p}=\begin{cases}0,& i_q<n-1,\\ v_n^{\,p^{\,i_q-n+1}}\;a_{(i_1+1)}\circ\cdots\circ a_{(i_{q-1}+1)}\circ a_{(i_q-n+1)},& i_q\ge n-1.\end{cases}$$ {.primary}
 For $j=1$ this simplifies to
 $$a_I^{*p}=\begin{cases}(-1)^{q-1}v_n\,a_{(0,\,i_1+1,\,\ldots,\,i_{q-1}+1)},& i_q=n-1,\\ 0,& i_q<n-1.\end{cases}$$ {.computation}
@@ -60,7 +60,7 @@ The generator $a_{(0,1)}$ has degree $2(1+p)$ and $a_{(0,1)}^{*p}=-v_2a_{(0,1)}$
 
 ### Example. $K(3)_*K(\mathbb Z/p,2)$
 
-The generator $a_{(1,2)}$ has degree $2(p+p^2)$. Its successive Pontryagin powers are
+The generator $a_{(1,2)}$ has degree $2(p+p^2)$. Its successive $p$th powers are
 $$a_{(1,2)}^{*p}=-v_3a_{(0,2)},\qquad a_{(1,2)}^{*p^2}=v_3^{p+1}a_{(0,1)},\qquad a_{(1,2)}^{*p^3}=0.$$
 
 ### Example. $K(2)_*K(\mathbb Z/p^2,2)$

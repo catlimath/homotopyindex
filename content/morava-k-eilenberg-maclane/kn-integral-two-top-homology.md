@@ -27,15 +27,15 @@ index:
 
 ## Answer
 
-At odd height the degree-zero Pontryagin ring consists of locally constant $\mathbb F_2$-valued functions on $\mathbb Z_2$. At even height the functions take values in $\mathbb F_4$ and satisfy $h(-a)=h(a)^2$. The Bockstein includes the functions that depend only on $a$ modulo $2^r$.
+At odd height the degree-zero homology ring consists of locally constant $\mathbb F_2$-valued functions on $\mathbb Z_2$. At even height the functions take values in $\mathbb F_4$ and satisfy $h(-a)=h(a)^2$. The Bockstein includes the functions that depend only on $a$ modulo $2^r$.
 
 ## Scope
 
-Take $p=2$ and $n\ge1$. Use the classical Honda theory in homology grading, $K(n)_*=\mathbb F_2[v_n^{\pm1}]$ and $|v_n|=D=2(2^n-1)$. The homology is unreduced; the Pontryagin product is induced by addition of integral cohomology classes. Here $\mathbb Z_2$ denotes the $2$-adic integers.
+Take $p=2$ and $n\ge1$. Use the classical Honda theory in homology grading, $K(n)_*=\mathbb F_2[v_n^{\pm1}]$ and $|v_n|=D=2(2^n-1)$. The homology is unreduced. Here $\mathbb Z_2$ denotes the $2$-adic integers.
 
 ## Result
 
-Put $Y=K(\mathbb Z,n+1)$ and $\epsilon=(-1)^{n-1}$. Choose compatible labels on the geometric points in the [finite Pontryagin rings](#reference/morava-k-eilenberg-maclane?at=kn-two-top-pontryagin). The Pontryagin algebra is
+Put $Y=K(\mathbb Z,n+1)$ and $\epsilon=(-1)^{n-1}$. Choose compatible labels on the geometric points as in the [calculation of $K(n)_0K(\mathbb Z/2^r,n)$](#reference/morava-k-eilenberg-maclane?at=kn-two-top-pontryagin). As graded $K(n)_*$-algebras we have
 $$\begin{aligned}
 K(n)_*Y&\cong K(n)_*\otimes_{\mathbb F_2} C_n,\\
 C_n=K(n)_0Y&\cong\{h\colon\mathbb Z_2\to\mathbb F_4\text{ locally constant}:\ h(\epsilon a)=h(a)^2\}.

@@ -54,7 +54,7 @@ where $\mathbf t$ has length $k-2$. For an arbitrary cohomology class, it suffic
 
 Since $H^*(BU\langle6\rangle;\mathbb Z)$ is polynomial on even-dimensional generators, the Atiyah–Hirzebruch spectral sequence for $\mathrm{MU}$ collapses. We can therefore lift the generators to $\mathrm{MU}$-cohomology. Their monomials lift the ordinary monomial basis and, by comparison in the skeletal filtration, are dual to a free $\mathrm{MU}_*$-basis in homology. Changing coefficients along the orientation and taking the complete dual gives the power series ring.
 
-In the [Pontryagin ring](#reference/homology-bu-covers?at=bu-cover-oriented-homology), the coefficients of the universal series generate the algebra. Evaluating on finite Whitney sums amounts to pairing with all monomials in these coefficients. For a multiplicative class the pairing is a ring homomorphism, so we need only specify the images of the generators subject to the relations above.
+The coefficients of the universal series generate [$E_*(X_k)$](#reference/homology-bu-covers?at=bu-cover-oriented-homology) under Whitney sum. Evaluating on finite Whitney sums amounts to pairing with all monomials in these coefficients. For a multiplicative class the pairing is a ring homomorphism, so we need only specify the images of the generators subject to the relations above.
 
 ### Example. The determinant in complex $K$-theory
 

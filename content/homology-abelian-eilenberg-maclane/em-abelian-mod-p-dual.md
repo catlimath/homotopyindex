@@ -63,7 +63,7 @@ We pair external products in order, so $\langle x\otimes y,a\otimes b\rangle=\la
 
 ### Indecomposables {.paragraph}
 
-As a Pontryagin algebra, each divided power factor splits further as
+Each divided power factor decomposes as a tensor product of truncated polynomial algebras.
 
 $$
 \Gamma(a)\cong

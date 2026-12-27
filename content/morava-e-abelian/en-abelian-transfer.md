@@ -49,8 +49,8 @@ E^0(BA)/I_A&\cong
 
 ### Explanation {.explanation}
 
-The maximal subgroups are the $H_a$. Transfers compose, so these suffice. The surjection $\lambda_a\colon A\to C_p\subset S^1$ pulls the [transfer of $1$ from the trivial subgroup of $C_p$](#reference/cohomology-bcp?at=en-cyclic-powers) back to $\operatorname{Tr}_{H_a}^A(1)$. Since $H_a^\vee=A^\vee/\langle\lambda_a\rangle$, restriction imposes the single additional relation $z_a'=0$ in the [Euler class presentation](#reference/morava-e-abelian?at=en-abelian-ring). Frobenius reciprocity gives the formula for any lift $u$. It is independent of the lift since $z_a'\langle p\rangle_{\mathbb G}(z_a')=[p]_{\mathbb G}(z_a')=0$.
+The maximal subgroups are the $H_a$. Transfers compose, so these suffice. The surjection $\lambda_a\colon A\to C_p\subset S^1$ pulls the [transfer of $1$ from the trivial subgroup of $C_p$](#reference/cohomology-bcp?at=en-cyclic-powers) back to $\operatorname{Tr}_{H_a}^A(1)$. Since $H_a^\vee=A^\vee/\langle\lambda_a\rangle$, restriction imposes the single additional relation $z_a'=0$ in the [presentation of $E^0(BA)$](#reference/morava-e-abelian?at=en-abelian-ring). Frobenius reciprocity gives the formula for any lift $u$. It is independent of the lift since $z_a'\langle p\rangle_{\mathbb G}(z_a')=[p]_{\mathbb G}(z_a')=0$.
 
 ## Sources
 
-- [Ando–Hopkins–Strickland · The sigma orientation is an $H_\infty$ map](https://arxiv.org/pdf/math/0204053) — §7, (7.1)–(7.2), Proposition 7.3 (p. 21) and the proof of Proposition 7.5 (p. 22): the Euler coordinates, transfer of $1$ and its pullback to each maximal kernel.
+- [Ando–Hopkins–Strickland · The sigma orientation is an $H_\infty$ map](https://arxiv.org/pdf/math/0204053) — §7, (7.1)–(7.2), Proposition 7.3 (p. 21) and the proof of Proposition 7.5 (p. 22): the coordinates, transfer of $1$ and its pullback to each maximal kernel.

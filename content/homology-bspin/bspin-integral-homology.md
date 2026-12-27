@@ -55,14 +55,14 @@ with $H_1=H_2=H_3=H_5=0$. The mod $2$ class in degree seven comes from the Tor t
 
 ### Detection of products on $B\mathrm{Spin}$ {.paragraph}
 
-For $X=B\mathrm{Spin}$, forgetting the spin structure embeds the integral Pontryagin ring in $H_*(B\mathrm{SO};\mathbb Z)$. We can also compute integral products from the rational and mod $2$ products, since rationalization and reduction together give a ring injection
+For $X=B\mathrm{Spin}$, forgetting the spin structure embeds $H_*(B\mathrm{Spin};\mathbb Z)$ as a subring of $H_*(B\mathrm{SO};\mathbb Z)$. We can also compute integral products from the rational and mod $2$ products, since rationalization and reduction together give a ring injection
 
 $$
 H_*(X;\mathbb Z)
  \hookrightarrow H_*(X;\mathbb Q)\times H_*(X;\mathbb F_2).
 $$ {.computation}
 
-Since both target rings are polynomial over fields, the integral Pontryagin ring is reduced. On the torsion ideal, reduction mod $2$ is injective with image $\operatorname{im}\mathrm{Sq}^1_*$, where $\mathrm{Sq}^1_*$ is dual to $\mathrm{Sq}^1$. Thus if either factor is torsion, the mod $2$ product alone determines the integral product.
+Since both target rings are polynomial over fields, the integral homology ring is reduced. On the torsion ideal, reduction mod $2$ is injective with image $\operatorname{im}\mathrm{Sq}^1_*$, where $\mathrm{Sq}^1_*$ is dual to $\mathrm{Sq}^1$. Thus if either factor is torsion, the mod $2$ product alone determines the integral product.
 
 A homogeneous pair $(q,u)$ comes from an integral homology class if and only if for every [integral cohomology class](#reference/cohomology-bspin?at=bspin-integral-ring) $a$ of the same degree we have
 

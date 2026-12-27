@@ -15,7 +15,7 @@ title: $K(n)$-homology at every stage
 
 ## Result
 
-Write $X_k=BU\langle 2k\rangle$ for the $(2k-1)$-connected cover of $BU$, so $X_1=BU$ and $X_2=BSU$. Fix a prime $p$ and a height $n\ge1$. The Pontryagin algebra of $BU$ is $K(n)_*[b_1,b_2,\ldots]$ with $|b_i|=2i$, and for $k\ge2$ we have
+Write $X_k=BU\langle 2k\rangle$ for the $(2k-1)$-connected cover of $BU$, so $X_1=BU$ and $X_2=BSU$. At height $n\ge1$ and prime $p$, $K(n)_*(BU)=K(n)_*[b_1,b_2,\ldots]$ with $|b_i|=2i$. For $k\ge2$ we have
 
 $$
 K(n)_*(BU\langle 2k\rangle)\cong
@@ -41,7 +41,7 @@ K(n)_*(K(\mathbb Z,2k-1))
 \end{gathered}
 $$
 
-In particular, $q_*$ is surjective with kernel generated as an ideal by the image of the reduced homology of the fiber. When $2k-2>n$ this ideal vanishes and $q_*$ is an isomorphism. The Pontryagin algebra presentation does not specify a Hopf algebra splitting.
+In particular, $q_*$ is surjective with kernel generated as an ideal by the image of the reduced homology of the fiber. When $2k-2>n$ this ideal vanishes and $q_*$ is an isomorphism. This algebra presentation does not specify a Hopf algebra splitting.
 
 ### The fiber algebras {.paragraph}
 

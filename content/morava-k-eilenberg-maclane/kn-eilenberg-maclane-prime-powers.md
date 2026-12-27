@@ -1,5 +1,5 @@
 ---
-title: '$K(n)$-homology of $K(\mathbb Z/p^j,q)$: ranks and Pontryagin algebras'
+title: 'Ranks and generators of $K(n)_*K(\mathbb Z/p^j,q)$ at odd primes'
 kind: Homology
 browse: homology
 objects: [kn, em-spaces]
@@ -20,7 +20,7 @@ index:
   - circle product
 ---
 
-# The Pontryagin algebra $K(n)_*K(\mathbb Z/p^j,q)$ for $j\ge2$
+# $K(n)_*K(\mathbb Z/p^j,q)$ for $j\ge2$
 
 ## Answer
 
@@ -32,7 +32,7 @@ Let $p$ be odd, $n,q\ge1$, and $j\ge2$. Use the Ravenel–Wilson orientation and
 
 ## Result
 
-For $q<n$ index the generators by $q$-element subsets $S\subseteq\{1,\ldots,n-1\}$. Let $h_j(S)$ be the $j$th positive integer $u$ with $(-u\bmod n)\notin S$. The Pontryagin algebra is
+For $q<n$ index the generators by $q$-element subsets $S\subseteq\{1,\ldots,n-1\}$. Let $h_j(S)$ be the $j$th positive integer $u$ with $(-u\bmod n)\notin S$. Then
 $$K(n)_*K(\mathbb Z/p^j,q)\cong
 \begin{cases}
 \displaystyle\bigotimes_S K(n)_*[a_{I(S)}]/(a_{I(S)}^{p^{h_j(S)}}),&q<n,\\[6pt]
@@ -49,7 +49,7 @@ c_k&=p^{n(j-1)}-(p-1)\sum_{\ell=k}^{j-2}p^{n\ell}.
 \end{aligned}$$
 For $n=1$ the tuple $I_k$ consists only of $k$. The empty sum is zero.
 
-Let $a_{(i)}$ be dual to $z^{p^i}$ for the Euler class $z$ of the standard character of $\mathbb Z/p^j$. Ordinary cup product induces the circle pairing, and
+Let $z\in K(n)^2(BC_{p^j})$ be the first Chern class of the standard character and let $a_{(i)}$ be dual to $z^{p^i}$. Ordinary cup product induces the circle pairing, and
 $$a_I=a_{(i_1)}\circ\cdots\circ a_{(i_q)},\qquad |a_I|=2\sum_{s=1}^q p^{i_s}.$$
 
 For example, at $(n,q,j)=(4,2,3)$ the generators $a_{(9,10)},a_{(9,11)},a_{(10,11)}$ have truncation exponents $p^5,p^6,p^7$, respectively.

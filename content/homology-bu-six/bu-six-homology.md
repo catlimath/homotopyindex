@@ -1,6 +1,6 @@
 ---
-title: 'The Pontryagin algebra for an even periodic theory'
-crossReferenceTitle: 'The Pontryagin algebra of $BU\langle6\rangle$ for even periodic $E$'
+title: '$E_0(BU\langle6\rangle)$ for even periodic $E$'
+crossReferenceTitle: 'Homology of $BU\langle6\rangle$ for even periodic $E$'
 kind: Homology
 related: [bu-six-cohomology, cp-general-homology, bsu-homology, bu-cover-dual, wilson-atomic]
 objects: [bu-six, cp]
@@ -13,11 +13,11 @@ names:
   - 'symmetric 3 cocycles on a formal group'
 ---
 
-# The Pontryagin algebra for an even periodic theory
+# $E_0(BU\langle6\rangle)$ for even periodic $E$
 
 ## Result
 
-Let $BU\langle6\rangle$ be the fiber of $c_2\colon BSU\to K(\mathbb Z,4)$. Let $E$ be a homotopy-commutative even periodic ring spectrum with a degree-zero coordinate $x$ on $\mathbb{CP}^\infty$. The Pontryagin algebra for Whitney sum is
+Let $BU\langle6\rangle$ be the fiber of $c_2\colon BSU\to K(\mathbb Z,4)$. Let $E$ be a homotopy-commutative even periodic ring spectrum with a degree-zero coordinate $x$ on $\mathbb{CP}^\infty$. Then
 $$E_0(BU\langle6\rangle)\cong E_0[b_{ijk}\mid i,j,k\ge1]/I,\qquad E_1(BU\langle6\rangle)=0.$$ {.primary}
 
 Let $L_r$ be the tautological line from the $r$th factor of $(\mathbb{CP}^\infty)^3$. The map $\lambda\colon (\mathbb{CP}^\infty)^3\to BU\langle6\rangle$ lifts the virtual bundle $(L_1-1)(L_2-1)(L_3-1)$. For $\beta_i\in E_0(\mathbb{CP}^\infty)$ dual to $x^i$, put

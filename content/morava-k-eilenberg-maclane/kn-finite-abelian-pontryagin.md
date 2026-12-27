@@ -20,7 +20,7 @@ index:
   - graded field
 ---
 
-# The Pontryagin algebra $K(n)_*K(A,q)$ for finite abelian $A$
+# $K(n)_*K(A,q)$ for finite abelian $A$
 
 ## Scope
 
@@ -28,7 +28,7 @@ Let $p$ be prime and $n,q\ge1$. Let $A$ be finite abelian. Choose a decompositio
 
 ## Result
 
-The external product gives an isomorphism of graded Pontryagin algebras over $K(n)_*=\mathbb F_p[v_n^{\pm1}]$ with $|v_n|=2(p^n-1)$.
+The external product gives an isomorphism of graded algebras over $K(n)_*=\mathbb F_p[v_n^{\pm1}]$ with $|v_n|=2(p^n-1)$.
 $$K(n)_*K(A,q)\cong\bigotimes_{i=1}^a K(n)_*K(\mathbb Z/p^{r_i},q),\qquad \operatorname{rank}_{K(n)_*} K(n)_*K(A,q)=|A_p|^{\binom nq}.$$ {.primary}
 
 For the finite cyclic factors see [odd primes](#reference/morava-k-eilenberg-maclane?at=kn-eilenberg-maclane-below-height), [higher powers of odd primes](#reference/morava-k-eilenberg-maclane?at=kn-eilenberg-maclane-prime-powers), and [the prime $2$](#reference/morava-k-eilenberg-maclane?at=kn-two-middle-pontryagin). For the free factors see [$K(\mathbb Z,q)$](#reference/morava-k-eilenberg-maclane?at=kn-integral-eilenberg-maclane-middle-homology). The [dimensions in each degree](#reference/morava-k-finite-eilenberg-maclane-cohomology?at=kn-finite-abelian-eilenberg-maclane) agree with those in cohomology.
@@ -43,7 +43,7 @@ For $q=1$ each free summand contributes $K(n)_*S^1\cong\Lambda_{K(n)_*}(e)$ with
 
 For finite $A$, projection $A\to A_p$ gives a mod-$p$ homology equivalence on $K(-,q)$: the prime-to-$p$ factor is acyclic in positive degrees, by the [ordinary calculation](#reference/ordinary-abelian-eilenberg-maclane-maps?at=em-abelian-mod-p-cup). Let $C$ be the cofiber on suspension spectra. Then $C\otimes\mathbb S/p$ is bounded below with zero integral homology, so it is contractible by stable Hurewicz. Consequently $p$ acts invertibly on $C$, and $K(n)_*C=0$ since $p=0$ in the coefficients. Thus the projection induces isomorphisms in $K(n)$-homology and its graded dual cohomology. It respects the addition and the diagonal of the spaces, so it preserves both products.
 
-The chosen decomposition of $A_p$ now gives a product decomposition of $K(A_p,q)$. The external product is the field-coefficient Künneth isomorphism in $K(n)$-homology. All factors are even, and the product decomposition preserves addition on these spaces, so it gives the Pontryagin algebra isomorphism.
+The chosen decomposition of $A_p$ now gives a product decomposition of $K(A_p,q)$. The external product is the field-coefficient Künneth isomorphism in $K(n)$-homology. All factors are even, and the product decomposition preserves addition on these spaces, so the isomorphism preserves products.
 
 ## Sources
 

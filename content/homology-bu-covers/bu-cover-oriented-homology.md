@@ -12,7 +12,7 @@ title: Complex-oriented homology through $BU\langle 6\rangle$
 
 ## Result
 
-Let $E$ be a homotopy commutative complex-oriented ring spectrum with formal group law $F$, and write $x=c_1^E(L)$ for the tautological line $L$ on $\mathbb{CP}^\infty$. For $X_1=BU$, $X_2=BSU$, and $X_3=BU\langle 6\rangle$, the coefficients of a single series $B_k$ in $k$ variables generate the Pontryagin Hopf algebra
+Let $E$ be a homotopy commutative complex-oriented ring spectrum with formal group law $F$, and write $x=c_1^E(L)$ for the tautological line $L$ on $\mathbb{CP}^\infty$. For $X_1=BU$, $X_2=BSU$, and $X_3=BU\langle 6\rangle$, the coefficients of a single series $B_k$ in $k$ variables generate the Hopf algebra
 
 $$
 \begin{aligned}

@@ -17,11 +17,11 @@ index:
 
 ## Scope
 
-Let $X_r=K(\mathbb Z/2^r,n)$ with $n,r\ge1$. Use classical Honda $K$-theory at $p=2$ with $K(n)_*=\mathbb F_2[v_n^{\pm1}]$ and $D=|v_n|=2(2^n-1)$. Addition on $X_r$ induces the Pontryagin product.
+Let $X_r=K(\mathbb Z/2^r,n)$ with $n,r\ge1$. Use classical Honda $K$-theory at $p=2$ with $K(n)_*=\mathbb F_2[v_n^{\pm1}]$ and $D=|v_n|=2(2^n-1)$.
 
 ## Result
 
-Choose compatible labels as in the [top Pontryagin ring](#reference/morava-k-eilenberg-maclane?at=kn-two-top-pontryagin) and write
+Choose compatible labels as in the [calculation of $K(n)_*K(\mathbb Z/2^r,n)$](#reference/morava-k-eilenberg-maclane?at=kn-two-top-pontryagin) and write
 $$A_r=K(n)_0X_r\cong\{h\colon\mathbb Z/2^r\to\mathbb F_4:h((-1)^{n-1}a)=h(a)^2\}.$$
 The maps $X_r\xrightarrow{\alpha\,=\,2}X_{r+1}$ and $X_{r+1}\xrightarrow{\beta\,=\,\mathrm{red}}X_r$ induce
 $$\begin{aligned}

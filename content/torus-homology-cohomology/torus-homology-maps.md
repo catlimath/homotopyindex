@@ -14,7 +14,7 @@ title: Maps induced by homomorphisms
 
 ## Result
 
-Let $A=(a_{ji})$ be an integer $m\times r$ matrix and $f_A\colon T^r\to T^m$ the homomorphism with $j$th coordinate $\prod_i z_i^{a_{ji}}$. For any homotopy commutative ring spectrum $E$, the induced map of Pontryagin algebras is given on the [coordinate circle generators](#reference/torus-homology-cohomology?at=torus-pontryagin-ring) by
+Let $A=(a_{ji})$ be an integer $m\times r$ matrix and $f_A\colon T^r\to T^m$ the homomorphism with $j$th coordinate $\prod_i z_i^{a_{ji}}$. For any homotopy commutative ring spectrum $E$, the induced $E_*$-algebra map is given on the [coordinate circle generators](#reference/torus-homology-cohomology?at=torus-pontryagin-ring) by
 
 $$
 \begin{aligned}

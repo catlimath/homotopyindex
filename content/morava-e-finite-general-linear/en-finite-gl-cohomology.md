@@ -26,7 +26,7 @@ index:
 
 Let $q$ be a prime power, $p$ an odd prime dividing $q-1$, and $G_d=\mathrm{GL}_d(\mathbb F_q)$. Let $E=E_n$ be Morava $E$-theory at $p$ with $E_0=\mathbb Z_p[[u_1,\ldots,u_{n-1}]]$.
 
-Fix an embedding $\overline{\mathbb F}_q^\times\hookrightarrow S^1$ for the Brauer lift. Let $x_j$ be the Euler class of the $j$th coordinate character of $(\overline{\mathbb F}_q^\times)^d$ in the degree-zero coordinate of Hutchinson, Marsh, and Strickland. For the $i$th elementary symmetric polynomial $\sigma_i$, write
+Fix an embedding $\overline{\mathbb F}_q^\times\hookrightarrow S^1$ for the Brauer lift. Pulling back Hutchinson, Marsh, and Strickland’s degree-zero coordinate along the $d$ projections of $(\overline{\mathbb F}_q^\times)^d$ gives $x_1,\ldots,x_d$. For the $i$th elementary symmetric polynomial $\sigma_i$, write
 $$\begin{aligned}
 c_i&=(-1)^i\sigma_i(x_1,\ldots,x_d),\\
 c'_i&=(-1)^i\sigma_i([q]_E(x_1),\ldots,[q]_E(x_d)).
@@ -39,7 +39,7 @@ The relations form a regular sequence. The ring is finite free over $E_*$ with [
 
 ### Example. One-dimensional matrices
 
-For $G_1=\mathbb F_q^\times\cong C_{q-1}$, the relation $[q]_E(z)=z$ on the Euler class $z=-c_1$ gives
+For $G_1=\mathbb F_q^\times\cong C_{q-1}$, the relation $[q]_E(z)=z$ for $z=-c_1$ gives
 $$E^0(BG_1)\cong E_0[[z]]/([q-1]_E(z)).$$
 This [cyclic ring](#reference/cohomology-bcp?at=bcp-en-cohomology) has rank $p^{nv_p(q-1)}$ over $E_0$.
 

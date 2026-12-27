@@ -82,7 +82,7 @@ Here $[s^it^j]$ extracts a coefficient and $\beta_0=1$. In particular, $\beta_1^
 
 ### Example. Integral homology
 
-For $E=\mathbb Z$ the formal group law is additive. The Pontryagin ring is the divided power algebra on $\beta_1$, with $\beta_i$ dual to $c_1(L)^i$ and
+The additive formal group law gives $H_*(\mathbb{CP}^\infty;\mathbb Z)$ as the divided power algebra on $\beta_1$, with $\beta_i$ dual to $c_1(L)^i$ and
 $$\beta_i\beta_j=\binom{i+j}{i}\beta_{i+j}.$$
 
 ## Sources

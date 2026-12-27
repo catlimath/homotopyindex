@@ -1,5 +1,5 @@
 ---
-title: Pontryagin product on the Euler-class kernel for BC_{p^r}
+title: The product on $E_*(BC_{p^r})$ via the Gysin sequence
 kind: Homology
 browse: homology
 objects: [bcp, e-bcp, kn]
@@ -22,11 +22,11 @@ index:
   - p-series
 ---
 
-# The Pontryagin product on $E_*(BC_{p^r})$ when the Euler-class cap product is onto
+# The Pontryagin product on $E_*(BC_{p^r})$ when cap product with $[p^r]_F(t)$ is onto
 
 ## Answer
 
-The faithful character identifies the Pontryagin ring with the Euler-class kernel when cap product is surjective.
+When cap product with $[p^r]_F(t)$ is surjective, a faithful character identifies $E_*(BC_{p^r})$ with its kernel.
 
 ## Scope
 
@@ -34,7 +34,7 @@ Let $E$ be a homotopy-commutative ring spectrum with complex orientation $t$ and
 
 ## Result
 
-A faithful character $\chi\colon BC_{p^r}\to\mathbb{CP}^\infty$ induces an isomorphism of Pontryagin rings
+A faithful character $\chi\colon BC_{p^r}\to\mathbb{CP}^\infty$ induces an isomorphism of rings
 $$\chi_*\colon E_*(BC_{p^r})\xrightarrow{\cong}\ker\Bigl(E_*(\mathbb{CP}^\infty)\xrightarrow{[p^r]_F(t)\frown-}E_{*-2}(\mathbb{CP}^\infty)\Bigr).$$ {.primary}
 
 In the basis $\{\beta_i\}_{i\ge0}$ of $E_*(\mathbb{CP}^\infty)$ dual to $\{t^i\}_{i\ge0}$, the product is
