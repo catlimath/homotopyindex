@@ -94,6 +94,18 @@ globalThis.SearchNotation = (() => {
     }
     return { token, end: i };
   }
+  // Expand whole words after parsing mathematical atoms, before stemming and variance detection.
+  const abbreviations = new Map(Object.entries({
+    htpy: 'homotopy', hfp: 'homotopy fixed points', hfps: 'homotopy fixed points',
+    hlgy: 'homology', hmlgy: 'homology', homol: 'homology',
+    cohlgy: 'cohomology', cohmlgy: 'cohomology', cohom: 'cohomology',
+    gp: 'group', grp: 'group', gps: 'groups', grps: 'groups',
+    spc: 'space', spcs: 'spaces', pt: 'point', pts: 'points',
+    coeff: 'coefficient', coeffs: 'coefficients',
+    op: 'operation', ops: 'operations', coop: 'cooperation', coops: 'cooperations',
+    geom: 'geometric', cplx: 'complex', rep: 'representation', reps: 'representations',
+    thy: 'theory', pwr: 'power', ss: 'spectral sequence', sseq: 'spectral sequence'
+  }));
   function tokens(raw) {
     const s = surface(raw), out = [];
     for (let i = 0; i < s.length;) {
@@ -102,7 +114,9 @@ globalThis.SearchNotation = (() => {
         i++; continue;
       }
       const { token, end } = unit(s, i);
-      if (token) out.push(token);
+      const expansion = abbreviations.get(token);
+      if (expansion) out.push(...expansion.split(' '));
+      else if (token) out.push(token);
       i = end;
     }
     return out;

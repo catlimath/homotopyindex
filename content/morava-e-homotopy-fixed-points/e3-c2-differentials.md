@@ -17,6 +17,7 @@ related:
   - en-cyclic-two-action
   - real-morava-e-picard-duality-two
 names:
+  - C2 HFPSS of Morava E theory
   - Differentials for E_n^{hC2} at 2
   - Real Morava E-theory homotopy fixed point spectral sequence
 index:

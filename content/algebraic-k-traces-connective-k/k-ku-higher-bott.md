@@ -7,6 +7,8 @@ objects:
   - v-one
 legacy: proposal
 names:
+  - name: alg K theory of ku
+    heading: Algebraic $K$-theory
   - Ausoni higher Bott class
   - higher Bott element in K theory of ku
   - name: TC(ku)

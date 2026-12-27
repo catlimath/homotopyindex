@@ -12,5 +12,6 @@ sectionOrder:
   - em-abelian-mod-p-dual
   - em-homology-suspension
 names:
+  - mod p homology of EM spaces
   - homology of K(A,q) for finitely generated A
   - ordinary homology of Eilenberg Mac Lane spaces

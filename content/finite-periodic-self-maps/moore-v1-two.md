@@ -55,6 +55,7 @@ index:
   - term: v2-periodicity
     principal: true
   - Atiyah–Hirzebruch spectral sequence
+  - AHSS
   - A(1) subalgebra
   - Smith–Toda complex
   - primitive elements

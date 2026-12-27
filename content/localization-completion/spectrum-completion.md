@@ -13,6 +13,8 @@ names:
   - Derived p-completion of homotopy groups
   - p-completion of spectra
   - Homotopy groups of p-completion
+  - name: p compl of KU
+    heading: Example. $\mathrm{KU}$
   - name: p-completion of KU
     heading: Example. $\mathrm{KU}$
 ---

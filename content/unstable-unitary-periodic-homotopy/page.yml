@@ -11,6 +11,7 @@ aliases:
   - '$v_1$-periodic homotopy of $SU(3)$ and $SU$'
 sectionOrder: [bk-periodic, bk-infinite-loops, bk-odd-spheres, v1-stable-su, v1-su3-two]
 names:
+  - BK functor
   - unstable periodic homotopy of special unitary groups
   - v1-periodic homotopy of SU(3) and the stable special unitary group
   - Bousfield Kuhn functor

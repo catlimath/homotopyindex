@@ -8,6 +8,7 @@ aliases:
   - 'power operations in mod 2 homology of MU'
 sectionOrder: [mu-dyer-lashof, mu-dyer-odd, mu-dyer-orientation]
 names:
+  - DL operations on MU
   - Dyer–Lashof operations on MU
   - mod 2 homology operations on complex bordism
 collection: true

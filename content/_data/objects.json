@@ -13,7 +13,7 @@
   {"id":"moq","symbol":"MO(q)","display":"$\\mathrm{MO}(q)$","name":"Thom space of the universal real vector bundle of rank q","aliases":["MO(n)","universal real Thom space","Thom space of the universal real vector bundle"]},
   {"id":"mo","symbol":"MO","display":"$\\mathrm{MO}$","name":"Unoriented bordism spectrum","aliases":["unoriented bordism","unoriented cobordism"]},
   {"id":"mso","symbol":"MSO","display":"$\\mathrm{MSO}$","name":"Oriented bordism spectrum","aliases":["oriented bordism","oriented cobordism"]},
-  {"id":"em-spaces","symbol":"K(A,n)","display":"$K(A,n)$","name":"Eilenberg–MacLane spaces","aliases":["Eilenberg Mac Lane spaces","Eilenberg-Mac Lane spaces"]},
+  {"id":"em-spaces","symbol":"K(A,n)","display":"$K(A,n)$","name":"Eilenberg–MacLane spaces","aliases":["Eilenberg Mac Lane spaces","Eilenberg-Mac Lane spaces","EM spaces"]},
   {"id":"steenrod-algebra","symbol":"𝒜ₚ","display":"$\\mathcal A_p$","name":"Steenrod algebra of cohomology operations","aliases":["Steenrod algebra","Steenrod squares","Steenrod reduced powers"]},
   {"id":"lens-spaces","symbol":"L²ᵈ⁻¹(m)","display":"$L^{2d-1}(m)$","name":"Finite lens spaces","aliases":["lens space","L(m;1,...,1)"]},
   {"id":"real-projective","symbol":"ℝPⁿ","display":"$\\mathbb{RP}^n$","name":"Real projective spaces","aliases":["RP^n","real projective space"]},

@@ -14,5 +14,6 @@ sectionOrder:
 sectionGroups:
   'Induced maps': [en-em-coefficient-homology, en-em-cup-homology]
 names:
+  - completed Morava E-homology of EM spaces
   - Completed E_n-homology of K(Z/p^r,q)
   - Completed Morava E-homology of Eilenberg Mac Lane spaces

@@ -14,6 +14,7 @@ sectionOrder:
   - g24-homotopy-three
   - finite-fixed-point-periods
 names:
+  - Morava E HFPSS
   - E_n^{hG}
   - Homotopy fixed points of Morava E-theory
   - Morava E homotopy fixed point spectral sequence

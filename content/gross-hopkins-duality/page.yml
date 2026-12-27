@@ -12,4 +12,5 @@ sectionOrder: [gross-hopkins-dual, gross-hopkins-dualizing-sphere, gross-hopkins
 sectionGroups:
   'Higher real $K$-theories': [real-morava-e-picard-duality-two, higher-real-picard-duality-odd, g24-spanier-whitehead]
 names:
+  - GH duality
   - Gross Hopkins duality

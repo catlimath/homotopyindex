@@ -36,6 +36,8 @@ family:
     - 2
   degrees: all
 names:
+  - SW classes on BO
+  - SW classes on BSO
   - H^*(BO;F_2)
   - Stiefel–Whitney classes on BO
   - mod 2 cohomology of BO(n)

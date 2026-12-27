@@ -13,6 +13,8 @@ aliases:
 related: [cp-general-homology, cp-tensor-power-homology, ku-line-power, bcp-line-map]
 family: {space: cp, theory: general, variance: Cohomology}
 names:
+  - name: FGL of tensor product of lines
+    heading: Tensor products, powers, and duals
   - name: tensor powers of line bundles on CP infinity in cohomology
     heading: Tensor products, powers, and duals
   - E^*(CP^n)
