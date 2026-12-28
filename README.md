@@ -20,7 +20,7 @@ Each page has a folder in [content](content/). To preview a change, run `node bu
 
 - [Writing an entry](AUTHORING.md) and [a worked example](examples/result-template.md)
 - [Helping readers find a calculation](SEARCH.md)
-- [Editorial notes and optional LLM skills](editorial/README.md)
+- [Editorial notes and optional agent skills](editorial/README.md)
 
 ## Reuse
 
