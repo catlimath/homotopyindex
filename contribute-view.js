@@ -128,7 +128,7 @@ function contributePage(params){
     const list=tag('dl');
     for(const [path,title,description] of [
       ['/blob/'+branch+'/CONTRIBUTING.md','Contributor guide','How to edit a page or add a calculation on GitHub, step by step.'],
-      ['/blob/'+branch+'/editorial/README.md','Using my skills','How to draft and review an entry with the LLM skills I used for this site.'],
+      ['/blob/'+branch+'/editorial/README.md','Using my skills','How to draft and review an entry with the agent skills I used for this site.'],
       ['/issues','Issues','Browse requests for computations and reports of errors.'],
       ['/pulls','Pull requests','Read and comment on proposed changes to the Index.'],
       ['','Repository','Browse the source files for the website and its entries.'],
